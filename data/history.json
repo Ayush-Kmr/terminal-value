@@ -2728,7 +2728,67 @@
         "views": 5,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
+    },
+    {
+      "company": "Condé Nast Owner Buys Lindblad Expeditions",
+      "angle": "Why is the owner of Condé Nast acquiring cruise operator Lindblad Expeditions for $2.7 billion?",
+      "title": "Condé Nast Buys Lindblad for $2.7B #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "fDLODxLaQDY",
+      "kind": "short",
+      "day": "2026-11-30",
+      "publish_at": "2026-11-30T19:30:00-05:00",
+      "warnings": [],
+      "question": "What travel brand would you most want to see bought out?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "2.7 billion dollars.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-11-30T14:20:41.450329+00:00"
+    },
+    {
+      "company": "AI Stocks Rally as ChatGPT Turns 4",
+      "angle": "Can the multi-billion-dollar AI stock comeback sustain itself as ChatGPT celebrates its fourth anniversary?",
+      "title": "AI Stocks in USA Surge at Four Years #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "-iDuIYz3VGE",
+      "kind": "short",
+      "day": "2026-11-30",
+      "publish_at": "2026-11-30T16:15:00-05:00",
+      "warnings": [],
+      "question": "Would you buy shares in companies building AI tools?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Sixty-one billion user sessions.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-11-30T14:23:53.258427+00:00"
+    },
+    {
+      "company": "New Tariffs Test U.S.-China Trade Truce",
+      "angle": "How will new White House tariffs impact the fragile U.S.-China trade truce and American import prices?",
+      "title": "What Happens When the US China Trade Truce Ends? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "zdShI8jkn8k",
+      "kind": "short",
+      "day": "2026-11-30",
+      "publish_at": "2026-11-30T12:30:00-05:00",
+      "warnings": [
+        "Only 2 news sources (minimum 3)."
+      ],
+      "question": "How do you think global trade tensions affect your household budget?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Twenty percent.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-11-30T14:26:44.429213+00:00"
     }
   ],
   "rejected_topics": [],
