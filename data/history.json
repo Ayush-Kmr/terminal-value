@@ -102,8 +102,8 @@
         "views": 382,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 14,
-        "avg_pct": 54.94,
+        "avg_duration_s": 13,
+        "avg_pct": 49.64,
         "minutes": 1
       }
     },
@@ -266,10 +266,7 @@
       "stats": {
         "views": 152,
         "likes": 0,
-        "comments": 0,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
-        "minutes": 0
+        "comments": 0
       }
     },
     {
@@ -304,12 +301,12 @@
       "warnings": [],
       "created_at": "2026-10-22T10:35:51.616114+00:00",
       "stats": {
-        "views": 359,
+        "views": 366,
         "likes": 2,
         "comments": 0,
-        "avg_duration_s": 99,
-        "avg_pct": 19.66,
-        "minutes": 222
+        "avg_duration_s": 98,
+        "avg_pct": 19.34,
+        "minutes": 155
       }
     },
     {
@@ -323,11 +320,11 @@
       "warnings": [],
       "created_at": "2026-10-22T10:44:11.032044+00:00",
       "stats": {
-        "views": 127,
+        "views": 128,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 25,
-        "avg_pct": 72.38,
+        "avg_duration_s": 27,
+        "avg_pct": 77.53,
         "minutes": 4
       }
     },
@@ -360,10 +357,7 @@
       "stats": {
         "views": 301,
         "likes": 0,
-        "comments": 0,
-        "avg_duration_s": 21,
-        "avg_pct": 51.07000000000001,
-        "minutes": 0
+        "comments": 0
       }
     },
     {
@@ -396,12 +390,12 @@
       "warnings": [],
       "created_at": "2026-10-24T10:22:56.859675+00:00",
       "stats": {
-        "views": 67,
+        "views": 75,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 211,
-        "avg_pct": 39.9,
-        "minutes": 169
+        "avg_duration_s": 208,
+        "avg_pct": 39.31,
+        "minutes": 160
       }
     },
     {
@@ -415,12 +409,12 @@
       "warnings": [],
       "created_at": "2026-10-24T10:35:17.850189+00:00",
       "stats": {
-        "views": 118,
+        "views": 120,
         "likes": 0,
         "comments": 0,
         "avg_duration_s": 20,
-        "avg_pct": 50.19,
-        "minutes": 1
+        "avg_pct": 52,
+        "minutes": 0
       }
     },
     {
@@ -456,8 +450,8 @@
         "views": 60,
         "likes": 1,
         "comments": 0,
-        "avg_duration_s": 45,
-        "avg_pct": 105.35,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
         "minutes": 0
       }
     },
@@ -515,8 +509,8 @@
         "views": 419,
         "likes": 1,
         "comments": 0,
-        "avg_duration_s": 16,
-        "avg_pct": 43.35,
+        "avg_duration_s": 19,
+        "avg_pct": 50.970000000000006,
         "minutes": 1
       }
     },
@@ -534,8 +528,8 @@
         "views": 174,
         "likes": 2,
         "comments": 0,
-        "avg_duration_s": 41,
-        "avg_pct": 103.19,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
         "minutes": 0
       }
     },
@@ -558,9 +552,9 @@
         "views": 13,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 59,
-        "avg_pct": 12.98,
-        "minutes": 9
+        "avg_duration_s": 64,
+        "avg_pct": 13.889999999999999,
+        "minutes": 8
       }
     },
     {
@@ -576,10 +570,7 @@
       "stats": {
         "views": 32,
         "likes": 0,
-        "comments": 0,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
-        "minutes": 0
+        "comments": 0
       }
     },
     {
@@ -596,8 +587,8 @@
         "views": 132,
         "likes": 3,
         "comments": 0,
-        "avg_duration_s": 10,
-        "avg_pct": 26.170000000000005,
+        "avg_duration_s": 15,
+        "avg_pct": 38.53,
         "minutes": 1
       }
     },
@@ -615,9 +606,9 @@
         "views": 431,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 27,
-        "avg_pct": 80.33,
-        "minutes": 48
+        "avg_duration_s": 29,
+        "avg_pct": 86.36,
+        "minutes": 31
       }
     },
     {
@@ -634,9 +625,9 @@
         "views": 152,
         "likes": 2,
         "comments": 0,
-        "avg_duration_s": 15,
-        "avg_pct": 34.81,
-        "minutes": 8
+        "avg_duration_s": 16,
+        "avg_pct": 35.56,
+        "minutes": 0
       }
     },
     {
@@ -656,9 +647,9 @@
         "views": 54,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 143,
-        "avg_pct": 22.63,
-        "minutes": 39
+        "avg_duration_s": 264,
+        "avg_pct": 41.79,
+        "minutes": 35
       }
     },
     {
@@ -675,9 +666,9 @@
         "views": 147,
         "likes": 1,
         "comments": 0,
-        "avg_duration_s": 18,
-        "avg_pct": 50.43,
-        "minutes": 19
+        "avg_duration_s": 15,
+        "avg_pct": 40.88,
+        "minutes": 0
       }
     },
     {
@@ -694,9 +685,9 @@
         "views": 540,
         "likes": 1,
         "comments": 0,
-        "avg_duration_s": 31,
-        "avg_pct": 109.42,
-        "minutes": 129
+        "avg_duration_s": 23,
+        "avg_pct": 81.38,
+        "minutes": 0
       }
     },
     {
@@ -713,9 +704,9 @@
         "views": 233,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 30,
-        "avg_pct": 78.63,
-        "minutes": 30
+        "avg_duration_s": 165,
+        "avg_pct": 425.31999999999994,
+        "minutes": 14
       }
     },
     {
@@ -755,9 +746,9 @@
         "views": 21,
         "likes": 1,
         "comments": 1,
-        "avg_duration_s": 191,
-        "avg_pct": 35.31,
-        "minutes": 48
+        "avg_duration_s": 194,
+        "avg_pct": 35.84,
+        "minutes": 29
       },
       "commented": true
     },
@@ -779,9 +770,9 @@
         "views": 231,
         "likes": 3,
         "comments": 2,
-        "avg_duration_s": 16,
-        "avg_pct": 80.81,
-        "minutes": 22
+        "avg_duration_s": 15,
+        "avg_pct": 73.74,
+        "minutes": 5
       },
       "commented": true
     },
@@ -803,9 +794,9 @@
         "views": 95,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 14,
-        "avg_pct": 57.37,
-        "minutes": 7
+        "avg_duration_s": 12,
+        "avg_pct": 49.29,
+        "minutes": 1
       },
       "commented": true
     },
@@ -825,11 +816,11 @@
       "created_at": "2026-11-02T15:59:18.703616+00:00",
       "commented": true,
       "stats": {
-        "views": 104,
+        "views": 105,
         "likes": 1,
         "comments": 1,
-        "avg_duration_s": 84,
-        "avg_pct": 248.77000000000004,
+        "avg_duration_s": 81,
+        "avg_pct": 241.15000000000003,
         "minutes": 44
       }
     },
@@ -901,11 +892,11 @@
       "queue": "",
       "created_at": "2026-11-03T12:09:05.062483+00:00",
       "stats": {
-        "views": 53,
+        "views": 55,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 18,
-        "avg_pct": 66.72,
+        "avg_duration_s": 17,
+        "avg_pct": 65.55,
         "minutes": 6
       },
       "commented": true
@@ -978,7 +969,7 @@
       ],
       "created_at": "2026-11-04T06:45:27.312371+00:00",
       "stats": {
-        "views": 24,
+        "views": 26,
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 33,
@@ -1002,12 +993,12 @@
       "queue": "shorts:Kalshi",
       "created_at": "2026-11-04T06:47:48.531315+00:00",
       "stats": {
-        "views": 415,
+        "views": 420,
         "likes": 0,
         "comments": 2,
         "avg_duration_s": 21,
-        "avg_pct": 93.89,
-        "minutes": 49
+        "avg_pct": 94.38,
+        "minutes": 50
       },
       "commented": true
     },
@@ -1344,12 +1335,12 @@
       "warnings": [],
       "created_at": "2026-11-10T12:11:03.355175+00:00",
       "stats": {
-        "views": 15,
+        "views": 17,
         "likes": 0,
         "comments": 3,
-        "avg_duration_s": 37,
-        "avg_pct": 12.27,
-        "minutes": 4
+        "avg_duration_s": 34,
+        "avg_pct": 11.26,
+        "minutes": 5
       },
       "commented": true
     },
@@ -1853,7 +1844,7 @@
         "likes": 3,
         "comments": 4,
         "avg_duration_s": 42,
-        "avg_pct": 143.3,
+        "avg_pct": 140.82,
         "minutes": 77
       }
     },
@@ -1876,11 +1867,11 @@
       "warnings": [],
       "created_at": "2026-11-16T05:47:23.682893+00:00",
       "stats": {
-        "views": 7,
+        "views": 9,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 138,
-        "avg_pct": 27.399999999999995,
+        "avg_duration_s": 121,
+        "avg_pct": 24.17,
         "minutes": 14
       },
       "commented": true
@@ -1904,7 +1895,7 @@
       "created_at": "2026-11-16T12:00:50.391799+00:00",
       "commented": true,
       "stats": {
-        "views": 45,
+        "views": 46,
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 19,
@@ -1989,7 +1980,7 @@
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 19,
-        "avg_pct": 70.09,
+        "avg_pct": 70.89,
         "minutes": 6
       }
     },
@@ -2239,7 +2230,7 @@
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 19,
-        "avg_pct": 73.98,
+        "avg_pct": 72.64,
         "minutes": 8
       }
     },
@@ -2296,8 +2287,8 @@
         "views": 2,
         "likes": 1,
         "comments": 1,
-        "avg_duration_s": 88,
-        "avg_pct": 18.47,
+        "avg_duration_s": 48,
+        "avg_pct": 10.22,
         "minutes": 1
       },
       "commented": true
@@ -2406,9 +2397,12 @@
       "created_at": "2026-11-25T13:31:39.727166+00:00",
       "commented": true,
       "stats": {
-        "views": 41,
+        "views": 42,
         "likes": 0,
-        "comments": 1
+        "comments": 1,
+        "avg_duration_s": 6,
+        "avg_pct": 20.77,
+        "minutes": 1
       }
     },
     {
@@ -2433,7 +2427,10 @@
       "stats": {
         "views": 57,
         "likes": 0,
-        "comments": 1
+        "comments": 1,
+        "avg_duration_s": 17,
+        "avg_pct": 51.739999999999995,
+        "minutes": 6
       }
     },
     {
@@ -2457,7 +2454,10 @@
       "stats": {
         "views": 152,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 12,
+        "avg_pct": 49.42,
+        "minutes": 12
       },
       "commented": true
     },
@@ -2480,9 +2480,12 @@
       "queue": "",
       "created_at": "2026-11-26T13:11:36.086165+00:00",
       "stats": {
-        "views": 159,
+        "views": 160,
         "likes": 1,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 22,
+        "avg_pct": 76.28,
+        "minutes": 16
       },
       "commented": true
     },
@@ -2505,9 +2508,12 @@
       "queue": "",
       "created_at": "2026-11-26T13:15:22.974902+00:00",
       "stats": {
-        "views": 121,
+        "views": 118,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 15,
+        "avg_pct": 56.74,
+        "minutes": 7
       },
       "commented": true
     },
@@ -2532,7 +2538,10 @@
       "stats": {
         "views": 50,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 16,
+        "avg_pct": 51.53,
+        "minutes": 6
       },
       "commented": true
     },
@@ -2554,7 +2563,15 @@
       "title_style": "search",
       "queue": "",
       "created_at": "2026-11-27T13:04:35.637213+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 62,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 11,
+        "avg_pct": 40.27,
+        "minutes": 2
+      }
     },
     {
       "company": "Apple Memory Cost Pressure and Gross Margins",
@@ -2574,7 +2591,15 @@
       "title_style": "search",
       "queue": "",
       "created_at": "2026-11-27T13:06:46.259055+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 94,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 308,
+        "avg_pct": 993.8499999999999,
+        "minutes": 78
+      }
     },
     {
       "company": "China Stocks Surge on Beijing Market Support",
@@ -2594,7 +2619,15 @@
       "title_style": "search",
       "queue": "",
       "created_at": "2026-11-27T13:08:41.729138+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 59,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 12,
+        "avg_pct": 54.730000000000004,
+        "minutes": 3
+      }
     },
     {
       "company": "Jensen Huang Reappointed Nvidia CEO",
@@ -2614,7 +2647,12 @@
       "title_style": "search",
       "queue": "",
       "created_at": "2026-11-28T12:18:52.138199+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 135,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "CoreWeave",
@@ -2634,7 +2672,12 @@
       "title_style": "curious",
       "queue": "money-short:CoreWeave",
       "created_at": "2026-11-28T12:22:30.236662+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 80,
+        "likes": 1,
+        "comments": 1
+      }
     },
     {
       "company": "Steve Eisman AI Bubble Warning",
@@ -2654,7 +2697,12 @@
       "title_style": "search",
       "queue": "",
       "created_at": "2026-11-28T12:26:08.260148+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 53,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "Enron",
@@ -2675,9 +2723,14 @@
       "warnings": [
         "Long video is only 6.7 min, under the 8-minute floor"
       ],
-      "created_at": "2026-11-29T12:52:19.643377+00:00"
+      "created_at": "2026-11-29T12:52:19.643377+00:00",
+      "stats": {
+        "views": 5,
+        "likes": 0,
+        "comments": 0
+      }
     }
   ],
   "rejected_topics": [],
-  "channel_median_views": 54.0
+  "channel_median_views": 55.0
 }

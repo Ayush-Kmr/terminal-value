@@ -49,8 +49,8 @@
         "views": 70,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 9,
-        "avg_pct": 34.67,
+        "avg_duration_s": 8,
+        "avg_pct": 34.32,
         "minutes": 6
       }
     },
@@ -102,8 +102,8 @@
         "views": 40,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 7,
-        "avg_pct": 31.509999999999998,
+        "avg_duration_s": 6,
+        "avg_pct": 30.079999999999995,
         "minutes": 2
       }
     },
@@ -124,11 +124,11 @@
       "runtime": 20.3,
       "created_at": "2026-11-09T14:23:05.355612+00:00",
       "stats": {
-        "views": 51,
+        "views": 52,
         "likes": 0,
         "comments": 0,
         "avg_duration_s": 18,
-        "avg_pct": 86.46,
+        "avg_pct": 87.06,
         "minutes": 5
       }
     },
@@ -373,9 +373,9 @@
         "views": 12,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 10,
-        "avg_pct": 34.57,
-        "minutes": 0
+        "avg_duration_s": 9,
+        "avg_pct": 30.870000000000005,
+        "minutes": 1
       }
     },
     {
@@ -472,9 +472,9 @@
         "views": 30,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 7,
-        "avg_pct": 23.67,
-        "minutes": 1
+        "avg_duration_s": 8,
+        "avg_pct": 24.53,
+        "minutes": 2
       }
     },
     {
@@ -502,8 +502,8 @@
         "views": 37,
         "likes": 1,
         "comments": 1,
-        "avg_duration_s": 9,
-        "avg_pct": 32.31,
+        "avg_duration_s": 10,
+        "avg_pct": 34.02,
         "minutes": 2
       }
     },
@@ -659,7 +659,7 @@
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 8,
-        "avg_pct": 41.89,
+        "avg_pct": 39.93,
         "minutes": 2
       },
       "commented": true
@@ -887,11 +887,11 @@
       "deep_dive": "https://youtu.be/UHtqXvvKZNs",
       "created_at": "2026-11-20T12:18:45.401952+00:00",
       "stats": {
-        "views": 19,
+        "views": 24,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 5,
-        "avg_pct": 17.63,
+        "avg_duration_s": 3,
+        "avg_pct": 11.24,
         "minutes": 0
       },
       "commented": true
@@ -918,7 +918,7 @@
       "deep_dive": "https://youtu.be/UHtqXvvKZNs",
       "created_at": "2026-11-20T12:42:41.301150+00:00",
       "stats": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 0,
@@ -978,11 +978,11 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-22T20:54:20.181711+00:00",
       "stats": {
-        "views": 13,
+        "views": 18,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 4,
-        "avg_pct": 20.67,
+        "avg_duration_s": 7,
+        "avg_pct": 34.08,
         "minutes": 0
       },
       "commented": true
@@ -1013,8 +1013,8 @@
         "views": 5,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
+        "avg_duration_s": 3,
+        "avg_pct": 11.79,
         "minutes": 0
       }
     },
@@ -1039,7 +1039,7 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-24T14:24:41.871664+00:00",
       "stats": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 2,
         "avg_duration_s": 6,
@@ -1074,11 +1074,11 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-24T14:36:22.636294+00:00",
       "stats": {
-        "views": 6,
+        "views": 11,
         "likes": 0,
         "comments": 2,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
+        "avg_duration_s": 3,
+        "avg_pct": 10.76,
         "minutes": 0
       },
       "commented": true
@@ -1104,9 +1104,12 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-27T02:59:46.698793+00:00",
       "stats": {
-        "views": 1,
+        "views": 8,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 5,
+        "avg_pct": 18.13,
+        "minutes": 0
       },
       "commented": true
     },
@@ -1132,9 +1135,12 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-27T03:09:50.116167+00:00",
       "stats": {
-        "views": 0,
+        "views": 4,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 7,
+        "avg_pct": 26.899999999999995,
+        "minutes": 0
       },
       "commented": true
     },
@@ -1158,7 +1164,12 @@
       "question": "रउआ घर में तकनीक देख के पहिला बेर केकरा माथा पिसाला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-28T12:27:25.553804+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 3,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "Fufa Ji is offended that Bablu changed the WiFi password and did not tell him fi",
@@ -1179,7 +1190,12 @@
       "part": 1,
       "question": "रउआ घर में फूफा जी कतना जल्दी रूसेलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-11-29T13:00:20.727116+00:00"
+      "created_at": "2026-11-29T13:00:20.727116+00:00",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      }
     },
     {
       "company": "Lallan Chacha gets his first smartphone and cannot understand why every photo sh",
@@ -1200,9 +1216,14 @@
       "part": 1,
       "question": "रउआ घर में पहिला बेर स्मार्टफोन केकर हाथ में गइल रहे? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-11-29T13:18:01.336641+00:00"
+      "created_at": "2026-11-29T13:18:01.336641+00:00",
+      "stats": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0
+      }
     }
   ],
   "rejected_topics": [],
-  "channel_median_views": 11.0
+  "channel_median_views": 10.5
 }

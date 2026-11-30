@@ -1,15 +1,12 @@
-Welcome back to another edition of The Story Behind the Headline!
+Welcome back to another edition of The Story Behind the Headline, where we break down the week's biggest business news in plain English.
 
-**Anthropic IPO Pops 17%, Then Stocks Slide**
-Anthropic AI debuted at a valuation above 2 trillion dollars, setting a new record for an initial public offering. However, this huge deal size failed to stop a wider tech stock sell-off. 
-Watch: https://youtu.be/ZXKusiYTujc
+**New Tariffs Proposed on Imports From China**
+The Trump administration proposed a 20% tariff on China and Vietnam, subject to ongoing trade talks. This additional duty sits on top of existing rates and could climb higher if conditions aren't met, prompting investors to watch how the move reshapes stock valuations and global trade. Watch: https://youtu.be/fWeXUD9ec-o
 
-**Trump Data Center Ban Threatens Tech**
-Google faces major uncertainty after President Trump threatened steep tax penalties on U.S. tech firms building data centers abroad. The surprise announcement targets a massive planned investment in Finland while raising urgent questions about corporate fallout. 
-Watch: https://youtu.be/PhaifcsuCe8
+**Apple Memory Costs Squeeze Profit**
+Apple is lowering its gross margin guidance to between 45% and 46% due to rising memory price pressures. Manufacturing obligations jumped by nearly 60% in just three months, showing how supply chain costs directly impact major technology companies. Watch: https://youtu.be/zA_H7888gVk
 
-**Visa, Mastercard and JPMorgan Hit by a Vendor Data Breach**
-Hackers reached customer names, emails and some phone numbers held by third-party marketing vendors of Visa, Mastercard and JPMorgan. Fortunately, all three companies say no card numbers or financial data were taken. 
-Watch: https://youtu.be/FZ2eHlM7E3Y
+**Steve Eisman Issues AI Bubble Warning**
+Investor Steve Eisman warned that the artificial intelligence boom has become increasingly dependent on just two companies. His warning highlights growing concerns about market concentration and how much the broader tech sector relies on cloud revenue. Watch: https://youtu.be/FOb7_zOPnaY
 
-How are these tech market shifts affecting your retirement savings or investment plans this season?
+How do you think heavy import tariffs will impact the everyday items you buy?
