@@ -2748,7 +2748,8 @@
       "hook": "2.7 billion dollars.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-11-30T14:20:41.450329+00:00"
+      "created_at": "2026-11-30T14:20:41.450329+00:00",
+      "commented": true
     },
     {
       "company": "AI Stocks Rally as ChatGPT Turns 4",
@@ -2767,7 +2768,8 @@
       "hook": "Sixty-one billion user sessions.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-11-30T14:23:53.258427+00:00"
+      "created_at": "2026-11-30T14:23:53.258427+00:00",
+      "commented": true
     },
     {
       "company": "New Tariffs Test U.S.-China Trade Truce",
@@ -2788,7 +2790,67 @@
       "hook": "Twenty percent.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-11-30T14:26:44.429213+00:00"
+      "created_at": "2026-11-30T14:26:44.429213+00:00",
+      "commented": true
+    },
+    {
+      "company": "California Sues Berkshire's Pilot Unit for Gas Price Manipulation",
+      "angle": "How did California's lawsuit against Berkshire Hathaway's Pilot unit uncover alleged wholesale fuel market manipulation, and what does it mean for retail gas prices?",
+      "title": "California Current News: $1.87 Gas Spike #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "tuQrmLi6kF8",
+      "kind": "short",
+      "day": "2026-12-01",
+      "publish_at": "2026-12-01T19:30:00-05:00",
+      "warnings": [],
+      "question": "Does your household budget feel the squeeze from rising fuel costs?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "One dollar eighty-seven.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-01T21:58:27.514548+00:00"
+    },
+    {
+      "company": "Nvidia and AI Stocks Rebound in Wall Street Rally",
+      "angle": "What drove Nvidia and major AI stocks to recover their losses as Wall Street secured a three-day winning streak?",
+      "title": "Future of Nvidia Stock After Capitol Hill Hearing #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "vXF1-4RWYR4",
+      "kind": "short",
+      "day": "2026-12-01",
+      "publish_at": "",
+      "warnings": [
+        "Fact check removed 1 unsupported line(s)"
+      ],
+      "question": "Do you think private meetings with lawmakers affect long-term stock value?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Ten percent.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-01T22:01:48.890258+00:00"
+    },
+    {
+      "company": "MongoDB Earnings Beat Estimates Despite Late Stock Drop",
+      "angle": "Why did MongoDB shares fall in late trading despite reporting a 24% revenue jump and beating quarterly earnings estimates?",
+      "title": "MongoDB Stock Analysis on Q3 Results #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "ekWXx8p5H9A",
+      "kind": "short",
+      "day": "2026-12-01",
+      "publish_at": "",
+      "warnings": [],
+      "question": "What indicators do you look for first when evaluating a software stock?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Seven percent, gone.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-01T22:06:06.904738+00:00"
     }
   ],
   "rejected_topics": [],
