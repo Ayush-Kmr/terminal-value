@@ -1289,7 +1289,8 @@
       "part": 1,
       "question": "रउआ घर में ई जाड़ा में के सबसे जादे नहइला से डराला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-01T22:10:58.660519+00:00"
+      "created_at": "2026-12-01T22:10:58.660519+00:00",
+      "commented": true
     },
     {
       "company": "Bablu makes a reel of Fufa Ji sulking and it goes viral; now Fufa Ji is offended",
@@ -1310,7 +1311,51 @@
       "part": 1,
       "question": "रउआ घरे फूफा जी कवन बात पर सबसे बेसी रूसेलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-01T22:21:38.555092+00:00"
+      "created_at": "2026-12-01T22:21:38.555092+00:00",
+      "commented": true
+    },
+    {
+      "company": "A game of online Ludo between Chacha and Chachi turns into a full family court c",
+      "title": "जब ललन चाचा ऑनलाइन लूडो हार गइले 😂 | Bhojpuri Comedy",
+      "idea": "ludo-fight",
+      "characters": [
+        "lallan",
+        "phoolmati",
+        "bablu"
+      ],
+      "language": "bho",
+      "video_id": "0SrnWjlqNa4",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-03",
+      "runtime": 27.2,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में लूडो खेले में सबसे बेसी केकर गोटी कटेला? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-03T03:10:10.994795+00:00"
+    },
+    {
+      "company": "Chachi's first video call with her sister; she holds the phone to her ear and sh",
+      "title": "जब ललन चाचा वीडियो कॉल पर माई के चिला के बात  😂 | Bhojpuri Funny Video",
+      "idea": "video-call",
+      "characters": [
+        "lallan",
+        "phoolmati"
+      ],
+      "language": "bho",
+      "video_id": "JRWr4dOtfj4",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-03",
+      "runtime": 30.0,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में वीडियो कॉल पर केकरा चिल्ला के बात करे के आदत बा? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-03T03:20:05.634818+00:00"
     }
   ],
   "rejected_topics": [],
