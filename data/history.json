@@ -2810,7 +2810,8 @@
       "hook": "One dollar eighty-seven.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-01T21:58:27.514548+00:00"
+      "created_at": "2026-12-01T21:58:27.514548+00:00",
+      "commented": true
     },
     {
       "company": "Nvidia and AI Stocks Rebound in Wall Street Rally",
@@ -2831,7 +2832,8 @@
       "hook": "Ten percent.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-01T22:01:48.890258+00:00"
+      "created_at": "2026-12-01T22:01:48.890258+00:00",
+      "commented": true
     },
     {
       "company": "MongoDB Earnings Beat Estimates Despite Late Stock Drop",
@@ -2850,7 +2852,65 @@
       "hook": "Seven percent, gone.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-01T22:06:06.904738+00:00"
+      "created_at": "2026-12-01T22:06:06.904738+00:00",
+      "commented": true
+    },
+    {
+      "company": "Canada Auto Plant Tariffs",
+      "angle": "How are Canadian trade negotiators racing to save a major auto plant as new U.S. tariff threats loom?",
+      "title": "Canada Auto Tariffs Threaten 2025 Plants #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "keyAVJ6Rh5A",
+      "kind": "short",
+      "day": "2026-12-03",
+      "publish_at": "2026-12-03T19:30:00-05:00",
+      "warnings": [],
+      "question": "Would you buy a vehicle manufactured in Canada to support local workers?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Fifty percent tariffs threaten Canadian auto plants.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-03T03:02:02.813637+00:00"
+    },
+    {
+      "company": "Amazon Tech Layoffs",
+      "angle": "Why is Amazon slashing hundreds of additional corporate jobs amid ongoing Big Tech downsizing?",
+      "title": "How Amazon Quietly Cut Thousands Of Jobs #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "Lgdvb6B768o",
+      "kind": "short",
+      "day": "2026-12-03",
+      "publish_at": "2026-12-03T16:15:00-05:00",
+      "warnings": [],
+      "question": "Have you experienced longer wait times when dealing with major tech support lately?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Thirty thousand corporate jobs, gone in months at Amazon.",
+      "title_style": "curious",
+      "queue": "",
+      "created_at": "2026-12-03T03:05:21.682765+00:00"
+    },
+    {
+      "company": "FAA Air Traffic Control Oversight",
+      "angle": "What specific contractor oversights is the FAA addressing to prevent catastrophic disruptions in the U.S. air traffic network?",
+      "title": "Faa Air Traffic Probe Targets L3Harris #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "Do-i6X_6Pr4",
+      "kind": "short",
+      "day": "2026-12-03",
+      "publish_at": "2026-12-03T12:30:00-05:00",
+      "warnings": [],
+      "question": "Should companies that fail to hand over safety logs face federal penalties?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "November 13. All U.S.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-03T03:08:03.324361+00:00"
     }
   ],
   "rejected_topics": [],
