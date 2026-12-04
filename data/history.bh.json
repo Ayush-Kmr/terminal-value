@@ -1334,7 +1334,8 @@
       "part": 1,
       "question": "रउआ घर में लूडो खेले में सबसे बेसी केकर गोटी कटेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-03T03:10:10.994795+00:00"
+      "created_at": "2026-12-03T03:10:10.994795+00:00",
+      "commented": true
     },
     {
       "company": "Chachi's first video call with her sister; she holds the phone to her ear and sh",
@@ -1355,7 +1356,30 @@
       "part": 1,
       "question": "रउआ घर में वीडियो कॉल पर केकरा चिल्ला के बात करे के आदत बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-03T03:20:05.634818+00:00"
+      "created_at": "2026-12-03T03:20:05.634818+00:00",
+      "commented": true
+    },
+    {
+      "company": "Bablu tells the family he got a job \"work from home\" and Chacha thinks it means ",
+      "title": "जब ललन चाचा वर्क फ्रॉम होम बुझ गइलें 😂 | Bhojpuri AI Comedy",
+      "idea": "bablu-job",
+      "characters": [
+        "lallan",
+        "bablu",
+        "phoolmati"
+      ],
+      "language": "bho",
+      "video_id": "sXshBTF6e04",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-04",
+      "runtime": 31.7,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में वर्क फ्रॉम होम के असली मतलब केकरा नइखे बुझात? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-04T04:56:45.417573+00:00"
     }
   ],
   "rejected_topics": [],
