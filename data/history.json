@@ -2872,7 +2872,8 @@
       "hook": "Fifty percent tariffs threaten Canadian auto plants.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-03T03:02:02.813637+00:00"
+      "created_at": "2026-12-03T03:02:02.813637+00:00",
+      "commented": true
     },
     {
       "company": "Amazon Tech Layoffs",
@@ -2891,7 +2892,8 @@
       "hook": "Thirty thousand corporate jobs, gone in months at Amazon.",
       "title_style": "curious",
       "queue": "",
-      "created_at": "2026-12-03T03:05:21.682765+00:00"
+      "created_at": "2026-12-03T03:05:21.682765+00:00",
+      "commented": true
     },
     {
       "company": "FAA Air Traffic Control Oversight",
@@ -2910,7 +2912,65 @@
       "hook": "November 13. All U.S.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-03T03:08:03.324361+00:00"
+      "created_at": "2026-12-03T03:08:03.324361+00:00",
+      "commented": true
+    },
+    {
+      "company": "Jensen Huang Senate Grilling",
+      "angle": "Why did senators accuse Nvidia CEO Jensen Huang of selling out the country during a contentious Capitol Hill hearing over AI chip exports?",
+      "title": "Why Lawmakers Turned on Jensen Huang #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "jyjVrUQbgbA",
+      "kind": "short",
+      "day": "2026-12-04",
+      "publish_at": "2026-12-04T19:30:00-05:00",
+      "warnings": [],
+      "question": "How concerned are you that foreign militaries may hold an edge in artificial intelligence?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Twelve hours of intense Capitol Hill questioning.",
+      "title_style": "curious",
+      "queue": "",
+      "created_at": "2026-12-04T04:59:21.326253+00:00"
+    },
+    {
+      "company": "Quantum Panic Shakes Bitcoin",
+      "angle": "How did encryption security worries spark a sharp sell-off in Bitcoin while igniting a massive surge in quantum computing stocks?",
+      "title": "Quantum News: Bitcoin Falls 13% #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "3OKce5HloH8",
+      "kind": "short",
+      "day": "2026-12-04",
+      "publish_at": "2026-12-04T16:15:00-05:00",
+      "warnings": [],
+      "question": "Did the recent crypto price drop affect your investment plans?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "One point five trillion dollars, suddenly gone.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-04T05:11:11.347745+00:00"
+    },
+    {
+      "company": "Skydance Warner Bros Layoffs",
+      "angle": "How deep will workforce cuts reach as Skydance prepares massive layoffs following its mega-merger with Warner Bros?",
+      "title": "Skydance Warner Bros Layoffs: How Deep? #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "OP8KAeaeA2E",
+      "kind": "short",
+      "day": "2026-12-04",
+      "publish_at": "2026-12-04T12:30:00-05:00",
+      "warnings": [],
+      "question": "Have you ever worried about job cuts during a corporate merger?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Eighty-seven billion dollars.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-04T05:13:55.310899+00:00"
     }
   ],
   "rejected_topics": [],
