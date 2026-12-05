@@ -2932,7 +2932,8 @@
       "hook": "Twelve hours of intense Capitol Hill questioning.",
       "title_style": "curious",
       "queue": "",
-      "created_at": "2026-12-04T04:59:21.326253+00:00"
+      "created_at": "2026-12-04T04:59:21.326253+00:00",
+      "commented": true
     },
     {
       "company": "Quantum Panic Shakes Bitcoin",
@@ -2951,7 +2952,8 @@
       "hook": "One point five trillion dollars, suddenly gone.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-04T05:11:11.347745+00:00"
+      "created_at": "2026-12-04T05:11:11.347745+00:00",
+      "commented": true
     },
     {
       "company": "Skydance Warner Bros Layoffs",
@@ -2970,7 +2972,67 @@
       "hook": "Eighty-seven billion dollars.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-04T05:13:55.310899+00:00"
+      "created_at": "2026-12-04T05:13:55.310899+00:00",
+      "commented": true
+    },
+    {
+      "company": "Nvidia Regulatory Filing Delay",
+      "angle": "Why did an unexpected regulatory filing delay from Nvidia wipe out market momentum across Big Tech?",
+      "title": "Why Nvidia Stock Just Crashed 8% #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "zHDUH5RdqiU",
+      "kind": "short",
+      "day": "2026-12-05",
+      "publish_at": "2026-12-05T19:30:00-05:00",
+      "warnings": [
+        "Fact check removed 1 unsupported line(s)"
+      ],
+      "question": "Do you think market confidence in AI hardware is beginning to crack?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Eight percent of Nvidia vanished in hours.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-05T02:28:35.776898+00:00"
+    },
+    {
+      "company": "Palantir",
+      "angle": "How does Palantir make money, and how much of it comes from governments?",
+      "title": "How Does Palantir Actually Make Money? #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "caJvNED5PLo",
+      "kind": "short",
+      "day": "2026-12-05",
+      "publish_at": "2026-12-05T12:30:00-05:00",
+      "warnings": [],
+      "question": "Do you believe software giants will generate higher revenues than traditional industrial companies in the future?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Two point thirty-one billion dollars.",
+      "title_style": "curious",
+      "queue": "money-short:Palantir",
+      "created_at": "2026-12-05T02:34:59.818511+00:00"
+    },
+    {
+      "company": "24-Hour Stock Market Expansion",
+      "angle": "How will the push toward 22-hour weekday stock trading reshape market liquidity and overnight volatility for American retail investors?",
+      "title": "23 Hour Stock Market: What Changes? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "UXJNgM8W3CE",
+      "kind": "short",
+      "day": "2026-12-05",
+      "publish_at": "2026-12-05T16:15:00-05:00",
+      "warnings": [],
+      "question": "Would you trade stocks overnight?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Twenty-three hours.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-05T02:39:36.760970+00:00"
     }
   ],
   "rejected_topics": [],
