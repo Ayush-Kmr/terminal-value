@@ -2994,7 +2994,8 @@
       "hook": "Eight percent of Nvidia vanished in hours.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-05T02:28:35.776898+00:00"
+      "created_at": "2026-12-05T02:28:35.776898+00:00",
+      "commented": true
     },
     {
       "company": "Palantir",
@@ -3013,7 +3014,8 @@
       "hook": "Two point thirty-one billion dollars.",
       "title_style": "curious",
       "queue": "money-short:Palantir",
-      "created_at": "2026-12-05T02:34:59.818511+00:00"
+      "created_at": "2026-12-05T02:34:59.818511+00:00",
+      "commented": true
     },
     {
       "company": "24-Hour Stock Market Expansion",
@@ -3032,7 +3034,65 @@
       "hook": "Twenty-three hours.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-05T02:39:36.760970+00:00"
+      "created_at": "2026-12-05T02:39:36.760970+00:00",
+      "commented": true
+    },
+    {
+      "company": "Nvidia Sinks as Investors Rotate into Cybersecurity",
+      "angle": "Why are Wall Street funds dumping Nvidia shares and rotating billions into enterprise cybersecurity stocks as doubts over AI returns grow?",
+      "title": "Why Is Wall Street Dumping Nvidia? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "9b5pLym6VKA",
+      "kind": "short",
+      "day": "2026-12-06",
+      "publish_at": "2026-12-06T19:30:00-05:00",
+      "warnings": [],
+      "question": "Which tech development worries you more: automated surveillance or cracked encryption?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Twenty-seven percent surged into cybersecurity this week.",
+      "title_style": "curious",
+      "queue": "",
+      "created_at": "2026-12-06T01:40:15.627024+00:00"
+    },
+    {
+      "company": "Oracle",
+      "angle": "How does Oracle make money, and why did it bet so heavily on AI data centres?",
+      "title": "Oracle Stock: Becoming An AI Landlord #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "mdHtkc4fpjo",
+      "kind": "short",
+      "day": "2026-12-06",
+      "publish_at": "2026-12-06T12:30:00-05:00",
+      "warnings": [],
+      "question": "Do you think legacy software companies are taking on too much risk to fund the AI boom?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "$664 billion in signed contracts.",
+      "title_style": "search",
+      "queue": "money-short:Oracle",
+      "created_at": "2026-12-06T01:45:35.836226+00:00"
+    },
+    {
+      "company": "Salesforce Struggles to Monetize Its Big AI Bet",
+      "angle": "Why did Salesforce's latest financial results fail to convince Wall Street that its multi-billion-dollar push into AI agents is driving actual revenue growth?",
+      "title": "Where Is the Salesforce AI Revenue? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "Utd2r_yX6Rw",
+      "kind": "short",
+      "day": "2026-12-06",
+      "publish_at": "2026-12-06T16:15:00-05:00",
+      "warnings": [],
+      "question": "Do you believe software companies are rushing out artificial intelligence too quickly?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Six percent.",
+      "title_style": "curious",
+      "queue": "",
+      "created_at": "2026-12-06T01:49:32.593893+00:00"
     }
   ],
   "rejected_topics": [],
