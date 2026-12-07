@@ -3054,7 +3054,8 @@
       "hook": "Twenty-seven percent surged into cybersecurity this week.",
       "title_style": "curious",
       "queue": "",
-      "created_at": "2026-12-06T01:40:15.627024+00:00"
+      "created_at": "2026-12-06T01:40:15.627024+00:00",
+      "commented": true
     },
     {
       "company": "Oracle",
@@ -3073,7 +3074,8 @@
       "hook": "$664 billion in signed contracts.",
       "title_style": "search",
       "queue": "money-short:Oracle",
-      "created_at": "2026-12-06T01:45:35.836226+00:00"
+      "created_at": "2026-12-06T01:45:35.836226+00:00",
+      "commented": true
     },
     {
       "company": "Salesforce Struggles to Monetize Its Big AI Bet",
@@ -3092,7 +3094,65 @@
       "hook": "Six percent.",
       "title_style": "curious",
       "queue": "",
-      "created_at": "2026-12-06T01:49:32.593893+00:00"
+      "created_at": "2026-12-06T01:49:32.593893+00:00",
+      "commented": true
+    },
+    {
+      "company": "How Broadcom makes money",
+      "angle": "How does Broadcom make money from custom AI chips and networking, ahead of its 9 December results?",
+      "title": "How Does Broadcom Actually Make Money? #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "Kq0Srl-6VxY",
+      "kind": "short",
+      "day": "2026-12-07",
+      "publish_at": "2026-12-07T19:30:00-05:00",
+      "warnings": [],
+      "question": "Why do you think major technology companies adjust their hardware orders?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Sixteen billion dollars in three months.",
+      "title_style": "search",
+      "queue": "shorts:How Broadcom makes money",
+      "created_at": "2026-12-07T01:55:13.089589+00:00"
+    },
+    {
+      "company": "Trump Demands Giant Fed Rate Cut",
+      "angle": "Will the Federal Reserve bow to Donald Trump's escalating demands for a major rate cut after he declared the U.S. housing market dead?",
+      "title": "Trump Calls for Giant Fed Rate Cut #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "bvl7czQPdgc",
+      "kind": "short",
+      "day": "2026-12-07",
+      "publish_at": "2026-12-07T16:15:00-05:00",
+      "warnings": [],
+      "question": "How much does the cost of borrowing affect your financial decisions?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Thirty-nine countries.",
+      "title_style": "curious",
+      "queue": "",
+      "created_at": "2026-12-07T01:58:56.202041+00:00"
+    },
+    {
+      "company": "Anthropic Stumbles and Global AI Stock Sell-Off",
+      "angle": "Why are mounting monetization troubles at Anthropic triggering a sharp global sell-off in AI and semiconductor stocks across Asian and U.S. markets?",
+      "title": "Anthropic CEO and the Global Tech Crash #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "7_pPRI8woZI",
+      "kind": "short",
+      "day": "2026-12-07",
+      "publish_at": "2026-12-07T12:30:00-05:00",
+      "warnings": [],
+      "question": "Has recent market volatility affected your retirement plans?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "One trillion dollars.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-07T02:03:08.319421+00:00"
     }
   ],
   "rejected_topics": [],
