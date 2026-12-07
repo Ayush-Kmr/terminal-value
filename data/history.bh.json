@@ -49,9 +49,9 @@
         "views": 70,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 8,
-        "avg_pct": 34.32,
-        "minutes": 6
+        "avg_duration_s": 7,
+        "avg_pct": 30.15,
+        "minutes": 3
       }
     },
     {
@@ -890,9 +890,9 @@
         "views": 24,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 3,
-        "avg_pct": 11.24,
-        "minutes": 0
+        "avg_duration_s": 6,
+        "avg_pct": 19.71,
+        "minutes": 1
       },
       "commented": true
     },
@@ -921,8 +921,8 @@
         "views": 3,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
+        "avg_duration_s": 30,
+        "avg_pct": 93.75,
         "minutes": 0
       },
       "commented": true
@@ -978,12 +978,12 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-22T20:54:20.181711+00:00",
       "stats": {
-        "views": 18,
+        "views": 19,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 7,
-        "avg_pct": 34.08,
-        "minutes": 0
+        "avg_duration_s": 6,
+        "avg_pct": 30.519999999999996,
+        "minutes": 1
       },
       "commented": true
     },
@@ -1042,8 +1042,8 @@
         "views": 3,
         "likes": 0,
         "comments": 2,
-        "avg_duration_s": 6,
-        "avg_pct": 20.67,
+        "avg_duration_s": 4,
+        "avg_pct": 15.17,
         "minutes": 0
       },
       "commented": true
@@ -1104,12 +1104,12 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-27T02:59:46.698793+00:00",
       "stats": {
-        "views": 8,
+        "views": 10,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 5,
-        "avg_pct": 18.13,
-        "minutes": 0
+        "avg_duration_s": 10,
+        "avg_pct": 33.39,
+        "minutes": 1
       },
       "commented": true
     },
@@ -1138,8 +1138,8 @@
         "views": 4,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 7,
-        "avg_pct": 26.899999999999995,
+        "avg_duration_s": 8,
+        "avg_pct": 27.589999999999996,
         "minutes": 0
       },
       "commented": true
@@ -1168,7 +1168,10 @@
       "stats": {
         "views": 3,
         "likes": 0,
-        "comments": 1
+        "comments": 1,
+        "avg_duration_s": 5,
+        "avg_pct": 23.1,
+        "minutes": 0
       }
     },
     {
@@ -1194,7 +1197,10 @@
       "stats": {
         "views": 0,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
       },
       "commented": true
     },
@@ -1219,9 +1225,12 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-29T13:18:01.336641+00:00",
       "stats": {
-        "views": 4,
+        "views": 7,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 8,
+        "avg_pct": 32.18,
+        "minutes": 0
       },
       "commented": true
     },
@@ -1246,7 +1255,15 @@
       "question": "रउआ घर में छोटका केकर फोन चुपके से सुने ला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-30T14:34:26.886607+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 22,
+        "likes": 1,
+        "comments": 1,
+        "avg_duration_s": 11,
+        "avg_pct": 50.66,
+        "minutes": 3
+      }
     },
     {
       "company": "Chachi books an online doctor appointment and the doctor sees only Chacha's mous",
@@ -1268,7 +1285,15 @@
       "question": "रउआ घर में वीडियो कॉल के केकरा से डर लागे ला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-30T14:54:32.824767+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "In the cold winter, Chacha invents a hundred excuses to skip his bath; Chachi ha",
@@ -1290,7 +1315,15 @@
       "question": "रउआ घर में ई जाड़ा में के सबसे जादे नहइला से डराला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-01T22:10:58.660519+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 1,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 4,
+        "avg_pct": 12.9,
+        "minutes": 0
+      }
     },
     {
       "company": "Bablu makes a reel of Fufa Ji sulking and it goes viral; now Fufa Ji is offended",
@@ -1312,7 +1345,15 @@
       "question": "रउआ घरे फूफा जी कवन बात पर सबसे बेसी रूसेलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-01T22:21:38.555092+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 9,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 13,
+        "avg_pct": 44.56,
+        "minutes": 0
+      }
     },
     {
       "company": "A game of online Ludo between Chacha and Chachi turns into a full family court c",
@@ -1335,7 +1376,15 @@
       "question": "रउआ घर में लूडो खेले में सबसे बेसी केकर गोटी कटेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-03T03:10:10.994795+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 3,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 26,
+        "avg_pct": 94.29,
+        "minutes": 0
+      }
     },
     {
       "company": "Chachi's first video call with her sister; she holds the phone to her ear and sh",
@@ -1357,7 +1406,15 @@
       "question": "रउआ घर में वीडियो कॉल पर केकरा चिल्ला के बात करे के आदत बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-03T03:20:05.634818+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 6,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "Bablu tells the family he got a job \"work from home\" and Chacha thinks it means ",
@@ -1380,7 +1437,12 @@
       "question": "रउआ घर में वर्क फ्रॉम होम के असली मतलब केकरा नइखे बुझात? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-04T04:56:45.417573+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "Chacha buys an electric scooter and keeps looking for where to put petrol; Bablu",
@@ -1402,7 +1464,12 @@
       "question": "रउआ घरे केहू बिना सिखले गाड़ी चलावे के होशियारी देखावेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-05T12:37:45.062497+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "Chacha dreams he won one crore rupees and starts spending it at breakfast, until",
@@ -1423,9 +1490,14 @@
       "part": 1,
       "question": "रउआ घर में सपना में कौन-कौन राजा बन जाला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-06T13:04:21.172271+00:00"
+      "created_at": "2026-12-06T13:04:21.172271+00:00",
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0
+      }
     }
   ],
   "rejected_topics": [],
-  "channel_median_views": 10.5
+  "channel_median_views": 10.0
 }
