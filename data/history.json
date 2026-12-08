@@ -3236,7 +3236,8 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
     },
     {
       "company": "Trump Demands Giant Fed Rate Cut",
@@ -3260,7 +3261,8 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
     },
     {
       "company": "Anthropic Stumbles and Global AI Stock Sell-Off",
@@ -3284,7 +3286,65 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
+    },
+    {
+      "company": "Nasdaq 2% Tech Selloff Led by Nvidia",
+      "angle": "Why is a renewed tech sell-off led by Nvidia dragging down the Nasdaq 100 by 2% ahead of the Federal Reserve meeting?",
+      "title": "Nasdaq 100 Stocks: Nvidia Leads Drop #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "6zxpvYsRkDI",
+      "kind": "short",
+      "day": "2026-12-08",
+      "publish_at": "2026-12-08T19:30:00-05:00",
+      "warnings": [],
+      "question": "How are you adjusting your budget before the next interest rate decision?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Seven percent.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-08T02:58:14.243896+00:00"
+    },
+    {
+      "company": "Trump TikTok Settlement Money for Arch Funding",
+      "angle": "Can Donald Trump legally use a TikTok settlement payout to fund a national architectural project, and what are the economic implications?",
+      "title": "Trump TikTok Settlement: Legal to Use? #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "AiWAeIuwEEE",
+      "kind": "short",
+      "day": "2026-12-08",
+      "publish_at": "2026-12-08T16:15:00-05:00",
+      "warnings": [],
+      "question": "How closely should watchdogs monitor how government settlement money is spent?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Three hundred million dollars.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-08T03:01:08.337071+00:00"
+    },
+    {
+      "company": "Stocks Tune Out Trump Tariffs Ahead of Fed",
+      "angle": "Why are global and US stock markets suddenly tuning out Donald Trump's tariff threats as investors fixate entirely on Fed rate decisions?",
+      "title": "Will Tariff Rate Hikes Stall Fed Cuts? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "KLmUeAnwXQE",
+      "kind": "short",
+      "day": "2026-12-08",
+      "publish_at": "2026-12-08T12:30:00-05:00",
+      "warnings": [],
+      "question": "Do you think government trade policies affect your daily grocery bill?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Twenty percent tariffs loom on global goods.",
+      "title_style": "curious",
+      "queue": "",
+      "created_at": "2026-12-08T03:04:28.990800+00:00"
     }
   ],
   "rejected_topics": [],
