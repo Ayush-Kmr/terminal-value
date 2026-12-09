@@ -1539,7 +1539,8 @@
       "part": 1,
       "question": "रउआ घर में लाइट कटे पर सबसे पहिले के चिल्लाला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-08T15:27:34.098442+00:00"
+      "created_at": "2026-12-08T15:27:34.098442+00:00",
+      "commented": true
     },
     {
       "company": "Fufa Ji refuses to eat until he gets \"his\" special chair, which Chacha secretly ",
@@ -1561,7 +1562,51 @@
       "part": 1,
       "question": "रउआ घर में मेहमानन के कौन बात पर सबसे बेसी गुस्सा आवेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-08T15:37:06.060481+00:00"
+      "created_at": "2026-12-08T15:37:06.060481+00:00",
+      "commented": true
+    },
+    {
+      "company": "The doctor puts Chacha on a diet, and he tries to prove that litti chokha counts",
+      "title": "जब ललन चाचा लिट्टी के सलाद कहलें 😂 | Bhojpuri Comedy",
+      "idea": "diet-plan",
+      "characters": [
+        "lallan",
+        "phoolmati"
+      ],
+      "language": "bho",
+      "video_id": "lCh3PKPJJNE",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-10",
+      "runtime": 26.3,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में केकर डाइट हमेशा खाए के बाद शुरू होला? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-09T17:48:12.316111+00:00"
+    },
+    {
+      "company": "Fufa Ji came for two days and is now in his third week; Chacha and Chachi plan i",
+      "title": "जब ललन चाचा फूफा जी के भगावे के जुगाड़ कईलें 😂 | Bhojpuri Funny Video",
+      "idea": "fufa-extra-week",
+      "characters": [
+        "lallan",
+        "fufa",
+        "phoolmati"
+      ],
+      "language": "bho",
+      "video_id": "lVqFpHoQedQ",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-10",
+      "runtime": 34.7,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में मेहमान कतना दिन रुक के जाेलें? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-09T18:03:07.105172+00:00"
     }
   ],
   "rejected_topics": [],
