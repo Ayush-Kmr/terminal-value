@@ -280,7 +280,7 @@ def titles(cfg: Config, company: str, angle: str, best_fact: str,
     for t in out:
         t["searches"] = searches
         t["summary"] = _clean_summary(t.get("summary", ""))
-        t["summary"] = _proper_case(t["summary"], company)
+        t["summary"] = _proper_case(t["summary"], company, facts)
         t["summary"] = t["summary"][:1].upper() + t["summary"][1:]
     return out
 
@@ -300,11 +300,27 @@ def _clean_summary(text: str) -> str:
     return out
 
 
-def _proper_case(text: str, company: str) -> str:
+def _proper_case(text: str, company: str, facts: list[str] | None = None) -> str:
     """Names copied from a lower-case search phrase get their capitals back:
     "Arista networks stock climbed", "cost of living usa" (2026-11-04 uploads)."""
     if company and not company.islower():
         text = re.sub(re.escape(company), company, text, flags=re.I)
+    # Names the research writes with a capital in mid-sentence, and never in
+    # lower case, get it back too: "Federal reserve rate explained..." opened
+    # a description on 2026-12-10 ("The Federal Reserve raised..." in the facts).
+    names: dict[str, str] = {}
+    lower: set[str] = set()
+    sentences = [x for f in facts or [] for x in re.split(r"(?<=[.!?:;])\s+", str(f))]
+    for sentence in sentences:
+        for i, w in enumerate(re.findall(r"[A-Za-z][A-Za-z'-]+", sentence)):
+            if w.islower():
+                lower.add(w)
+            elif i and w[0].isupper() and w[1:].islower() and len(w) > 2 \
+                    and w.lower() not in SMALL_WORDS:
+                names.setdefault(w.lower(), w)
+    for low, word in names.items():
+        if low not in lower:
+            text = re.sub(rf"\b{re.escape(low)}\b", word, text)
     # re.I: a summary opened "Ai bubble market concerns..." (audit 2026-12-10)
     # because only lower-case "ai" was matched.
     return re.sub(r"\b(usa|uk|ai|fed|rbi|ceo|ipo|gdp)\b",
@@ -394,6 +410,10 @@ def description(cfg: Config, summary: str, chapter_text: str, sources: list[dict
         parts.append(label + "\n" + "\n".join(f"• {f}" for f in facts[:7]))
     if cfg.get_path("channel.cta"):
         links = [str(x) for x in cfg.get_path("channel.links", []) or [] if x]
+        # A link the summary already carries (format.short.more_line) is not
+        # repeated: the subscribe link showed twice on 2026-12-10.
+        links = [x for x in links
+                 if not any(u in summary for u in re.findall(r"https?://\S+", x))]
         parts.append("\n".join([cfg.get_path("channel.cta").strip(), *links]))
 
     lines = []
