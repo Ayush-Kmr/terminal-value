@@ -74,8 +74,8 @@ Both workflows cron at `30 3 * * *` UTC. GitHub often starts them hours late (ar
 
 | Day | English | Bhojpuri |
 |---|---|---|
-| Every day but a long Sunday | **3 "Today's Number" Shorts** at 12:30, 16:15 and 19:30 ET (`format.short.per_day: 3`, strategy 2026-11-27). News stories take the latest free slots (`day_slot(latest=True)`). On weekends one is a "How X makes money" Short (`second: money`, `second_days: [saturday, sunday]`, from `data/money.yaml`), which takes 12:30. | **2 skits** at 12:30 and 19:30 IST, every day including Sunday (`skit.per_day: 2`), all from the idea bank (`skit.trending.per_day: 0`). |
-| Every other Sunday | **1 long video**, public 11:00 ET, no Shorts (`format.long.days: [sunday]`, `every_weeks: 2`, `week_anchor: 2026-12-13`, `with_shorts: 0`). Story: a ≥300-view Short of the week, else the next queued long entry. | No long video (`format.long.days: []` in `channels/bh.yaml`); `skit.weekly` only by hand |
+| Every day (Sundays too since 2026-12-10) | **3 "Today's Number" Shorts** at 12:30, 16:15 and 19:30 ET (`format.short.per_day: 3`, strategy 2026-11-27). News stories take the latest free slots (`day_slot(latest=True)`). On weekends one is a "How X makes money" Short (`second: money`, `second_days: [saturday, sunday]`, from `data/money.yaml`), which takes 12:30. | **2 skits** at 12:30 and 19:30 IST, every day including Sunday (`skit.per_day: 2`), all from the idea bank (`skit.trending.per_day: 0`). |
+| Long videos | **Paused** (audit 2026-12-10: the last 3 got 4–10 views, 3–21% watched): `format.long.days: []`. To restart, set `[sunday]` again (`every_weeks: 2`, `week_anchor`, `with_shorts: 0` are kept); restart when a Short passes 1,000 views or the channel reaches ~500 subscribers. While paused, Shorts carry `format.short.more_line` (subscribe + Shorts tab) instead of a deep-dive link. | No long video (`format.long.days: []` in `channels/bh.yaml`); `skit.weekly` only by hand |
 
 Timing logic (`src/upload.py`):
 - **`publish_day`:** "today" means channel time now + 4 h.
@@ -108,7 +108,7 @@ Timing logic (`src/upload.py`):
       - `ends_clean`.
    4. `factcheck.check`, then `add_follow_line` (a follow ask before the last sentence).
    5. `voice.narrate_shots`, `assets.gather`, `render.build_shot_clips`, `concat_with_audio`.
-   6. `seo.titles` (max 40 characters), `set_title`, `seo.pick_delivered`, then `shorts.standalone` (headline plate, captions, 58 s cap).
+   6. `seo.titles` (max 70 characters, the number required, search style only since 2026-12-10; the on-screen headline is `screen_headline`, the part before a colon when it keeps the number), `set_title`, `seo.pick_delivered`, then `shorts.standalone` (headline plate, captions, 58 s cap).
    7. Upload: `upload.upload`, `upload_captions`, `add_to_playlists`, `engage.localise` (es/hi titles), `state.record_episode`, and a Telegram report.
 
 ### Long day (Sunday): `produce`
@@ -232,7 +232,7 @@ Timing logic (`src/upload.py`):
 | `render.py` | ffmpeg assembly. `XFADE=0.4` s overlaps; `visuals.hard_cuts` for the skits; the "News Package" layer (strap, bug, tabs) on long videos; Ken Burns on stills. `pick_music` is chosen by the story; `music_credit` writes the CC credit. |
 | `shorts.py` | `finish()` adds the headline plate and captions and caps at **58 s**. `standalone()` is for Shorts rendered 9:16 from the start. `cut()` / `build_all()` cut Shorts from a long video (only used for a manual topic). |
 | `assets.py`, `visuals/` | Visuals per shot. `motion.py`: stat, quote, timeline, chart and document cards, lower thirds, the News Package. `stock.py`: Wikimedia first for real people and places; Pixabay (Pexels has no key). `ai_images.py`: Cloudflare FLUX with a Pollinations fallback (English only). |
-| `seo.py` | Title max 90 characters (long) and 40 (Short). Lint covers clickbait words, the subject coming first and unsupported numbers. Also `pick_delivered`; a description built from parts (summary, chapters, facts, CTA, sources, credits, AI disclosure); 3 hashtags; tags; chapters ("Label: subject"). |
+| `seo.py` | Title max 90 characters (long) and 70 (Short; subject and number in the first 40). Lint covers clickbait words, the subject coming first and unsupported numbers. Also `pick_delivered`; a description built from parts (summary, chapters, facts, CTA, sources, credits, AI disclosure); 3 hashtags; tags; chapters ("Label: subject"). |
 | `thumbnail.py` | `story_layout` and others. The thumbnail never repeats the title's figure or words. A queue entry can fix `thumb_text`, `thumb_figure` and `thumb_entity`. |
 | `upload.py` | Data API v3 (see §2). `title_series` regex playlists ("Why Is It So Expensive?", "How It Makes Money"); `topic_playlists` by whole-word match; language playlists. `_safe` strips `<` and `>` and limits by bytes (Devanagari is 3 bytes a character). |
 | `engage.py` | `post_questions`: the question comment, with a link to the deep dive. `localise`: es/hi titles and subtitles (`localize.languages`; each caption costs 400 quota units). |
@@ -289,7 +289,7 @@ Timing logic (`src/upload.py`):
 - **`data/queue.yaml`**: stories that go ahead of the automatic picks, under `long:` and `shorts:`.
   - Fields: `topic`, `title`, `angle`, `search_query`, `keywords`, `history`, `wiki_title`, `collapse`, `not_before`, `not_after` (drops a missed event Short), `ahead_of_best_short`, `proven_hook`, `proven_views`, `thumb_text`, `thumb_figure`, `thumb_entity`.
   - An entry leaves the queue once its `"<kind>:<topic>"` key is in history.
-- **`data/money.yaml`**: "How X makes money" Shorts (fixed titles of at most 40 characters). **`data/evergreen.yaml`**: explainer topics for long videos and question Shorts. Both are tracked by `queue` keys (`money-short:`, `evergreen-short:`).
+- **`data/money.yaml`**: "How X makes money" Shorts (fixed titles of at most 40 characters; consumer-known names first since 2026-12-10; India topics under `parked:`, which the pipeline does not read). **`data/evergreen.yaml`**: explainer topics for long videos and question Shorts. Both are tracked by `queue` keys (`money-short:`, `evergreen-short:`).
 - **`data/bhojpuri_ideas.yaml`**: skit premises (§4).
 - **`data/history*.json`**: written by the bot. Never hand-edit while a run is going.
 - **Prose files:**
@@ -359,3 +359,4 @@ CHANNEL=bh .venv/bin/python main.py --skit --topic "<premise>" --no-upload
 - [ ] **18–21 Nov: GTA 6 launch-week Shorts** (queued 17 Nov in `data/queue.yaml`, one a day at 20:00 ET: day-one sales forecast, Take-Two revenue, the $79.99 price, first sales figures). Business angle only; Ayush chose this over a new gaming channel. Check their views on 24 Nov: 1,000+ each would justify a dedicated channel.
 - [ ] `OPENAI_API_KEY` is still missing: the research fallback when Gemini's search allowance runs out.
 - [ ] Deleting the old Tamil videos needs Ayush's OK.
+- [ ] **Audit 2026-12-10** (`reports/audit-2026-12-10.md`). Check on about 4 Jan: Short median 90+, search 20%+ of views, suggested 5%+, 25+ subscribers in 28 days. Queued: Oracle results Short 15 Dec, Micron 18 Dec (date unconfirmed), "2026's Biggest Numbers" 27–31 Dec. Retitled 3 mismatched Shorts on 10 Dec (`9b5pLym6VKA`, `R4kghVb5Kfk`, `KLmUeAnwXQE`); their es/hi localised titles are still the old ones. By hand in Studio: related-video links on Shorts, business email in About.

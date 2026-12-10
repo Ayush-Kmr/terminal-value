@@ -30,8 +30,8 @@ This one repo runs two YouTube channels automatically from GitHub Actions. There
 
 | Day | English | Bhojpuri |
 |---|---|---|
-| **Every other Sunday** (13 Dec, 27 Dec, … ; `format.long.every_weeks: 2`, `week_anchor: 2026-12-13`, so 29 Nov too) | **1 long video and no Shorts.** Public at 11:00 ET. Topic: the week's most-viewed Short if it has **≥300 views**, else the next `data/queue.yaml` long entry (Fed + Broadcom for 13 Dec, 2026 year in review for 27 Dec). | No long video any more (`days: []` in `channels/bh.yaml`; both compilations got 0 views). |
-| **Every other day** | **3 "Today's Number" Shorts** at 12:30, 16:15 and 19:30 ET. Weekdays: all trending (AI and Big Tech money first). Weekends: one is a "How Does X Actually Make Money?" Short from `data/money.yaml` (`second: money`, `second_days: [saturday, sunday]`). | **2 skits** every day at 12:30 and 19:30 IST, all from the idea bank (trending-chart skits off, `skit.trending.per_day: 0`). |
+| **Long videos: paused** (audit 2026-12-10; `format.long.days: []`) | None. The last 3 got 10, 4 and 7 views. Restart (`days: [sunday]`) when a Short passes 1,000 views or the channel reaches ~500 subscribers. The year review becomes the "2026's Biggest Numbers" Shorts series, 27–31 Dec. | No long video any more (`days: []` in `channels/bh.yaml`; both compilations got 0 views). |
+| **Every day** | **3 "Today's Number" Shorts** at 12:30, 16:15 and 19:30 ET. Weekdays: all trending (AI and Big Tech money first). Weekends: one is a "How Does X Actually Make Money?" Short from `data/money.yaml` (`second: money`, `second_days: [saturday, sunday]`). | **2 skits** every day at 12:30 and 19:30 IST, all from the idea bank (trending-chart skits off, `skit.trending.per_day: 0`). |
 
 How the timing works (`src/upload.py`):
 - **`publish_day`:** "today" means channel time now + 4 h. The 03:30 UTC cron really starts at about 11:30 UTC, roughly 8 hours late.
@@ -158,10 +158,16 @@ CHANNEL=bh .venv/bin/python main.py --skit --no-upload
 - **Shipped:** 3 Shorts a day at 12:30/16:15/19:30 ET, long every other Sunday from a ≥300-view Short, number-first "Today's Number" opening, weekend money Shorts, AI/Big Tech priority in the picker, no "Why X Stock Moved" fallback, duplicate-title guard, hashtag casing and `#stocks`, long titles under 60 characters penalised; Bhojpuri 2-part titles, channel hashtags, a different weekly title, no trending-chart skits, no long day.
 - **Targets for 25 Dec:** English Short median 60+, 25+ subscribers in 28 days; Bhojpuri skit median 30+.
 
+### Audit 2026-12-10 (/youtube audit + ideate)
+- **English:** 148 videos, 14 subscribers (+10/−2 in 28 days, 0.12% of 8,148 views), Short median **51.5 → 76** after the 27 Nov strategy, Shorts 54.5% watched. Traffic: Shorts feed 81%, search 15% (was 23%, 37%), suggested 2%. Long videos 4–10 views. Grades: SEO D, performance C, strategy C, monetisation F; overall **D+** (was D). Full report: `reports/audit-2026-12-10.md`.
+- **Shipped:** Short titles up to 70 characters with the number required and no "curious" style; summary/hashtag fixes (`#TodaysNumber`); long videos paused and the Enron deep-dive link replaced by subscribe + Shorts tab; picker rules (named-leader test, never bend a story into the niche); Oracle/Micron results Shorts and the year-end series queued; money.yaml re-ranked, India topics parked; 3 mismatched Shorts retitled.
+- **Targets for ~4 Jan:** Short median 90+, search 20%+, suggested 5%+, 25+ subscribers in 28 days.
+
 ## 8. Open items and to-dos
 
 - [ ] **Newsletter:** set up a Substack (Ayush, by hand) and add its signup link to `channel.links` in `config.yaml` and to a pinned comment. `src/newsletter.py` already drafts it weekly.
-- [ ] **Micron's December results date is unconfirmed** (17 Dec expected); the Micron money Short is queued for 14 Dec.
+- [ ] **Micron's December results date is unconfirmed** (17 Dec in most calendars, 23 Dec in one); the money Short is queued for 14 Dec and the results Short for 18 Dec (`not_after` drops it if Micron has not reported).
+- [ ] **By hand in Studio (audit 2026-12-10):** set each Short's related video to the cluster winner (Nvidia → `Nvidia Stock Clash in White House Room`; Washington/tariffs → `Kevin Hassett Departure Rumors Explained`; disruptions → the FAA ground stop); add a business email to About; re-run the Brand workflow so the About text drops the Sunday deep dive.
 
 - [ ] **Lip-sync work in progress (SadTalker, CPU) is not committed.** It lives only in the working tree, with a backup in `git stash` "lipsync-wip".
   - Files: `scripts/lipsync.py`, `requirements-lipsync.txt`, and changes to `episode.yml`, `.gitignore`, `channels/bh.yaml`, `src/animate.py`, `src/skit.py`.
@@ -194,4 +200,5 @@ CHANNEL=bh .venv/bin/python main.py --skit --no-upload
 | 2026-11-27 | **Strategy: "Today's Number", 3 Shorts a day, long every other Sunday; Bhojpuri 2 skits daily, no long day.** From the 2026-11-25 audit (/youtube audit, strategy, calendar, hook). |
 | 2026-11-27 | **Story picker asks for 3 spare stories (was 1)**: runs on 21, 23-25 Nov lost 1-3 Shorts each to the 2-trusted-source check with no spare left. `trending.spares`. |
 | 2026-11-27 | **Event Shorts queued: Fed decision + Broadcom results (10 Dec), November CPI (11 Dec).** No fixed titles (the title must carry the real figure); new queue field `not_after` drops them if their day is missed. |
+| 2026-12-10 | **Audit: long videos paused, Short titles 70 characters with the number, Shorts link to subscribe + Shorts tab, picker rules, Oracle/Micron/year-end Shorts queued, money.yaml re-ranked, 3 Shorts retitled.** `reports/audit-2026-12-10.md`. |
 | 2026-11-10 | **New cadence: Sunday 1 long video, Mon–Sat 4 Shorts, on both channels.** Audit fixes, Fufa Ji, series, hook work (`de761fa` … `4942e88`). |
