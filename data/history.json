@@ -3464,7 +3464,8 @@
       "hook": "Fifty-five per cent.",
       "title_style": "curious",
       "queue": "",
-      "created_at": "2026-12-10T04:27:04.286082+00:00"
+      "created_at": "2026-12-10T04:27:04.286082+00:00",
+      "commented": true
     }
   ],
   "rejected_topics": [],
