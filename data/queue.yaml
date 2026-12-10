@@ -137,6 +137,88 @@ shorts:
       most, and what it means for the Fed's next move. Never investing advice.
     search_query: "November 2026 CPI inflation report"
     keywords: [cpi report, inflation november 2026, cpi inflation, consumer prices]
+  # Audit 2026-12-10 (/youtube audit + ideate): results Shorts for the two AI
+  # names reporting next week, the morning after each report. Dates from
+  # Earnings Whispers / Atlas Stocks calendars: Oracle Mon 14 Dec after the
+  # close; Micron Thu 17 Dec after the close (one calendar says 23 Dec; if it
+  # has not reported, not_after drops the entry). No fixed titles: the title
+  # must carry the real figure from the release.
+  - topic: "Oracle December results"
+    not_before: 2026-12-15
+    not_after: 2026-12-15
+    angle: >-
+      Oracle reported its quarterly results after the close on 14 December 2026.
+      Open on the one number that matters most for its AI data-centre bet (its
+      cloud revenue, its order backlog or its capital spending, whichever the
+      release made the headline), then the twist: how the stock moved after
+      hours and what it said about paying for the build-out. Never investing advice.
+    search_query: "Oracle quarterly results December 2026 cloud revenue backlog"
+    keywords: [oracle earnings, oracle stock, oracle ai data center, oracle cloud revenue]
+  - topic: "Micron December results"
+    not_before: 2026-12-18
+    not_after: 2026-12-18
+    angle: >-
+      Micron reported its quarterly results after the close on 17 December 2026.
+      Open on its revenue or its AI memory (HBM) figure, then the twist: what the
+      AI demand for memory means for chip prices and for the stock after hours.
+      Never investing advice.
+    search_query: "Micron quarterly results December 2026 HBM revenue"
+    keywords: [micron earnings, micron stock, micron hbm, ai memory chips]
+  # "2026's Biggest Numbers" (audit 2026-12-10): a 5-Short year-end series in
+  # place of the paused long video, one a day 27-31 Dec, built on the stories
+  # this channel's viewers already chose (FAA 1,018 views, the AI sell-off 622,
+  # Nvidia 943). history: true, because each looks back over weeks or months.
+  - topic: "2026 biggest numbers: the AI sell-off"
+    not_before: 2026-12-27
+    not_after: 2026-12-27
+    history: true
+    angle: >-
+      2026's biggest numbers, part 1: the AI sell-off. Open on the size of the
+      market value wiped out in the year's worst AI sell-off, then the twist:
+      where those stocks ended the year. Never investing advice.
+    search_query: "AI stock sell-off 2026 market value wiped out Nasdaq"
+    keywords: [ai stocks, ai stocks 2026, ai bubble 2026, stock market 2026, nasdaq 2026]
+  - topic: "2026 biggest numbers: Nvidia"
+    not_before: 2026-12-28
+    not_after: 2026-12-28
+    history: true
+    angle: >-
+      2026's biggest numbers, part 2: Nvidia. Open on the one number that sums up
+      Nvidia's year (its market value at the peak, or its biggest one-day move),
+      then the twist: the fight in Washington that shook the stock. Never
+      investing advice.
+    search_query: "Nvidia 2026 year market value Jensen Huang"
+    keywords: [nvidia stock, nvidia 2026, jensen huang, nvidia market cap]
+  - topic: "2026 biggest numbers: the FAA ground stop"
+    not_before: 2026-12-29
+    not_after: 2026-12-29
+    history: true
+    angle: >-
+      2026's biggest numbers, part 3: the nationwide FAA ground stop. Open on the
+      number of flights halted, then the twist: what it cost airlines and
+      travellers and what changed afterwards. Never investing advice.
+    search_query: "FAA nationwide ground stop 2026 flights halted cost"
+    keywords: [faa ground stop, flights cancelled 2026, air traffic control, airlines]
+  - topic: "2026 biggest numbers: the Fed"
+    not_before: 2026-12-30
+    not_after: 2026-12-30
+    history: true
+    angle: >-
+      2026's biggest numbers, part 4: the Fed. Open on where the federal funds
+      rate ended 2026 compared with where it started, then the twist: what that
+      did to mortgage rates. Never investing advice.
+    search_query: "Federal Reserve 2026 interest rate decisions year review"
+    keywords: [federal reserve, fed rate 2026, federal reserve 2026, interest rates 2026, mortgage rates]
+  - topic: "2026 biggest numbers: the biggest IPO"
+    not_before: 2026-12-31
+    not_after: 2026-12-31
+    history: true
+    angle: >-
+      2026's biggest numbers, part 5: the year's biggest stock market listing.
+      Open on how much it raised or its first-day value, then the twist: where
+      its shares ended the year. Never investing advice.
+    search_query: "biggest IPO of 2026 raised first day valuation"
+    keywords: [biggest ipo, biggest ipo 2026, ipo 2026, stock market 2026, new listings]
   # Calendar 2026-11-27: earnings previews the trading day before each report.
   - topic: "How Broadcom makes money"
     not_before: 2026-12-07        # results after the close on Wed 9 Dec

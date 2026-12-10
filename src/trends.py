@@ -140,6 +140,21 @@ US_RULES = """- Choose American and global business stories: markets, big tech a
   sell-off, data centres, Fed and tariff shocks hitting US markets). Among
   stories of similar size, the one inside that niche wins. Every pick needs
   a named company, person or agency AND one big number for the first line.
+- Audit 2026-12-10 (Short medians by cluster): Nvidia or Jensen Huang 137
+  views, Washington against business (the White House, the Fed chair race,
+  tariffs, Congress hearings, an agency like the FAA hitting a famous company
+  or ordinary Americans) 123, generic AI or Big Tech news with no single
+  name 49, price explainers 45, games 15. Make about half the picks Nvidia,
+  a NAMED leader under pressure, or a Washington-against-business clash.
+- The named-leader test: the first line can say who did what and the number
+  ("Jensen Huang lost $X", not "AI stocks fell"). All five of the channel's
+  best Shorts pass it. Skip a story that cannot.
+- Never bend a story into the niche. A cybersecurity story is a cybersecurity
+  story: putting Nvidia in its title ("Why Is Wall Street Dumping Nvidia?",
+  audit 2026-12-10) misleads viewers and YouTube suppresses mismatches.
+- Rank last as well: single earnings recaps of lesser-known companies
+  (CrowdStrike 23 views, Salesforce 28) and India-only stories (India is 4%
+  of this channel's views).
 - Frame the story around the size of the money and what happens next. A big
   open question beats a recap."""
 

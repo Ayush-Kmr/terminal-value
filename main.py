@@ -380,7 +380,7 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
     # Spending Spree" went up twice (audit 2026-11-25, 4 views each).
     best["title"] = seo.unused_title(best["title"], [o["title"] for o in options],
                                      [e.get("title", "") for e in state.load().get("episodes", [])])
-    headline = latin_only(best["title"]) or best.get("thumb_text") or company
+    headline = latin_only(screen_headline(best["title"])) or best.get("thumb_text") or company
     short = shorts.standalone(cfg, video, shot_list, workdir,
                               headline, best["title"], language,
                               series=upload.title_series(cfg, best["title"]))
@@ -389,6 +389,8 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
         lead += f"\n\nWatch the full story: {story['parent_url']}"
     elif story.get("deep_dive"):
         lead += f"\n\nThis week's deep dive: {story['deep_dive']}"
+    elif cfg.get_path("format.short.more_line"):
+        lead += "\n\n" + str(cfg.get_path("format.short.more_line")).strip()
     short["description"] = seo.description(
         cfg, lead, "",
         [s if isinstance(s, dict) else s.__dict__ for s in fb.sources][:6],
@@ -409,8 +411,24 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
 
 
 def title_style() -> str:
-    """Search titles and curious titles in turn, so the report can compare them."""
-    return "curious" if len(state.load().get("episodes", [])) % 2 else "search"
+    """Search titles only. The two styles took turns until the audit of
+    2026-12-10 compared them: curious 56 vs search 56.5 median views, so the
+    curious ones only gave up search words."""
+    return "search"
+
+
+def screen_headline(title: str) -> str:
+    """The on-screen headline of a Short: the title up to its colon or dash
+    when the full title is long (titles may run to 70 characters since the
+    audit of 2026-12-10; the plate holds three lines)."""
+    import re
+
+    head = re.split(r"\s*(?::|\s[-–—]\s)\s*", title, maxsplit=1)[0]
+    # The number is the series: never cut it off the screen.
+    # A year is not the story's number ("December 2026: 25 Bps").
+    figure = lambda t: re.search(r"\d", re.sub(r"\b(19|20)\d\d\b", "", t))
+    keeps_number = bool(figure(head)) or not figure(title)
+    return head if len(title) > 45 and len(head) >= 12 and keeps_number else title
 
 
 def desc_lead(meta: dict) -> str:
@@ -672,8 +690,11 @@ def make_shorts(cfg, args, stories: list[dict], spares: list[dict] | None = None
     done, failures = [], []
 
     # Every Short points at the latest long video (audit 2026-11-10: long
-    # videos got 0-51 views; Shorts are where the viewers are).
-    deep_dive = state.latest_long_url(st)
+    # videos got 0-51 views; Shorts are where the viewers are). Only while long
+    # videos are made: with them paused (audit 2026-12-10) every Short sent
+    # viewers to the Enron film (7 views, 3% watched); format.short.more_line
+    # points them at the Shorts instead.
+    deep_dive = state.latest_long_url(st) if cfg.get_path("format.long.days") else ""
     while queue and len(done) < n:
         story, i = queue.pop(0), len(done)
         company = story["topic"]

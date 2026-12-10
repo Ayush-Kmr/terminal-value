@@ -24,7 +24,7 @@ channel:
 
     Nvidia, the AI trade, data centres, the Fed and tariffs: we read the coverage and explain each story in plain English with the numbers, the dates and the people involved.
 
-    Three new Shorts every day at 12:30, 4:15 and 7:30 PM ET, and a deep dive every other Sunday at 11 AM ET.
+    Three new Shorts every day at 12:30, 4:15 and 7:30 PM ET.
 
     Every video lists its sources in the description. Scripts and narration are produced with AI from published news reporting. Nothing here is financial advice. If we get something wrong, tell us in the comments and we will correct it.
   # What Americans search for. Check against YouTube search suggestions.
@@ -53,10 +53,11 @@ channel:
   # Closes every description, before the sources.
   # Strategy 2026-11-27: three Shorts a day ("Today's Number") and a deep dive
   # every other Sunday. Keep this true to format.short / format.long.
+  # Long videos paused 2026-12-10: no Sunday deep dive in the promise.
   cta: >-
     Today's Number: the day's biggest money move in under 30 seconds, three
-    Shorts a day, plus a deep dive every other Sunday at 11 AM ET. Subscribe so
-    you never miss the story behind the headline.
+    Shorts a day, every day. Subscribe so you never miss the story behind the
+    headline. Nothing here is financial advice.
   disclosure: >-
     This video was produced with AI: the script was written and the narration
     synthesised by AI from the published news reports listed above. Corrections
@@ -102,7 +103,12 @@ format:
     # from week_anchor); the off Sundays are ordinary Shorts days. 14 long
     # videos had a median of 20 views and lost 85-94% of viewers by half-way,
     # so fewer, better ones built on a proven Short.
-    days: [sunday]
+    # PAUSED (audit 2026-12-10, Ayush agreed): the 3 strategy-era long videos
+    # got 10, 4 and 7 views at 21%, 6% and 3% watched; the 300-view trigger never
+    # fired; and each long Sunday cost 3 Shorts (~228 views). Sundays are
+    # Shorts days. Bring back [sunday] when a Short passes 1,000 views (one
+    # follow-up within 7 days) or the channel reaches ~500 subscribers.
+    days: []
     every_weeks: 2
     week_anchor: "2026-12-13"   # a long Sunday: 13 Dec, 27 Dec, 10 Jan...
     with_shorts: 0              # Shorts made on the long day: none
@@ -160,6 +166,12 @@ format:
     # market news; weekdays are all trending stories.
     second_days: [saturday, sunday]
     max_shot_words: 12
+    # Under the summary of every Short while long videos are paused (audit
+    # 2026-12-10): the subscribe link first, then the channel's other Shorts.
+    # Replaces "This week's deep dive", which sent viewers to a 7-view film.
+    more_line: |-
+      Subscribe for tomorrow's number: https://www.youtube.com/@terminalvaluedoc?sub_confirmation=1
+      More Today's Number Shorts: https://www.youtube.com/@terminalvaluedoc/shorts
     # Spoken just before the last sentence of every Short (main.add_follow_line).
     # A promise, not a plea (/youtube analyze 2026-11-16: about 1 subscriber
     # per 1,000 Short views; the old lines gave no reason to follow). Keep
@@ -469,7 +481,10 @@ upload:
   # watching the next video on the same subject.
   # Third hashtag on every Short: what the channel is (strategy 2026-11-27:
   # US markets and AI money). Was the generic #businessnews.
-  hashtag_channel: "#stocks"
+  # #TodaysNumber since the audit of 2026-12-10: #stockmarket #stocks were on
+  # every Short and hashtag pages brought 0 views; the series name at least
+  # groups the channel's own Shorts.
+  hashtag_channel: "#TodaysNumber"
   # Category hashtag for each topic playlist.
   hashtags:
     "Stock Market & Companies": "#stockmarket"

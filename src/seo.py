@@ -17,12 +17,39 @@ log = logging.getLogger(__name__)
 
 TITLE_MAX = 90          # 70-100 characters rank better in search; the subject
                         # leads, so a truncated title still says what it is
-SHORT_TITLE_MAX = 40    # the Shorts feed shows about 40: the subject goes first
+# Audit 2026-12-10: at 40, search's share of views fell 37% -> 23% -> 15% over
+# three audits and Shorts titles shrank to a median of 36 characters (SEO
+# playbook: 70-100 rank better). The feed still shows about 40, so the subject
+# and the number must sit in the first 40 (_names_subject, the prompt).
+SHORT_TITLE_MAX = 70
 CLICKBAIT = [
     "you won't believe", "shocking", "insane", "destroyed", "exposed", "exposes",
     "destroys", "slams",
     "the truth about", "gone wrong", "!!!",
 ]
+
+# "Today's Number" Shorts (audit 2026-12-10): only 3 of the 15 newest titles had
+# a number on a numbers series, and the "curious" titles (usually number-less)
+# got the same median as search titles (56 vs 56.5 views) while giving up the
+# search words. Shorts get eight search titles, each carrying the number.
+SHORT_NUMBER_RULE = """- This is a Short in the "Today's Number" series: EVERY title must contain
+  the story's key number from the facts ("$2.5 Trillion", "25 Bps", "8%"),
+  in the first 40 characters together with the subject. Put the search words
+  after it ("Fed Rate Hike: 25 Bps to 4.25%, What It Means for Mortgages")."""
+LONG_NUMBER_RULE = """- The title and thumbnail must combine into one idea, so let the thumbnail
+  carry the number if the title carries the claim."""
+SHORT_STYLES = 'Write all eight as "search" titles by the rules above.'
+LONG_STYLES = """Write five
+"search" titles by the rules above, and three "curious" ones for the feed: a short
+plain question or statement under 60 characters that names the subject and makes
+people need the answer, usually with no number ("Can Meta Actually Survive This?",
+"Why Buffets Suddenly Disappeared")."""
+
+# Words the title lint already refuses, softened in the summary too ("Nvidia
+# breaking news exposes..." shipped in a description, audit 2026-12-10).
+SUMMARY_SOFTEN = {"exposes": "shows", "exposed": "revealed", "slams": "criticises",
+                  "destroys": "hits", "destroyed": "hit", "shocking": "striking",
+                  "insane": "huge"}
 
 TITLE_LANGUAGE = {
     "hi": ("Write the titles in Hindi (Devanagari script). Keep names of people, "
@@ -59,19 +86,14 @@ Rules:
 - State or imply a specific claim or question. Promise only what the video delivers.
 - No ALL CAPS words. No exclamation marks. No "shocking", "insane", "exposed".
 - A number in the title is good when it is a real number from the research.
-- The title and thumbnail must combine into one idea, so let the thumbnail
-  carry the number if the title carries the claim.
+{number_rule}
 - Every word must be plain English a viewer understands at a glance. Never
   use jargon or nicknames from the reporting (say "tunnel-boring machines",
   never "moles"). Read the title back: it must make sense to someone who has
   not seen the news.
 
 Vary the strategy across the eight: the claim, the specific number, the open
-question, the contradiction, the consequence for an ordinary viewer. Write five
-"search" titles by the rules above, and three "curious" ones for the feed: a short
-plain question or statement under 60 characters that names the subject and makes
-people need the answer, usually with no number ("Can Meta Actually Survive This?",
-"Why Buffets Suddenly Disappeared").
+question, the contradiction, the consequence for an ordinary viewer. {styles}
 
 Return a JSON array of objects:
   title         - the title
@@ -94,7 +116,8 @@ Return a JSON array of objects:
                   the only part of the description viewers see before "more".
                   Write it as a normal sentence with normal capitals ("Rising
                   costs in the US...", never "Rising cost of living usa is...").
-                  Never start with "This video" or "The video"."""
+                  The first sentence also carries the story's key number when
+                  the facts have one. Never write "this video" or "the video"."""
 
 
 def _lint(title: str, maxlen: int = TITLE_MAX) -> tuple[int, list[str]]:
@@ -209,9 +232,12 @@ def titles(cfg: Config, company: str, angle: str, best_fact: str,
     facts = [f for f in (facts or []) if f][:12]
     evidence = " ".join(str(x) for x in [company, angle, best_fact, *facts])
     searches = keywords.for_story(company, language, context=evidence)
+    short = maxlen <= SHORT_TITLE_MAX
     options = llm.json_call(
         TITLE_PROMPT.format(
             company=company, angle=angle, fact=best_fact, maxlen=maxlen,
+            number_rule=SHORT_NUMBER_RULE if short else LONG_NUMBER_RULE,
+            styles=SHORT_STYLES if short else LONG_STYLES,
             facts="\n".join(f"- {f}" for f in facts) or "(none)",
             kind=cfg.get_path("format.kind", "documentary"), minlen=maxlen * 2 // 3,
             searches="\n".join(f"- {s}" for s in searches) or "(none found)",
@@ -230,10 +256,11 @@ def titles(cfg: Config, company: str, angle: str, best_fact: str,
         # "Today's Number" (strategy 2026-11-27): a Short title carries the
         # story's number when the research has one. The no-upload test of
         # 2026-11-26 shipped "AI Stock Plunge and Fed Rate Pressures" while the
-        # script opened on "12 percent".
-        if maxlen <= SHORT_TITLE_MAX and not re.search(r"\d", o["title"]) \
+        # script opened on "12 percent". -40, not -15 (audit 2026-12-10): -15
+        # still passed the -20 style filter below, so number-less titles won.
+        if short and not re.search(r"\d", o["title"]) \
                 and re.search(r"\d", " ".join(facts)):
-            adj -= 15
+            adj -= 40
             issues.append("no number, though the research has one")
         made_up = _unsupported_numbers(o["title"], evidence)
         if made_up:
@@ -252,10 +279,24 @@ def titles(cfg: Config, company: str, angle: str, best_fact: str,
                             t["lint_score"], len(t["title"])), reverse=True)
     for t in out:
         t["searches"] = searches
-        t["summary"] = re.sub(r"^(this|the) video (\w+ )?", "", t.get("summary", ""),
-                              flags=re.I).strip()
+        t["summary"] = _clean_summary(t.get("summary", ""))
         t["summary"] = _proper_case(t["summary"], company)
         t["summary"] = t["summary"][:1].upper() + t["summary"][1:]
+    return out
+
+
+def _clean_summary(text: str) -> str:
+    """The description's first lines. A second sentence that starts "The video
+    investigates..." is dropped (a lone one loses the words instead), and the
+    clickbait words the title lint refuses are softened (audit 2026-12-10)."""
+    sentences = re.split(r"(?<=[.!?])\s+", str(text).strip())
+    about = re.compile(r"^(this|the) video (\w+ )?", re.I)
+    kept = [s for s in sentences if not about.match(s)]
+    if not kept:
+        kept = [about.sub("", s) for s in sentences]
+    out = " ".join(s for s in kept if s).strip()
+    for word, plain in SUMMARY_SOFTEN.items():
+        out = re.sub(rf"\b{word}\b", plain, out, flags=re.I)
     return out
 
 
@@ -264,8 +305,11 @@ def _proper_case(text: str, company: str) -> str:
     "Arista networks stock climbed", "cost of living usa" (2026-11-04 uploads)."""
     if company and not company.islower():
         text = re.sub(re.escape(company), company, text, flags=re.I)
+    # re.I: a summary opened "Ai bubble market concerns..." (audit 2026-12-10)
+    # because only lower-case "ai" was matched.
     return re.sub(r"\b(usa|uk|ai|fed|rbi|ceo|ipo|gdp)\b",
-                  lambda m: m[1].upper() if m[1] != "fed" else "Fed", text)
+                  lambda m: m[1].upper() if m[1].lower() != "fed" else "Fed", text,
+                  flags=re.I)
 
 
 def chapters(cfg: Config, shots: list[dict], subject: str = "") -> str:
@@ -300,7 +344,14 @@ def hashtags(cfg: Config, keywords: list[str], language: str, text: str = "") ->
     # Phrases with figures in them make unreadable hashtags (#Rbi550Repo).
     keywords = [k for k in keywords if not re.search(r"\d", k)] or keywords
     # The first short phrase, the subject; long ones make unreadable tags.
-    for k in [k for k in keywords if len(k.split()) <= 3][:1] or keywords[:1]:
+    # At most 2 words / 20 letters: "#CybersecurityStocksVulnerability" pushed
+    # a Short's hashtag line past YouTube's 60 characters (audit 2026-12-10).
+    letters = lambda k: len(re.sub(r"[^0-9A-Za-zऀ-ॿ]", "", k))
+    short = [k for k in keywords if len(k.split()) <= 2 and letters(k) <= 20]
+    # Else the first two words of the subject ("cybersecurity stocks").
+    short = short or [" ".join(k.split()[:2]) for k in keywords
+                      if letters(" ".join(k.split()[:2])) <= 20]
+    for k in short[:1] or keywords[:1]:
         # headline_case, not str.title(): .title() made #RbiRepoRateDecision
         # and #AiStocks (audit 2026-11-25).
         word = re.sub(r"[^0-9A-Za-zऀ-ॿ]", "",
@@ -317,6 +368,9 @@ def hashtags(cfg: Config, keywords: list[str], language: str, text: str = "") ->
     # the generic #businessnews (audit 2026-11-25).
     tags.append({"hi": "#hindinews"}.get(
         language, cfg.get_path("upload.hashtag_channel", "#businessnews")))
+    # " #shorts" is appended after these: keep the whole line within 60.
+    while len(" ".join(tags)) > 51 and len(tags) > 1:
+        tags.pop(0)
     return " ".join(tags)
 
 
@@ -355,7 +409,10 @@ def description(cfg: Config, summary: str, chapter_text: str, sources: list[dict
     if music:
         parts.append(music)
     parts.append(cfg.get_path("channel.disclosure", "").strip())
-    tail = hashtags(cfg, keywords + list(tags_extra or []), language, f"{summary} {topic_text}")
+    # The topic tag matches the story's subject and keywords, not the summary:
+    # a TikTok settlement Short got #interestrates from a passing mention of
+    # rates (audit 2026-12-10).
+    tail = hashtags(cfg, keywords + list(tags_extra or []), language, topic_text)
     body = "\n\n".join(p for p in parts if p)
     # Trim the body, never the hashtags: they must close the description.
     return body[:4880 - len(tail)] + "\n\n" + tail
@@ -388,7 +445,10 @@ the video is about something else. Below is what the video actually says, then
 candidate titles. For each title, answer whether the narration delivers what
 the title promises: the same subject, and an answer to the question it asks.
 A title about grocery prices is NOT delivered by narration mostly about
-childcare or health insurance, even if both are "cost of living".
+childcare or health insurance, even if both are "cost of living". A title that
+names a company, person or agency is delivered only when the narration is
+mainly about that name: "Why Is Wall Street Dumping Nvidia?" is NOT delivered
+by narration mostly about cybersecurity stocks that mentions chip makers once.
 
 NARRATION:
 {narration}
