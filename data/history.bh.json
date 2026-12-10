@@ -1584,7 +1584,8 @@
       "part": 1,
       "question": "रउआ घर में केकर डाइट हमेशा खाए के बाद शुरू होला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-09T17:48:12.316111+00:00"
+      "created_at": "2026-12-09T17:48:12.316111+00:00",
+      "commented": true
     },
     {
       "company": "Fufa Ji came for two days and is now in his third week; Chacha and Chachi plan i",
@@ -1606,7 +1607,50 @@
       "part": 1,
       "question": "रउआ घर में मेहमान कतना दिन रुक के जाेलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-09T18:03:07.105172+00:00"
+      "created_at": "2026-12-09T18:03:07.105172+00:00",
+      "commented": true
+    },
+    {
+      "company": "Bablu shows Chacha an AI chatbot; Chacha asks it to find a good bride for Bablu ",
+      "title": "जब ललन चाचा एआई से बहुरिया खोजवलें 😂 | Bhojpuri AI Comedy",
+      "idea": "ai-chacha",
+      "characters": [
+        "lallan",
+        "bablu"
+      ],
+      "language": "bho",
+      "video_id": "DLj8aXH2jy0",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-11",
+      "runtime": 28.5,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में केहू मोबाइल से अइसन गजब काम कइले बा? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-10T19:08:31.028838+00:00"
+    },
+    {
+      "company": "The cricket match is on; Chachi does not understand cricket but keeps predicting",
+      "title": "जब ललन चाचा क्रिकेट देखत घरी हरवले 😂 | Bhojpuri Comedy Video",
+      "idea": "chachi-cricket",
+      "characters": [
+        "lallan",
+        "phoolmati"
+      ],
+      "language": "bho",
+      "video_id": "5n1OjoPLIWs",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-11",
+      "runtime": 25.4,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में केकरा खेल के सबसे बेसी ज्ञान बा? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-10T19:20:56.265887+00:00"
     }
   ],
   "rejected_topics": [],
