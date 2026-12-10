@@ -3366,7 +3366,8 @@
       "hook": "Ninety-three economists agreed.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-09T04:41:51.539995+00:00"
+      "created_at": "2026-12-09T04:41:51.539995+00:00",
+      "commented": true
     },
     {
       "company": "AI Bubble and Credit Crunch",
@@ -3385,7 +3386,8 @@
       "hook": "One trillion dollars invested in artificial intelligence this past year.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-09T04:45:11.001193+00:00"
+      "created_at": "2026-12-09T04:45:11.001193+00:00",
+      "commented": true
     },
     {
       "company": "Cybersecurity Stocks Vulnerability",
@@ -3404,7 +3406,65 @@
       "hook": "67 times expected earnings.",
       "title_style": "curious",
       "queue": "",
-      "created_at": "2026-12-09T04:48:24.735274+00:00"
+      "created_at": "2026-12-09T04:48:24.735274+00:00",
+      "commented": true
+    },
+    {
+      "company": "Fed December rate decision",
+      "angle": "What did the Federal Reserve decide on 9 December 2026, and what does the new dot plot say about rate cuts in 2027? Open on the single biggest number (the rate, the cut size, or the cuts the Fed now expects), then the twist: what it means for mortgages, savings and AI stocks. Never investing advice.",
+      "title": "The Fed Just Ruined Hopes for Cheap Debt #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "ElVQqGrJmSk",
+      "kind": "short",
+      "day": "2026-12-10",
+      "publish_at": "2026-12-10T19:30:00-05:00",
+      "warnings": [],
+      "question": "How has the cost of borrowing influenced major financial choices in your household?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Four point two five percent just arrived.",
+      "title_style": "curious",
+      "queue": "shorts:Fed December rate decision",
+      "created_at": "2026-12-10T04:14:05.825870+00:00"
+    },
+    {
+      "company": "Broadcom December results",
+      "angle": "Broadcom reported its quarterly results after the close on 9 December 2026. Open on its AI revenue figure, then the twist: did the stock rise or fall after hours, and what did it guide for next quarter? Never investing advice.",
+      "title": "Broadcom Results: AI Sales Surge 245% #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "8MMTQZJLZUY",
+      "kind": "short",
+      "day": "2026-12-10",
+      "publish_at": "2026-12-10T16:15:00-05:00",
+      "warnings": [],
+      "question": "Do you think tech companies are spending too much money on AI hardware right now?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "$22.3 billion in AI chips alone.",
+      "title_style": "search",
+      "queue": "shorts:Broadcom December results",
+      "created_at": "2026-12-10T04:23:08.226379+00:00"
+    },
+    {
+      "company": "Kash Patel Chip Stock Trade",
+      "angle": "Did FBI Director Kash Patel violate ethics rules by trading a leveraged semiconductor fund on the exact day Trump paused tariffs?",
+      "title": "The Timing of the Kash Patel Trade #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "6SZkPPtGSmo",
+      "kind": "short",
+      "day": "2026-12-10",
+      "publish_at": "2026-12-10T12:30:00-05:00",
+      "warnings": [],
+      "question": "Should high-ranking officials face total bans on individual stock trades?",
+      "parent_url": "",
+      "deep_dive": "https://youtu.be/QRID-gmBeVI",
+      "hook": "Fifty-five per cent.",
+      "title_style": "curious",
+      "queue": "",
+      "created_at": "2026-12-10T04:27:04.286082+00:00"
     }
   ],
   "rejected_topics": [],
