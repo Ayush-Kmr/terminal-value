@@ -511,7 +511,7 @@ def manual_story(cfg, args) -> dict:
     }
 
 
-def candidates_for(cfg, args, n: int) -> list[dict]:
+def candidates_for(cfg, args, n: int, taken: list[str] | None = None) -> list[dict]:
     """Ranked stories: a manual topic, today's trends, or documentary topics."""
     if args.topic:
         return [manual_story(cfg, args)]
@@ -520,7 +520,8 @@ def candidates_for(cfg, args, n: int) -> list[dict]:
         # Spares: about 1 story in 3 fails the 2-trusted-source check (audit
         # 2026-11-27: runs on 21, 23, 24, 25 Nov lost 1-3 Shorts each with only
         # one spare), so ask for three more than needed.
-        return trends.pick(cfg, n=max(n + int(cfg.get_path("trending.spares", 3)), 4))
+        return trends.pick(cfg, n=max(n + int(cfg.get_path("trending.spares", 3)), 4),
+                           taken=taken)
     candidates = topics_or_die(cfg)
     for c in candidates:
         c.setdefault("topic", c.get("company"))
@@ -715,15 +716,78 @@ def lead_of(short: dict) -> str:
     return short["description"].split("\n\n")[0]
 
 
-def fresh_or_queue(cfg, args, n: int, kinds: tuple[str, ...]) -> list[dict]:
-    """Today's picks. If the picker fails, a day with queued stories still runs."""
+def fresh_or_queue(cfg, args, n: int, kinds: tuple[str, ...],
+                   taken: list[str] | None = None) -> list[dict]:
+    """Today's picks. If the picker fails, a day with queued stories still runs.
+    `taken`: today's queued topics, so the picker does not pick them too."""
     try:
-        return candidates_for(cfg, args, n)
+        return candidates_for(cfg, args, n, taken)
     except Exception as exc:  # noqa: BLE001
         if not any(queued(args, k, 1) for k in kinds):
             raise
         log.warning("Story picker failed (%s); using the queue", str(exc)[:160])
         return []
+
+
+# One Short per story (audit 2026-12-11): in 5 days 3 of 15 slots repeated a
+# story already told: the Fed decision twice (279 then 79 views), Broadcom
+# twice (97, 24), two CPI Shorts on one day. Topic strings differ ("Fed
+# December rate decision", "Federal Reserve Rate Decision"), so the picker's
+# exact-match cooldown missed them; these compare the subject words.
+# Checked on the Shorts of 20 Nov-11 Dec: it catches those and the Nvidia
+# and tariff repeats, and leaves "Trump TikTok" vs "Trump tariffs" apart.
+REPEAT_STOP = {
+    "the", "and", "for", "with", "after", "over", "into", "from", "what", "why", "how", "does",
+    "makes", "make", "money", "actually", "news", "today", "latest", "new", "this", "that", "its",
+    "stock", "stocks", "market", "markets", "shares", "price", "prices", "trading", "investors",
+    "surge", "surges", "jump", "jumps", "rally", "rallies", "drop", "drops", "fall", "falls", "slide",
+    "crash", "plunge", "rise", "rises", "soar", "soars", "slump", "rebound", "hits", "hit",
+    "results", "earnings", "quarterly", "quarter", "report", "deal", "deals", "record",
+    "billion", "million", "trillion", "percent", "dollar", "dollars", "explained", "impact",
+    "january", "february", "march", "april", "may", "june", "july", "august", "september",
+    "october", "november", "december", "2025", "2026", "2027", "week", "day", "year",
+    "layoffs", "jobs", "cuts", "us", "u.s", "tech", "big", "global", "world", "wall", "street",
+    "america", "american", "economy",
+}
+# Washington and the AI trade are the channel's beat (audit 2026-12-11), not
+# one story: sharing only these never makes two stories the same.
+REPEAT_COMMON = {"trump", "donald", "white", "house", "congress", "senate", "china", "chinese",
+                 "tariff", "tariffs"}
+
+def subject_words(topic: str) -> set[str]:
+    import re
+    t = topic.lower().replace("federal reserve", "fed").replace("inflation", "cpi")
+    words = {w.strip(".'").removesuffix("'s") for w in re.findall(r"[a-z0-9][a-z0-9'.-]*", t)}
+    return {w for w in words if len(w) >= 2 and w not in REPEAT_STOP and not w.isdigit()} - {"ai"}
+
+def same_story(a: str, b: str) -> bool:
+    shared = subject_words(a) & subject_words(b)
+    return len(shared) >= 2 or bool(shared - REPEAT_COMMON)
+
+
+def drop_repeats(stories: list[dict], hours: int = 48) -> list[dict]:
+    """Stories in order, without one that tells the same story as an earlier
+    one in the list or as a Short made in the last `hours`."""
+    from datetime import timedelta, timezone
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
+    recent = []
+    for e in state.load().get("episodes", []):
+        try:
+            when = datetime.fromisoformat(e.get("created_at", ""))
+        except ValueError:
+            continue
+        if e.get("kind") == "short" and (when if when.tzinfo else when.replace(tzinfo=timezone.utc)) > cutoff:
+            recent.append(e.get("company", ""))
+    kept: list[dict] = []
+    for s in stories:
+        topic = s.get("topic") or s.get("company", "")
+        twin = next((t for t in [*recent, *(k.get("topic") or k.get("company", "") for k in kept)]
+                     if same_story(topic, t)), None)
+        if twin:
+            log.info("Skipping %r: same story as %r", topic, twin)
+            continue
+        kept.append(s)
+    return kept
 
 
 def run_shorts_day(cfg, args) -> int:
@@ -734,8 +798,11 @@ def run_shorts_day(cfg, args) -> int:
         if n <= 0:
             log.info("Today's Shorts are already up")
             return 0
-    stories = with_stock(cfg, args, queued(args, "shorts", n)
-                         + fresh_or_queue(cfg, args, n, ("shorts",)))
+    first = queued(args, "shorts", n)
+    stories = with_stock(cfg, args, first + fresh_or_queue(
+        cfg, args, n, ("shorts",), [s.get("topic", "") for s in first]))
+    if not args.topic:
+        stories = drop_repeats(stories)
     return make_shorts(cfg, args, stories[:n], stories[n:])
 
 

@@ -72,8 +72,12 @@ trending:
   regions:
     - {code: US, name: United States, weight: 1.0, language: en, trends_geo: US,
        news: {hl: en-US, gl: US}}
+    # MARKETS query (audit 2026-12-11): "prices OR rent OR housing OR car
+    # prices OR layoffs" fed the price cluster (median 48 views) and layoffs
+    # (52); Washington against business is the best cluster (153), so the
+    # feed now asks for it, plus Nvidia and the regulators.
     - {code: MARKETS, name: US business and markets, weight: 1.0, language: en,
-       news: {hl: en-US, gl: US, query: "prices OR rent OR housing OR \"car prices\" OR layoffs OR \"Federal Reserve\" OR tariffs OR stocks when:1d"}}
+       news: {hl: en-US, gl: US, query: "Trump OR \"White House\" OR Congress OR \"Federal Reserve\" OR tariffs OR Nvidia OR SEC OR FTC OR antitrust OR stocks when:1d"}}
   # Stories an unattended pipeline must not narrate. These are also the
   # categories YouTube restricts ads on.
   # Checked in code after the model picks: a story using any of these words is

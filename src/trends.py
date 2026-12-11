@@ -144,8 +144,22 @@ US_RULES = """- Choose American and global business stories: markets, big tech a
   views, Washington against business (the White House, the Fed chair race,
   tariffs, Congress hearings, an agency like the FAA hitting a famous company
   or ordinary Americans) 123, generic AI or Big Tech news with no single
-  name 49, price explainers 45, games 15. Make about half the picks Nvidia,
-  a NAMED leader under pressure, or a Washington-against-business clash.
+  name 49, price explainers 45, games 15.
+- Audit 2026-12-11 (Shorts 1 Nov-11 Dec): Washington against business
+  (Trump, the White House, Congress, the Fed chair race, an agency taking on
+  a company) is now the best cluster at 153 views; Nvidia has worn out (462
+  in mid-November, 109 since 24 Nov). Rank FIRST a named person or agency
+  of Washington clashing with business or moving money, with one number.
+  At most ONE Nvidia or Jensen Huang story in any two days; skip Nvidia when
+  it was covered yesterday. Rank LAST, with the clusters below: a Fed or
+  economic data release with no named person (60 views; "Trump vs Powell"
+  is fine, "CPI rose 0.3%" is not), a preview of an event due later ("ahead
+  of the Fed"), company results (42), market or sector recaps (61) and deals
+  or layoffs (52).
+- One Short per story: never pick an event, company or data release that the
+  covered list already has from the last two days, even under another name
+  ("Fed decision" = "Federal Reserve rate decision"), unless a new number
+  has broken since.
 - The named-leader test: the first line can say who did what and the number
   ("Jensen Huang lost $X", not "AI stocks fell"). All five of the channel's
   best Shorts pass it. Skip a story that cannot.
@@ -276,8 +290,9 @@ def own_winners(st: dict[str, Any], limit: int = 6,
                      for e in eps[:limit]) or "- (no numbers yet)"
 
 
-def pick(cfg: Config, n: int = 4) -> list[dict[str, Any]]:
-    """Ranked candidate stories, each tagged with region and narration language."""
+def pick(cfg: Config, n: int = 4, taken: list[str] | None = None) -> list[dict[str, Any]]:
+    """Ranked candidate stories, each tagged with region and narration language.
+    `taken`: stories already booked for today (the queue), shown as covered."""
     from datetime import datetime
     from zoneinfo import ZoneInfo
 
@@ -302,7 +317,8 @@ def pick(cfg: Config, n: int = 4) -> list[dict[str, Any]]:
         lines.append("")
 
     st = state.load()
-    covered = sorted(state.covered_companies(st, cfg.get_path("trending.cooldown_days", 10)))
+    covered = sorted(state.covered_companies(st, cfg.get_path("trending.cooldown_days", 10))
+                     | {t.strip().lower() for t in taken or [] if t.strip()})
     regions = {r["code"]: r for r in cfg.get_path("trending.regions", [])}
     tz = ZoneInfo(cfg.get_path("channel.timezone", "Asia/Kolkata"))
 

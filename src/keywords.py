@@ -56,7 +56,13 @@ def _relevant(phrase: str, core: str, context: str) -> bool:
     words = re.findall(r"[a-z0-9]+", phrase.lower())
     ctx = context.lower()
     for w in words:
-        if w in GENERIC or w in core.split() or w.isdigit():
+        if w.isdigit():
+            # A number must be the story's own: "november 23 news" titled a
+            # CPI Short about 3.7% inflation (audit 2026-12-11).
+            if not re.search(rf"(?<!\d){w}(?!\d)", ctx.replace(",", "")):
+                return False
+            continue
+        if w in GENERIC or w in core.split():
             continue
         # Endings vary ("trading"/"trades"), so a longer
         # word counts when its first four letters appear in the story.
@@ -85,6 +91,11 @@ def for_story(subject: str, language: str = "en", limit: int = 8,
             if not re.search(rf"(?<![\w]){re.escape(key)}(?![\w])", low):
                 continue                       # about something else ("irene ...")
             if any(x in low for x in OTHER_LANGUAGES):
+                continue
+            # "<x> news" is what people type for a feed, not a story: "Quantum
+            # News:", "California Current News:" and "November 23 News:"
+            # opened titles of 38-61 views (audit 2026-12-11).
+            if re.search(r"\bnews( today| live| now| update)?$", low):
                 continue
             if context and not _relevant(s, core, f"{subject} {context}"):
                 continue

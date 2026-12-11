@@ -144,6 +144,12 @@ def _lint(title: str, maxlen: int = TITLE_MAX) -> tuple[int, list[str]]:
         issues.append("exclamation mark")
     if re.search(r"\d", title):
         score += 8
+    # "<X> News:" titles (Quantum News, California Current News, November 23
+    # News) got 38-61 views: the phrase names a feed, not the story (audit
+    # 2026-12-11).
+    if re.search(r"\bnews\s*[:|\-–]", low) or re.match(r"^[^:]{0,40}\bnews\b", low):
+        score -= 40
+        issues.append("'<X> News' title")
     # Long-video titles under 60 characters miss search words (70-100 rank
     # better, SEO playbook): "Why Trump Tariffs Are Unstoppable Right Now"
     # (43 chars) got 1 view (audit 2026-11-25).
@@ -220,8 +226,10 @@ def _names_subject(title: str, subject: str) -> bool:
 def _unsupported_numbers(text: str, evidence: str) -> list[str]:
     """Figures in a title or thumbnail that the research never mentions."""
     plain = evidence.replace(",", "")
+    # Whole numbers only: "23" passed because "2023" was in the research
+    # (audit 2026-12-11, "November 23 News: ...").
     return [n for n in re.findall(r"\d+(?:\.\d+)?", text.replace(",", ""))
-            if n not in plain]
+            if not re.search(rf"(?<![\d.]){re.escape(n)}(?!\d)", plain)]
 
 
 def titles(cfg: Config, company: str, angle: str, best_fact: str,
@@ -262,6 +270,15 @@ def titles(cfg: Config, company: str, angle: str, best_fact: str,
                 and re.search(r"\d", " ".join(facts)):
             adj -= 40
             issues.append("no number, though the research has one")
+        # The searched phrase in the first 40 characters (audit 2026-12-11:
+        # "The Fed Just Ruined Hopes for Cheap Debt" missed "fed rate", the
+        # phrase people typed that day; search is down to 12% of views).
+        head = o["title"][:40].lower()
+        if any(s.lower() in head for s in searches[:3]):
+            adj += 15
+        elif searches and not any(s.lower() in o["title"].lower() for s in searches):
+            adj -= 15
+            issues.append("no searched phrase")
         made_up = _unsupported_numbers(o["title"], evidence)
         if made_up:
             adj -= 60
@@ -281,8 +298,27 @@ def titles(cfg: Config, company: str, angle: str, best_fact: str,
         t["searches"] = searches
         t["summary"] = _clean_summary(t.get("summary", ""))
         t["summary"] = _proper_case(t["summary"], company, facts)
+        if short:
+            t["summary"] = _number_first(t["summary"], best_fact)
         t["summary"] = t["summary"][:1].upper() + t["summary"][1:]
     return out
+
+
+def _number_first(summary: str, fact: str) -> str:
+    """The number inside the first 125 characters, the part a Short's
+    description shows (Shorts playbook). None of the 12 newest descriptions had
+    it there (audit 2026-12-11): a later sentence with a figure moves up, or
+    the video's strongest fact leads when no sentence has one."""
+    if re.search(r"\d", summary[:125]):
+        return summary
+    sentences = re.split(r"(?<=[.!?])\s+", summary.strip())
+    for i, s in enumerate(sentences[1:], 1):
+        if re.search(r"\d", s):
+            return " ".join([s, *sentences[:i], *sentences[i + 1:]])
+    fact = str(fact or "").strip()
+    if re.search(r"\d", fact) and len(fact) <= 160:
+        return f"{fact.rstrip('.')}. {summary}"
+    return summary
 
 
 def _clean_summary(text: str) -> str:
@@ -402,7 +438,10 @@ def description(cfg: Config, summary: str, chapter_text: str, sources: list[dict
     parts = [summary.strip()]
     if chapter_text:
         parts.append(heads.get("chapters", "CHAPTERS") + "\n" + chapter_text)
-    facts = [f.strip() for f in (facts or []) if f and f.strip()]
+    # "The date of the reporting is Friday, December 11, 2026." is not a fact
+    # about the story (test run 48781155713).
+    facts = [f.strip() for f in (facts or []) if f and f.strip()
+             and not re.search(r"\bdate of (the )?(report|reporting|publication)\b", f, re.I)]
     if facts:
         # The facts the video is built on: real words for search to match,
         # and the viewer can check them against the sources below.
