@@ -102,6 +102,7 @@ Timing logic (`src/upload.py`):
    2. `script.write` with `SHORT_BEAT`, about 25 s (`target_seconds: 25`, `words_per_minute: 140`).
    3. It is rewritten up to 3× unless all of these hold:
       - `hook_words ≤ 10`;
+      - `not bare_open` (English only; since 2026-12-11): the first sentence has at least 5 words and a name or a word of the topic, never a bare "Ten percent.";
       - it is within the word limit;
       - `loops()` (the last line repeats a key word from the first);
       - `not names_loop` (never says "loop" or "back to the start");
@@ -318,6 +319,7 @@ CHANNEL=bh .venv/bin/python main.py --skit --topic "<premise>" --no-upload
 
 **English Shorts:**
 - Shorts of 21–28 s held 60–110% of viewers; 42–44 s ones held 30%. Keep them short, with a hook of at most 8–10 words and a loop ending.
+- Bare-number openings ("Ten percent.", "Two years.") held a median 50% of the Short vs 64% for 9+ word ones (reach report 2026-12-07). Since 2026-12-11 `SHORT_BEAT` runs number (who + number + when, 6–9 words) → twist → what happened → answer → your money → loop line.
 - Standalone Shorts beat cuts from long videos about 5 to 1.
 - Winning topics: market shocks with big numbers, the AI bubble, AI money, and money Shorts (Kalshi held 91%). Price explainers did worst.
 - 4–13 Nov: Nvidia/AI with a named leader, Washington power stories and national disruptions won (463–1,025 views); oil/Middle East and lesser-known single stocks lost (61–87 views, 43–48% watched). In `US_RULES`.

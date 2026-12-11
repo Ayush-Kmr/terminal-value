@@ -247,7 +247,8 @@ SHORT_BEAT = {
                "sentence each, under 12 words, so the picture changes every few seconds. "
                "In this order:\n"
                "1. NUMBER (the first 3 seconds): ONE sentence of 6-9 words that names WHO or "
-               "WHAT, the story's biggest number and WHEN, as a flat statement "
+               "WHAT, the story's biggest number and WHEN in one or two words ('Friday', 'this "
+               "week', 'in one day'; never a full date or a year), as a flat statement "
                "('<company> lost <amount> in one day.', '<agency> grounded <count> flights "
                "on Friday.'). Never a bare number on its own like 'Ten percent.' or 'Two "
                "years.': a number with no subject means nothing to someone scrolling. The "
@@ -264,7 +265,8 @@ SHORT_BEAT = {
                "6. LAST SENTENCE: short, repeating the opening's subject or number, written "
                "to run straight into the FIRST sentence as one thought when the Short "
                "replays (last: 'All of it, in one number.' then first: '<company> lost "
-               "<amount> in one day.'). Never say 'loop', 'looping', 'again' or 'back to "
+               "<amount> in one day.'). It is a NEW sentence: never the first sentence "
+               "repeated. Never say 'loop', 'looping', 'again' or 'back to "
                "the start': the replay must feel natural. "
                "No greeting, no sign-off, no 'subscribe'."),
 }
@@ -316,6 +318,17 @@ def names_loop(sc: dict) -> bool:
     text = " ".join(s.get("narration", "") for b in sc.get("beats", [])
                     for s in b.get("shots", []))
     return bool(re.search(r"\bloop(s|ing|ed)?\b|back to the (start|beginning)", text, re.I))
+
+
+def echoes_open(sc: dict) -> bool:
+    """The last line is the first line again, word for word (test run
+    48781155713, 2026-12-11): a loop by copy-paste, not a sentence that runs
+    into the opening."""
+    import re
+    lines = [s.get("narration", "") for b in sc.get("beats", []) for s in b.get("shots", [])
+             if (s.get("narration") or "").strip()]
+    norm = lambda t: re.sub(r"[^a-z0-9 ]", "", t.lower()).split()
+    return len(lines) > 1 and norm(lines[0]) == norm(lines[-1])
 
 
 def ends_clean(sc: dict) -> bool:
@@ -383,7 +396,7 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
         limit = int(seconds / 60 * wpm)
         bare = language == "en" and bare_open(sc, company)
         if hook_words(sc) <= 10 and not bare and sc["word_count"] <= limit and loops(sc) \
-                and not names_loop(sc) and ends_clean(sc):
+                and not names_loop(sc) and ends_clean(sc) and not echoes_open(sc):
             break
         log.info("Short has a %d-word opening (bare %s), %d words, loop %s; rewriting (%d)",
                  hook_words(sc), bare, sc["word_count"], loops(sc), attempt + 1)
@@ -391,8 +404,8 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
                 f"WORDS WITH A {hook_words(sc)}-WORD FIRST SENTENCE"
                 + (f" ('{first_sentence(sc)}', WHICH DOES NOT SAY WHO OR WHAT)" if bare else "")
                 + f". THE LIMIT IS {limit} WORDS IN ALL; THE FIRST SENTENCE IS 6-9 WORDS AND NAMES "
-                "WHO OR WHAT WITH THE NUMBER. THE LAST SENTENCE MUST REPEAT A KEY WORD OR "
-                "NUMBER FROM THE FIRST."}
+                "WHO OR WHAT WITH THE NUMBER, AND NO FULL DATE. THE LAST SENTENCE IS NEW BUT REPEATS "
+                "A KEY WORD OR NUMBER FROM THE FIRST."}
     for b_ in sc["beats"]:              # a silent shot in a Short is dead air
         b_["shots"] = [s for s in b_.get("shots", []) if (s.get("narration") or "").strip()]
     (workdir / "script.json").write_text(
