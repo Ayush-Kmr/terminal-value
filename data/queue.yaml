@@ -146,12 +146,16 @@ shorts:
   - topic: "Oracle December results"
     not_before: 2026-12-15
     not_after: 2026-12-15
+    # Audit 2026-12-11: plain results recaps are the weakest news cluster
+    # (median 42; Broadcom's got 24), but Oracle's AI-landlord money Short got
+    # 134: lead with the debt behind the AI build-out, not the quarter.
     angle: >-
       Oracle reported its quarterly results after the close on 14 December 2026.
-      Open on the one number that matters most for its AI data-centre bet (its
-      cloud revenue, its order backlog or its capital spending, whichever the
-      release made the headline), then the twist: how the stock moved after
-      hours and what it said about paying for the build-out. Never investing advice.
+      Open on the number that shows how much Oracle is borrowing or spending to
+      build AI data centres (its debt, its capital spending or its order
+      backlog, whichever the release made the headline), then the twist: who is
+      paying for the build-out and how the stock moved after hours. Never
+      investing advice.
     search_query: "Oracle quarterly results December 2026 cloud revenue backlog"
     keywords: [oracle earnings, oracle stock, oracle ai data center, oracle cloud revenue]
   - topic: "Micron December results"
@@ -199,26 +203,32 @@ shorts:
       travellers and what changed afterwards. Never investing advice.
     search_query: "FAA nationwide ground stop 2026 flights halted cost"
     keywords: [faa ground stop, flights cancelled 2026, air traffic control, airlines]
-  - topic: "2026 biggest numbers: the Fed"
+  # Audit 2026-12-11: Fed stories with no named person got a median of 60
+  # views, Washington-vs-business ones 153 ("Trump Calls for Giant Fed Rate
+  # Cut": 708). Part 4 is framed as the fight, part 5 swapped from the year's
+  # biggest IPO (the Anthropic IPO Short got 22) to tariffs.
+  - topic: "2026 biggest numbers: Trump vs the Fed"
     not_before: 2026-12-30
     not_after: 2026-12-30
     history: true
     angle: >-
-      2026's biggest numbers, part 4: the Fed. Open on where the federal funds
-      rate ended 2026 compared with where it started, then the twist: what that
-      did to mortgage rates. Never investing advice.
-    search_query: "Federal Reserve 2026 interest rate decisions year review"
-    keywords: [federal reserve, fed rate 2026, federal reserve 2026, interest rates 2026, mortgage rates]
-  - topic: "2026 biggest numbers: the biggest IPO"
+      2026's biggest numbers, part 4: Trump against the Fed. Open on where the
+      federal funds rate ended 2026 compared with where it started, then the
+      twist: how hard the White House pushed the Fed for cuts, and what the
+      rate did to mortgage payments. Never investing advice.
+    search_query: "Trump Federal Reserve 2026 interest rate cuts pressure year review"
+    keywords: [trump vs fed, fed rate 2026, federal reserve 2026, interest rates 2026, mortgage rates]
+  - topic: "2026 biggest numbers: tariffs"
     not_before: 2026-12-31
     not_after: 2026-12-31
     history: true
     angle: >-
-      2026's biggest numbers, part 5: the year's biggest stock market listing.
-      Open on how much it raised or its first-day value, then the twist: where
-      its shares ended the year. Never investing advice.
-    search_query: "biggest IPO of 2026 raised first day valuation"
-    keywords: [biggest ipo, biggest ipo 2026, ipo 2026, stock market 2026, new listings]
+      2026's biggest numbers, part 5: tariffs. Open on how much the US collected
+      in tariffs in 2026, or the highest tariff rate set during the year, then
+      the twist: who actually paid it, and what the Supreme Court's ruling
+      changed. Never investing advice.
+    search_query: "US tariff revenue 2026 total collected Supreme Court ruling"
+    keywords: [tariffs 2026, tariff revenue, trump tariffs, who pays tariffs, tariff refund]
   # Calendar 2026-11-27: earnings previews the trading day before each report.
   - topic: "How Broadcom makes money"
     not_before: 2026-12-07        # results after the close on Wed 9 Dec
@@ -226,12 +236,8 @@ shorts:
     angle: "How does Broadcom make money from custom AI chips and networking, ahead of its 9 December results?"
     search_query: "Broadcom AI revenue custom chips business"
     keywords: [how does broadcom make money, broadcom ai revenue, broadcom earnings]
-  - topic: "How Micron makes money"
-    not_before: 2026-12-14        # results expected Thu 17 Dec (unconfirmed)
-    title: "How Does Micron Actually Make Money?"
-    angle: "How does Micron make money from the memory chips AI servers need, ahead of its December results?"
-    search_query: "Micron memory AI demand business"
-    keywords: [how does micron make money, micron hbm memory, micron earnings]
+  # "How Micron makes money" removed (audit 2026-12-11): a preview Short
+  # before a results Short split the story (Broadcom: 97 then 24 views).
   # GTA 6 launch week (launch 19 Nov 2026; /youtube ideate + hook + metadata,
   # 2026-11-17). Owner chose Terminal Value over a new gaming channel: only the
   # business side (sales, revenue, price), never gameplay help like unlock times.

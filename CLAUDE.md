@@ -97,6 +97,7 @@ Timing logic (`src/upload.py`):
    - `queued(args,"shorts",n)` comes first: entries from `data/queue.yaml`, skipped once their `queue` key `"shorts:<topic>"` is in history.
    - Then `fresh_or_queue` → `trends.pick`.
    - `with_stock` inserts the 2nd Short (money, question or stock). Spares replace a failed story.
+   - Today's queued topics go to the picker as covered (`trends.pick(taken=…)`), and `drop_repeats` drops a story that `same_story` matches with an earlier one in the list or a Short made in the last 48 h (subject words, not exact topic strings; since 2026-12-11).
 2. **`produce_short`:**
    1. Research with `research.build_news` and `validate_news`.
    2. `script.write` with `SHORT_BEAT`, about 25 s (`target_seconds: 25`, `words_per_minute: 140`).
@@ -144,7 +145,7 @@ Timing logic (`src/upload.py`):
 
 ### Topic picking (`src/trends.py`)
 - **Sources:** Google Trends RSS and Google News RSS for `trending.regions` (US, MARKETS). The LLM ranks the candidates using `US_RULES`.
-- **Priorities:** market shocks with big numbers, AI money and giant deals come first. Price explainers come last.
+- **Priorities (audit 2026-12-11):** Washington against business with a named person or agency comes first (median 153 views); at most one Nvidia story in two days. Earnings recaps, market recaps, price explainers, data releases with no named person, previews, deals and layoffs come last. The MARKETS news query asks for Washington, the Fed, Nvidia and the regulators (no longer prices, rent and layoffs).
 - **Blocking:** `trending.block_words` (elections, sports) is checked in code. `trending.avoid` is passed to the prompt.
 - **Cooldown:** 10 days (`cooldown_days`).
 
@@ -233,7 +234,7 @@ Timing logic (`src/upload.py`):
 | `render.py` | ffmpeg assembly. `XFADE=0.4` s overlaps; `visuals.hard_cuts` for the skits; the "News Package" layer (strap, bug, tabs) on long videos; Ken Burns on stills. `pick_music` is chosen by the story; `music_credit` writes the CC credit. |
 | `shorts.py` | `finish()` adds the headline plate and captions and caps at **58 s**. `standalone()` is for Shorts rendered 9:16 from the start. `cut()` / `build_all()` cut Shorts from a long video (only used for a manual topic). |
 | `assets.py`, `visuals/` | Visuals per shot. `motion.py`: stat, quote, timeline, chart and document cards, lower thirds, the News Package. `stock.py`: Wikimedia first for real people and places; Pixabay (Pexels has no key). `ai_images.py`: Cloudflare FLUX with a Pollinations fallback (English only). |
-| `seo.py` | Title max 90 characters (long) and 70 (Short; subject and number in the first 40). Lint covers clickbait words, the subject coming first and unsupported numbers. Also `pick_delivered`; a description built from parts (summary, chapters, facts, CTA, sources, credits, AI disclosure); 3 hashtags; tags; chapters ("Label: subject"). |
+| `seo.py` | Title max 90 characters (long) and 70 (Short; subject and number in the first 40). Lint covers clickbait words, the subject coming first, unsupported numbers (whole numbers since 2026-12-11), −40 for "<X> News:" titles, and +15/−15 for a searched phrase in the first 40 characters / none at all. A Short's summary gets its number into the first 125 characters (`_number_first`); "date of the reporting" facts are dropped. `keywords.for_story` rejects "<x> news" suggestions and numbers the story lacks. Also `pick_delivered`; a description built from parts (summary, chapters, facts, CTA, sources, credits, AI disclosure); 3 hashtags; tags; chapters ("Label: subject"). |
 | `thumbnail.py` | `story_layout` and others. The thumbnail never repeats the title's figure or words. A queue entry can fix `thumb_text`, `thumb_figure` and `thumb_entity`. |
 | `upload.py` | Data API v3 (see §2). `title_series` regex playlists ("Why Is It So Expensive?", "How It Makes Money"); `topic_playlists` by whole-word match; language playlists. `_safe` strips `<` and `>` and limits by bytes (Devanagari is 3 bytes a character). |
 | `engage.py` | `post_questions`: the question comment, with a link to the deep dive. `localise`: es/hi titles and subtitles (`localize.languages`; each caption costs 400 quota units). |
