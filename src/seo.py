@@ -299,12 +299,12 @@ def titles(cfg: Config, company: str, angle: str, best_fact: str,
         t["summary"] = _clean_summary(t.get("summary", ""))
         t["summary"] = _proper_case(t["summary"], company, facts)
         if short:
-            t["summary"] = _number_first(t["summary"], best_fact)
+            t["summary"] = _number_first(t["summary"], best_fact, facts)
         t["summary"] = t["summary"][:1].upper() + t["summary"][1:]
     return out
 
 
-def _number_first(summary: str, fact: str) -> str:
+def _number_first(summary: str, fact: str, facts: list[str] | None = None) -> str:
     """The number inside the first 125 characters, the part a Short's
     description shows (Shorts playbook). None of the 12 newest descriptions had
     it there (audit 2026-12-11): a later sentence with a figure moves up, or
@@ -315,9 +315,12 @@ def _number_first(summary: str, fact: str) -> str:
     for i, s in enumerate(sentences[1:], 1):
         if re.search(r"\d", s):
             return " ".join([s, *sentences[:i], *sentences[i + 1:]])
-    fact = str(fact or "").strip()
-    if re.search(r"\d", fact) and len(fact) <= 160:
-        return f"{fact.rstrip('.')}. {summary}"
+    # The strongest fact, else the first short fact with a figure (test run
+    # 48786152459: the strongest fact had no number).
+    for f in [fact, *(facts or [])]:
+        f = str(f or "").strip()
+        if re.search(r"\d", f) and len(f) <= 160 and "date of the report" not in f.lower():
+            return f"{f.rstrip('.')}. {summary}"
     return summary
 
 

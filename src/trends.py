@@ -150,7 +150,9 @@ US_RULES = """- Choose American and global business stories: markets, big tech a
   a company) is now the best cluster at 153 views; Nvidia has worn out (462
   in mid-November, 109 since 24 Nov). Rank FIRST a named person or agency
   of Washington clashing with business or moving money, with one number.
-  At most ONE Nvidia or Jensen Huang story in any two days; skip Nvidia when
+  It must still be a MONEY story: a company, a market, prices, taxes or
+  jobs at stake (a federal shutdown of organ-transplant groups is not; test
+  run 48786152459). At most ONE Nvidia or Jensen Huang story in any two days; skip Nvidia when
   it was covered yesterday. Rank LAST, with the clusters below: a Fed or
   economic data release with no named person (60 views; "Trump vs Powell"
   is fine, "CPI rose 0.3%" is not), a preview of an event due later ("ahead
