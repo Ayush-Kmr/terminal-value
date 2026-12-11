@@ -228,37 +228,85 @@ def produce(cfg, story: dict, workdir: Path) -> dict:
     return meta
 
 
+# /youtube hook + script 2026-12-11. The 2026-11-27 rule (open on the bare
+# number, at most 8 words) produced openings like "Ten percent." and "Two
+# years.": a number with no subject that tells a scrolling viewer nothing.
+# Reach report 2026-12-07: openings of 1-3 words held a median 50% of the
+# Short (10 Shorts), 9+ words 64% (6); the audit saw share watched fall from
+# 61% to 54.5% once the very short openings came in. The best opening, "One
+# trillion dollars, gone in one day." (141%), already said what and when.
+# Now: subject + number + when in 6-9 words, then a twist that the Short
+# answers later (an open loop; the retention guide credits open loops with
+# 68% higher completion), then the answer, then the viewer's stake.
 SHORT_BEAT = {
     "id": "short",
     "label": "Short",
     "share": 1.0,
     "intent": ("A complete {seconds}-second explainer of this one story for someone who has "
-               "not heard of it. FIRST SENTENCE: at most 8 words, spoken in the first 3 seconds, "
-               "and it OPENS WITH the story's biggest number, so the number is the first thing "
-               "heard (e.g. 'Two and a half trillion dollars. Gone.'); only a story with no "
-               "number at all opens on its sharpest conflict. SECOND SENTENCE: the twist, what "
-               "the headline gets wrong or the surprising cause (e.g. 'And nobody missed "
-               "their numbers.'). This is the channel's 'Today's Number' series "
-               "(/youtube hook 2026-11-27). Use everyday words, "
-               "never jargon like 'free cash flow'. Then what happened, "
-               "then why it matters to the viewer. 6-9 shots of ONE sentence each, under 12 "
-               "words, so the picture changes every few seconds. Stay on one subject, with a "
-               "real number in the first or second sentence, as the Shorts that held "
-               "viewers best did. LAST SENTENCE: short, repeating the opening's key word or number, and written "
+               "not heard of it, in the channel's 'Today's Number' series. 6-9 shots of ONE "
+               "sentence each, under 12 words, so the picture changes every few seconds. "
+               "In this order:\n"
+               "1. NUMBER (the first 3 seconds): ONE sentence of 6-9 words that names WHO or "
+               "WHAT, the story's biggest number and WHEN, as a flat statement "
+               "('<company> lost <amount> in one day.', '<agency> grounded <count> flights "
+               "on Friday.'). Never a bare number on its own like 'Ten percent.' or 'Two "
+               "years.': a number with no subject means nothing to someone scrolling. The "
+               "number is never a year. A story with no number opens on its sharpest "
+               "conflict, with the names.\n"
+               "2. TWIST (by second 6): one short statement of what does not add up, which "
+               "this Short answers later ('And it beat every forecast.', 'Nobody voted on "
+               "it.'). A statement, never a question.\n"
+               "3. WHAT HAPPENED: 2-3 lines, who said or did what, with one more figure. "
+               "Everyday words, never jargon like 'free cash flow'.\n"
+               "4. THE ANSWER: the reason behind the twist, said plainly, by about second 18.\n"
+               "5. YOUR MONEY: one line on what it changes for a paycheck, prices, a loan or "
+               "a 401(k). Explain, never advise.\n"
+               "6. LAST SENTENCE: short, repeating the opening's subject or number, written "
                "to run straight into the FIRST sentence as one thought when the Short "
-               "replays (e.g. last: 'And it all comes back to one number.' then first: "
-               "'$4 billion, gone in a day.'), so it loops without a pause. Never say 'loop', "
-               "'looping', 'again' or 'back to the start': the replay must feel natural. "
+               "replays (last: 'All of it, in one number.' then first: '<company> lost "
+               "<amount> in one day.'). Never say 'loop', 'looping', 'again' or 'back to "
+               "the start': the replay must feel natural. "
                "No greeting, no sign-off, no 'subscribe'."),
 }
 
 
-def hook_words(sc: dict) -> int:
-    """Words in a script's first sentence."""
+def first_sentence(sc: dict) -> str:
     import re
     first = next((s.get("narration", "") for b in sc.get("beats", []) for s in b.get("shots", [])
                   if (s.get("narration") or "").strip()), "")
-    return len(re.split(r"(?<=[.?!।])\s+", first.strip())[0].split())
+    return re.split(r"(?<=[.?!।])\s+", first.strip())[0]
+
+
+def hook_words(sc: dict) -> int:
+    """Words in a script's first sentence."""
+    return len(first_sentence(sc).split())
+
+
+def bare_open(sc: dict, subject: str = "") -> bool:
+    """The opening is a number with nobody attached ("Ten percent.", "Seven
+    percent, gone.", "Thirty-three percent lost in eleven days."): under 5
+    words, or no name and no word of the story's subject (hook 2026-12-11)."""
+    import re
+    first = first_sentence(sc)
+    words = first.split()
+    if len(words) < 5:
+        return True
+    # A capital after the first word is a name ("Nvidia", "U.S.", "FAA").
+    named = any(re.match(r"[A-Z]", w) and not set(w.lower().strip(".,!'\"").split("-")) <= NUMBER_WORDS
+                for w in words[1:])
+    topic = {w for w in re.findall(r"[a-z]{4,}", subject.lower())} - {"stock", "stocks", "news",
+                                                                      "today", "market", "price"}
+    said = set(re.findall(r"[a-z]{4,}", first.lower()))
+    return not (named or topic & said)
+
+
+NUMBER_WORDS = {
+    "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+    "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen",
+    "eighteen", "nineteen", "twenty", "thirty", "forty", "fifty", "sixty", "seventy",
+    "eighty", "ninety", "hundred", "thousand", "million", "billion", "trillion",
+    "percent", "dollars", "half", "quarter",
+}
 
 
 def names_loop(sc: dict) -> bool:
@@ -326,21 +374,24 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
     tall["visuals"]["shot_seconds"] = cfg.get_path("format.short.shot_seconds",
                                                    cfg.get_path("visuals.shot_seconds"))
     # The first line decides whether the thumb keeps scrolling: a script whose
-    # opening sentence runs long is written again (up to twice).
+    # opening sentence runs long, or is a bare number, is written again (up to twice).
     for attempt in range(3):
         sc = script_mod.write(tall, fb, "", language, beats=[beat],
                               total_words=int(seconds / 60 * wpm))
         # No overrun: Shorts of 21-28 s held 60-110% of viewers, 42-44 s ones
         # 30% (reach report 2026-11-04).
         limit = int(seconds / 60 * wpm)
-        if hook_words(sc) <= 10 and sc["word_count"] <= limit and loops(sc) \
+        bare = language == "en" and bare_open(sc, company)
+        if hook_words(sc) <= 10 and not bare and sc["word_count"] <= limit and loops(sc) \
                 and not names_loop(sc) and ends_clean(sc):
             break
-        log.info("Short has a %d-word opening, %d words, loop %s; rewriting (%d)",
-                 hook_words(sc), sc["word_count"], loops(sc), attempt + 1)
+        log.info("Short has a %d-word opening (bare %s), %d words, loop %s; rewriting (%d)",
+                 hook_words(sc), bare, sc["word_count"], loops(sc), attempt + 1)
         beat = {**beat, "intent": beat["intent"] + f" YOUR LAST DRAFT RAN {sc['word_count']} "
-                f"WORDS WITH A {hook_words(sc)}-WORD FIRST SENTENCE. THE LIMIT IS {limit} WORDS "
-                "IN ALL AND 8 IN THE FIRST SENTENCE. THE LAST SENTENCE MUST REPEAT A KEY WORD OR "
+                f"WORDS WITH A {hook_words(sc)}-WORD FIRST SENTENCE"
+                + (f" ('{first_sentence(sc)}', WHICH DOES NOT SAY WHO OR WHAT)" if bare else "")
+                + f". THE LIMIT IS {limit} WORDS IN ALL; THE FIRST SENTENCE IS 6-9 WORDS AND NAMES "
+                "WHO OR WHAT WITH THE NUMBER. THE LAST SENTENCE MUST REPEAT A KEY WORD OR "
                 "NUMBER FROM THE FIRST."}
     for b_ in sc["beats"]:              # a silent shot in a Short is dead air
         b_["shots"] = [s for s in b_.get("shots", []) if (s.get("narration") or "").strip()]
