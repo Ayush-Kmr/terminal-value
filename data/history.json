@@ -3426,7 +3426,8 @@
       "hook": "Four point two five percent just arrived.",
       "title_style": "curious",
       "queue": "shorts:Fed December rate decision",
-      "created_at": "2026-12-10T04:14:05.825870+00:00"
+      "created_at": "2026-12-10T04:14:05.825870+00:00",
+      "commented": true
     },
     {
       "company": "Broadcom December results",
@@ -3445,7 +3446,8 @@
       "hook": "$22.3 billion in AI chips alone.",
       "title_style": "search",
       "queue": "shorts:Broadcom December results",
-      "created_at": "2026-12-10T04:23:08.226379+00:00"
+      "created_at": "2026-12-10T04:23:08.226379+00:00",
+      "commented": true
     },
     {
       "company": "Kash Patel Chip Stock Trade",
@@ -3466,6 +3468,63 @@
       "queue": "",
       "created_at": "2026-12-10T04:27:04.286082+00:00",
       "commented": true
+    },
+    {
+      "company": "November CPI inflation",
+      "angle": "What did the November 2026 consumer price index, released 10 December, show? Open on the yearly inflation rate, then the twist: which prices rose most, and what it means for the Fed's next move. Never investing advice.",
+      "title": "November CPI Inflation: 3.7% Rate and Record Computer Price Rise #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "jg15HvQVs1I",
+      "kind": "short",
+      "day": "2026-12-11",
+      "publish_at": "2026-12-11T19:30:00-05:00",
+      "warnings": [],
+      "question": "Did you expect computer and hardware prices to rise this fast this year?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "3.7%.",
+      "title_style": "search",
+      "queue": "shorts:November CPI inflation",
+      "created_at": "2026-12-11T06:35:55.057940+00:00"
+    },
+    {
+      "company": "AI Financing Panic Triggers Market Sell-off",
+      "angle": "How did Wall Street's sudden doubts over a $500 billion AI infrastructure debt binge spark a market-wide tech plunge?",
+      "title": "AI Financing: How A $45 Billion Project Halt Sparked Selling #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "0whQAijwXW0",
+      "kind": "short",
+      "day": "2026-12-11",
+      "publish_at": "2026-12-11T16:15:00-05:00",
+      "warnings": [],
+      "question": "What is your main strategy for protecting your savings during a downturn?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Forty-five billion dollars. Stopped cold.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-11T06:39:30.858432+00:00"
+    },
+    {
+      "company": "November Inflation Climbs to 3.7%",
+      "angle": "Why did November's 3.7% inflation print catch Wall Street off guard and torpedo hopes for lower borrowing costs?",
+      "title": "November 23 News: Why 3.7% Inflation Crushed Rate Cuts #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "GQsy2CvJiig",
+      "kind": "short",
+      "day": "2026-12-11",
+      "publish_at": "2026-12-11T12:30:00-05:00",
+      "warnings": [],
+      "question": "Did you expect borrowing costs to drop by now based on your own budget?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "3.7 percent.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-11T06:42:36.416354+00:00"
     }
   ],
   "rejected_topics": [],
