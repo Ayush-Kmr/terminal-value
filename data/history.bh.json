@@ -1629,7 +1629,8 @@
       "part": 1,
       "question": "रउआ घर में केहू मोबाइल से अइसन गजब काम कइले बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-10T19:08:31.028838+00:00"
+      "created_at": "2026-12-10T19:08:31.028838+00:00",
+      "commented": true
     },
     {
       "company": "The cricket match is on; Chachi does not understand cricket but keeps predicting",
@@ -1650,7 +1651,30 @@
       "part": 1,
       "question": "रउआ घर में केकरा खेल के सबसे बेसी ज्ञान बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-10T19:20:56.265887+00:00"
+      "created_at": "2026-12-10T19:20:56.265887+00:00",
+      "commented": true
+    },
+    {
+      "company": "In the family wedding photo Fufa Ji is standing at the edge, so he declares the ",
+      "title": "जब फूफा जी फोटो में किनारे हो गइलन 😂 | Bhojpuri Comedy",
+      "idea": "fufa-photo-frame",
+      "characters": [
+        "fufa",
+        "lallan",
+        "bablu"
+      ],
+      "language": "bho",
+      "video_id": "LtJQsyNxd04",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-12",
+      "runtime": 31.3,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर के बियाह में फूफा जी कइसन नौटंकी करेलें? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-11T20:19:20.361774+00:00"
     }
   ],
   "rejected_topics": [],
