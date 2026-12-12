@@ -3486,7 +3486,8 @@
       "hook": "3.7%.",
       "title_style": "search",
       "queue": "shorts:November CPI inflation",
-      "created_at": "2026-12-11T06:35:55.057940+00:00"
+      "created_at": "2026-12-11T06:35:55.057940+00:00",
+      "commented": true
     },
     {
       "company": "AI Financing Panic Triggers Market Sell-off",
@@ -3505,7 +3506,8 @@
       "hook": "Forty-five billion dollars. Stopped cold.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-11T06:39:30.858432+00:00"
+      "created_at": "2026-12-11T06:39:30.858432+00:00",
+      "commented": true
     },
     {
       "company": "November Inflation Climbs to 3.7%",
@@ -3526,6 +3528,63 @@
       "queue": "",
       "created_at": "2026-12-11T06:42:36.416354+00:00",
       "commented": true
+    },
+    {
+      "company": "Wall Street AI Stock Sell-Off Stabilization",
+      "angle": "Can Big Tech's trillion-dollar infrastructure spending withstand Wall Street's growing panic over artificial intelligence returns?",
+      "title": "Wall Street AI Drop: Will 2/3 Empty Data Centers Crash Tech Stocks? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "9PT9GEE9uiU",
+      "kind": "short",
+      "day": "2026-12-12",
+      "publish_at": "2026-12-12T19:30:00-05:00",
+      "warnings": [],
+      "question": "Do you think artificial intelligence companies are spending too much money too fast?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Wall Street lost 1.9 trillion dollars in one day last week during a massive artificial intelligence stock sell-off.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-12T06:37:54.264680+00:00"
+    },
+    {
+      "company": "Congressional Push to Repeal Tariffs",
+      "angle": "Can a bipartisan coalition in Congress legally restrict presidential tariff powers before broad trade barriers hit the economy?",
+      "title": "Congressional Power: 300 Billion in China Duties Stays #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "DBCR0c8bsjw",
+      "kind": "short",
+      "day": "2026-12-12",
+      "publish_at": "2026-12-12T16:15:00-05:00",
+      "warnings": [],
+      "question": "Why do some trade duties remain in place for years?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Sixty-two percent of Americans want tariff repeal this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-12T06:42:20.715182+00:00"
+    },
+    {
+      "company": "Howard Lutnick Senate Testimony",
+      "angle": "Why did the White House decline to assert executive privilege over Howard Lutnick ahead of high-stakes Senate testimony on trade and tariffs?",
+      "title": "Howard Lutnick Interview: December 17 Hearing on Chip Exports #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "ckKhXnYDx9A",
+      "kind": "short",
+      "day": "2026-12-12",
+      "publish_at": "2026-12-12T12:30:00-05:00",
+      "warnings": [],
+      "question": "How do trade restrictions on technology affect global markets?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Commerce Secretary Howard Lutnick faces seventeen lawmakers Friday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-12T06:46:02.585313+00:00"
     }
   ],
   "rejected_topics": [],
