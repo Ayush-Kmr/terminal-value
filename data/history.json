@@ -3546,7 +3546,8 @@
       "hook": "Wall Street lost 1.9 trillion dollars in one day last week during a massive artificial intelligence stock sell-off.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-12T06:37:54.264680+00:00"
+      "created_at": "2026-12-12T06:37:54.264680+00:00",
+      "commented": true
     },
     {
       "company": "Congressional Push to Repeal Tariffs",
@@ -3565,7 +3566,8 @@
       "hook": "Sixty-two percent of Americans want tariff repeal this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-12T06:42:20.715182+00:00"
+      "created_at": "2026-12-12T06:42:20.715182+00:00",
+      "commented": true
     },
     {
       "company": "Howard Lutnick Senate Testimony",
@@ -3586,6 +3588,65 @@
       "queue": "",
       "created_at": "2026-12-12T06:46:02.585313+00:00",
       "commented": true
+    },
+    {
+      "company": "Value Stocks Beat Tech by Widest Margin Since 2000",
+      "angle": "Why is Wall Street rotating cash out of Big Tech and into value stocks at the fastest pace in 26 years?",
+      "title": "26-Year High: Why Are Value Stocks Beating Tech in 2026? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "iq87I8hK1nw",
+      "kind": "short",
+      "day": "2026-12-13",
+      "publish_at": "2026-12-13T19:30:00-05:00",
+      "warnings": [
+        "Only 2 news sources (minimum 3)."
+      ],
+      "question": "Why do you think investors suddenly lost patience with artificial intelligence valuations?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Value stocks opened a 26-year lead this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-13T05:20:40.292179+00:00"
+    },
+    {
+      "company": "Plunging US Bank Stocks Spark Economic Warning",
+      "angle": "What is triggering the sudden slide in bank equities, and does it signal mounting credit strain across the economy?",
+      "title": "US Bank Stocks Down 30%: Is a Credit Crunch Coming? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "wNTU0ZYWuyE",
+      "kind": "short",
+      "day": "2026-12-13",
+      "publish_at": "2026-12-13T16:15:00-05:00",
+      "warnings": [],
+      "question": "Do you expect higher borrowing costs to stay with us through next year?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Eight major US bank stocks tumbled into bear markets this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-13T05:24:14.753436+00:00"
+    },
+    {
+      "company": "Social Security Severed From State Systems in Cyber Breach",
+      "angle": "How will the Social Security Administration's emergency disconnection of state computer networks disrupt benefits for millions of Americans?",
+      "title": "Social Security News: 300M Numbers Cut After Cyberattacks #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "qKZZJwUoE7k",
+      "kind": "short",
+      "day": "2026-12-13",
+      "publish_at": "2026-12-13T12:30:00-05:00",
+      "warnings": [],
+      "question": "How confident are you in state computer security measures today?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "More than 300 million records face sudden risk this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-13T05:28:15.790886+00:00"
     }
   ],
   "rejected_topics": [],
