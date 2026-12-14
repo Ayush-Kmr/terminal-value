@@ -1,8 +1,8 @@
-# Reach report — 2026-12-07
+# Reach report — 2026-12-14
 
-**Videos:** 71   
-**Median views:** 10   
-**Watch hours (28d):** 1 / 4,000
+**Videos:** 81   
+**Median views:** 8   
+**Watch hours (28d):** 0 / 4,000
 
 ## Videos
 
@@ -12,95 +12,104 @@
 | Idbi Bank Share News Tamil | IDBI வங்கியின் 60% பங்குகள் விற | 446 | — | 🔒 unlisted |
 | Epfo Minimum Pension | ஓய்வூதியம் உயருமா? #shorts | 327 | — | 🔒 unlisted |
 | அமெரிக்காவில் ரிலையன்ஸ் முதலீடு #shorts | 149 | — | 🔒 unlisted |
-| ललन चाचा के वायरल छठ व्लॉग 😂 | Chhath Puja | Bhojpuri Funny  | 70 | 30% | 🔥 outlier |
-| ललन चाचा के मिठाई कांड 😂 | Bhojpuri Comedy | 52 | 87% | 🔥 outlier |
-| चाचा के बोलता रेडियो 😂 | चाची के जलवा भाग 1 | Bhojpuri Comed | 46 | 20% | 🔥 outlier |
-| ललन चाचा के ब्याह वाला मास्टरप्लान 😂 | Bhojpuri Comedy Video | 40 | 30% | 🔥 outlier |
-| जब ललन चाचा यूट्यूब देख के छठ कइलन 😂 | Chhath Puja | Bhojpur | 39 | 37% | 🔥 outlier |
-| ललन चाचा के अंग्रेजी झाड़ 😂 | ललन चाचा के कांड भाग 3 | Bhojp | 37 | 34% | 🔥 outlier |
-| चाचा के थीकुआ ट्रिक फसाद 😂 | ललन चाचा के कांड भाग 1 | Bhojpu | 33 | 18% | 🔥 outlier |
-| ललन चाचा के ट्रेन यात्रा 😂 | Bhojpuri Funny Video | 31 | 40% | 🔥 outlier |
-| फूफा जी के नाक पर मक्खी 😂 | फूफा जी भाग 3 | Bhojpuri Comedy  | 30 | 25% | 🔥 outlier |
-| फूफा जी के दिवाली गिफ्ट 😂 | फूफा जी भाग 2 | Diwali Gift | Bh | 29 | 12% | 🔥 outlier |
-| सस्ता मिठाई प फूफा के भौकाल 😂 | फूफा जी भाग 4 | Diwali festi | 26 | 19% | 🔥 outlier |
-| ललन चाचा भईल डायरेक्टर 😂 | ललन चाचा के कांड भाग 4 | new film | 26 | 49% | 🔥 outlier |
-| फूफा जी के नागिन डांस 😂 | फूफा जी भाग 1 | Bhojpuri Comedy | 26 | 22% | 🔥 outlier |
+| ललन चाचा के वायरल छठ व्लॉग 😂 | Chhath Puja | Bhojpuri Funny  | 70 | 20% | 🔥 outlier |
+| ललन चाचा के मिठाई कांड 😂 | Bhojpuri Comedy | 52 | 85% | 🔥 outlier |
+| चाचा के बोलता रेडियो 😂 | चाची के जलवा भाग 1 | Bhojpuri Comed | 46 | 7% | 🔥 outlier |
+| ललन चाचा के ब्याह वाला मास्टरप्लान 😂 | Bhojpuri Comedy Video | 40 | 19% | 🔥 outlier |
+| जब ललन चाचा यूट्यूब देख के छठ कइलन 😂 | Chhath Puja | Bhojpur | 39 | 45% | 🔥 outlier |
+| ललन चाचा के अंग्रेजी झाड़ 😂 | ललन चाचा के कांड भाग 3 | Bhojp | 37 | 44% | 🔥 outlier |
+| ललन चाचा के ट्रेन यात्रा 😂 | Bhojpuri Funny Video | 33 | 36% | 🔥 outlier |
+| चाचा के थीकुआ ट्रिक फसाद 😂 | ललन चाचा के कांड भाग 1 | Bhojpu | 33 | 3% | 🔥 outlier |
+| फूफा जी के नाक पर मक्खी 😂 | फूफा जी भाग 3 | Bhojpuri Comedy  | 30 | 36% | 🔥 outlier |
+| फूफा जी के दिवाली गिफ्ट 😂 | फूफा जी भाग 2 | Diwali Gift | Bh | 29 | — | 🔥 outlier |
+| जब ललन चाचा के शक भइल कि बबलू के गर्लफ्रेंड बा 😂 | Bhojpuri  | 27 | 50% | 🔥 outlier |
+| जब ललन चाचा सपना में एक करोड़ जीत गइलें 😂 | Bhojpuri Comedy | 26 | 34% | 🔥 outlier |
+| सस्ता मिठाई प फूफा के भौकाल 😂 | फूफा जी भाग 4 | Diwali festi | 26 | 12% | 🔥 outlier |
+| ललन चाचा भईल डायरेक्टर 😂 | ललन चाचा के कांड भाग 4 | new film | 26 | 32% | 🔥 outlier |
+| फूफा जी के नागिन डांस 😂 | फूफा जी भाग 1 | Bhojpuri Comedy | 26 | 29% | 🔥 outlier |
+| जब ललन चाचा मेहमान के समोसा खा जालन 😂 | Bhojpuri Comedy | 25 | 20% | 🔥 outlier |
 | जब ललन चाचा मेहमान के लिट्टी खा जालन 😂 | Bhojpuri Comedy Vid | 25 | 22% | 🔥 outlier |
-| जब ललन चाचा मेहमान के समोसा खा जालन 😂 | Bhojpuri Comedy | 24 | 20% |  |
-| ललन चाचा के सेल्फी बम 😂 | Bhojpuri Comedy Video | 24 | 45% |  |
+| ललन चाचा के सेल्फी बम 😂 | Bhojpuri Comedy Video | 24 | 85% | 🔥 outlier |
 | Rising Cost of Living USA | அமெரிக்காவில் விலைவாசி உயர்வது ஏ | 24 | — | 🔒 unlisted |
-| जब ललन चाचा के शक भइल कि बबलू के गर्लफ्रेंड बा 😂 | Bhojpuri  | 22 | 51% |  |
-| जब ललन चाचा के चाय में बकुची गिर जाला 😂 | Bhojpuri Funny Vid | 21 | 34% |  |
-| जब ललन चाचा मेहमान के समोसा चुरा के खाइलें 😂 | Bhojpuri Come | 21 | 47% |  |
+| जब ललन चाचा के चाय में बकुची गिर जाला 😂 | Bhojpuri Funny Vid | 21 | 34% | 🔥 outlier |
+| जब ललन चाचा मेहमान के समोसा चुरा के खाइलें 😂 | Bhojpuri Come | 21 | 47% | 🔥 outlier |
 | जब ललन चाचा मुसवा से ठेकुआ नुकोवनी 😂 | Bhojpuri Comedy Video | 19 | 31% |  |
-| चाचा के चहटा सीट टिप 😂 | बबलू के जुगाड़ भाग 2 | Bhojpuri Com | 12 | 31% |  |
+| जब ललन चाचा के हाथ अचार के बरनी में फँस गइल 😂 | Bhojpuri Com | 12 | 33% |  |
+| जब ललन चाचा के पंचायत सपनो में फँसल 😂 | Panchayat season 5 | | 12 | 11% |  |
+| ललन चाचा आ नया हरियाणवी गाना 😂 | new Haryanvi song | Bhojpur | 12 | 31% |  |
+| चाचा के चहटा सीट टिप 😂 | बबलू के जुगाड़ भाग 2 | Bhojpuri Com | 12 | 12% |  |
 | TN Govt News in Tamil | தீபாவளிக்கு ரூ.100க்கு காய்கறி | 12 | — | 🔒 unlisted |
-| जब ललन चाचा के पंचायत सपनो में फँसल 😂 | Panchayat season 5 | | 11 | 11% |  |
-| ललन चाचा आ नया हरियाणवी गाना 😂 | new Haryanvi song | Bhojpur | 11 | 20% |  |
-| जब ललन चाचा के हाथ अचार के बरनी में फँस गइल 😂 | Bhojpuri Com | 10 | 33% |  |
-| जब ललन चाचा चीनी के जगह नोन डाल के खीर बनवलें 😂 | Bhojpuri C | 10 | 33% |  |
-| जब ललन चाचा के घर फूफा जी लड्डू गिनलें 😂 | Bhojpuri Comedy V | 10 | 20% |  |
-| फ्री के भाई दूज गिफ्ट 😂 | Bhojpuri Funny Video | 10 | 17% |  |
-| घाट पर गमछा राज 😂 | Bhojpuri Comedy | 10 | 33% |  |
-| जब बबलू फूफा जी के रील बना देलस 😂 | Bhojpuri Comedy Video | 9 | 45% |  |
+| जब ललन चाचा चीनी के जगह नोन डाल के खीर बनवलें 😂 | Bhojpuri C | 11 | 33% |  |
+| घाट पर गमछा राज 😂 | Bhojpuri Comedy | 11 | 0% |  |
+| जब बबलू फूफा जी के रील बना देलस 😂 | Bhojpuri Comedy Video | 10 | 48% |  |
+| जब ललन चाचा के घर फूफा जी लड्डू गिनलें 😂 | Bhojpuri Comedy V | 10 | 1% |  |
+| फ्री के भाई दूज गिफ्ट 😂 | Bhojpuri Funny Video | 10 | — |  |
+| जब ललन चाचा लिट्टी के सलाद कहलें 😂 | Bhojpuri Comedy | 9 | 54% |  |
 | जब ललन चाचा नया सुपरहीरो फिल्म देखलें 😂 | Avengers Doomsday  | 9 | 15% |  |
-| दिवाली के सफाई वाला जुगाड़ 😂 | Diwali ki safai | Bhojpuri AI | 9 | 40% |  |
+| दिवाली के सफाई वाला जुगाड़ 😂 | Diwali ki safai | Bhojpuri AI | 9 | — |  |
+| जब ललन चाचा ऑनलाइन लूडो हार गइले 😂 | Bhojpuri Comedy | 7 | 62% |  |
 | जब ललन चाचा पहिला बेर स्मार्टफोन चलवलें 😂 | Bhojpuri Comedy  | 7 | 32% |  |
-| जब ललन चाचा वीडियो कॉल पर माई के चिला के बात  😂 | Bhojpuri F | 6 | 0% |  |
-| ललन चाचा चलाएहें ट्रैक्टर गेम 😂 | बबलू के जुगाड़ भाग 1 | GTA | 6 | 80% |  |
+| जब ललन चाचा वीडियो कॉल पर माई के चिला के बात  😂 | Bhojpuri F | 6 | 14% |  |
+| ललन चाचा चलाएहें ट्रैक्टर गेम 😂 | बबलू के जुगाड़ भाग 1 | GTA | 6 | — |  |
+| जब ललन चाचा पहिला बेर इलेक्ट्रिक गाड़ी किनलन 😂 | Bhojpuri Co | 5 | 16% |  |
 | जब ललन चाचा के चाय में बिस्कुट डूब के गिर जाला 😂 | Bhojpuri  | 5 | 12% |  |
 | Crude Oil Price Tamil | கச்சா எண்ணெய் விலை மற்றும் ஆர்பிஐ வட | 5 | — | 🔒 unlisted |
+| जब ललन चाचा ऑनलाइन डॉक्टर से भेटाइलें 😂 | Bhojpuri Funny Vid | 4 | 5% |  |
 | जब ललन चाचा फ्रिज खोले के चक्कर में पकड़ा गइलन 😂 | Bhojpuri C | 4 | 28% |  |
 | जब ललन चाचा फ्रिज खोले के चक्कर में धरावत बाड़ें 😂 | Bhojpur | 4 | 19% |  |
-| ललन चाचा के झालर कांड 😂 | Diwali celebration comedy | Bhojpu | 4 | 29% |  |
+| ललन चाचा के झालर कांड 😂 | Diwali celebration comedy | Bhojpu | 4 | — |  |
 | Livewire Stock | லைவ்யூர் பங்கு விலை 40% சரிவு ஏன்? | 4 | — | 🔒 unlisted |
 | India News Tamil | நெட்வொர்க் செலவைக் குறைக்க 6ஜி கூட்டணியில | 4 | — | 🔒 unlisted |
-| जब ललन चाचा ऑनलाइन लूडो हार गइले 😂 | Bhojpuri Comedy | 3 | 94% | ⚠️ retitle candidate |
 | जब ललन चाचा एलेक्सा से बतियावलें 😂 | Bhojpuri Funny Video | 3 | 23% | ⚠️ retitle candidate |
 | जब ललन चाचा के डाइट में जलेबी बगड़ गइल 😂 | Bhojpuri Funny Vi | 3 | 15% | ⚠️ retitle candidate |
 | जब ललन चाचा जन्मदिन के खीर में नोन डाल दिहलें 😂 | Bhojpuri F | 3 | 94% | ⚠️ retitle candidate |
 | जब ललन चाचा के घर फूलमती के व्रत खुल गेल 😂 | Bhojpuri AI Com | 3 | 0% | ⚠️ retitle candidate |
 | Madoff Fooled Tamil | பெர்னி மடோப்பின் மிகப்பெரிய மோசடி | 3 | — | 🔒 unlisted |
 | Big Tech AI Regret | செயற்கை நுண்ணறிவுத் துறையில் பிக்டெக் ந | 3 | — | 🔒 unlisted |
-| जब ललन चाचा सपना में एक करोड़ जीत गइलें 😂 | Bhojpuri Comedy | 2 | — | ⚠️ retitle candidate |
-| जब ललन चाचा वर्क फ्रॉम होम बुझ गइलें 😂 | Bhojpuri AI Comedy | 2 | — | ⚠️ retitle candidate |
-| जब ललन चाचा ऑनलाइन डॉक्टर से भेटाइलें 😂 | Bhojpuri Funny Vid | 2 | 0% | ⚠️ retitle candidate |
-| फूफा के मीठा गड़बड़ी 😂 | चाची के जलवा भाग 2 | diwali festiva | 2 | 0% | ⚠️ retitle candidate |
+| जब ललन चाचा देखलें बब्लू के नया कटिंग 😂 | Bhojpuri Funny Vid | 2 | — | ⚠️ retitle candidate |
+| जब ललन चाचा क्रिकेट देखत घरी हरवले 😂 | Bhojpuri Comedy Video | 2 | 0% | ⚠️ retitle candidate |
+| जब ललन चाचा फूफा जी के भगावे के जुगाड़ कईलें 😂 | Bhojpuri Fu | 2 | 0% | ⚠️ retitle candidate |
+| जब ललन चाचा भैंस के वाईफाई मंत्र पढ़लें 😂 | Bhojpuri Funny V | 2 | 0% | ⚠️ retitle candidate |
+| जब ललन चाचा वर्क फ्रॉम होम बुझ गइलें 😂 | Bhojpuri AI Comedy | 2 | 13% | ⚠️ retitle candidate |
+| फूफा के मीठा गड़बड़ी 😂 | चाची के जलवा भाग 2 | diwali festiva | 2 | — | ⚠️ retitle candidate |
 | Is AI Bubble | ஏஐ குமிழி உடையும் தருவாயில் உள்ளதா? | 2 | — | 🔒 unlisted |
+| जब ललन चाचा एआई से बहुरिया खोजवलें 😂 | Bhojpuri AI Comedy | 1 | 0% | ⚠️ retitle candidate |
 | जब ललन चाचा जाड़ा में नहाए से भागलें 😂 | Bhojpuri AI Comedy | 1 | 13% | ⚠️ retitle candidate |
-| चाचा के काका बनल खलनायक 😂 | ललन चाचा के कांड भाग 2 | new mov | 1 | 0% | ⚠️ retitle candidate |
+| चाचा के काका बनल खलनायक 😂 | ललन चाचा के कांड भाग 2 | new mov | 1 | — | ⚠️ retitle candidate |
 | Kalshi | கல்ஷி எப்படி பணம் சம்பாதிக்கிறது? | 1 | — | 🔒 unlisted |
 | Indian News Tamil News | டிடிபிபி சட்டம் #shorts | 1 | — | 🔒 unlisted |
 | Gold Silver Price Tamil | விலை கடும் சரிவு #shorts | 1 | — | 🔒 unlisted |
-| जब ललन चाचा पहिला बेर इलेक्ट्रिक गाड़ी किनलन 😂 | Bhojpuri Co | 0 | — | ⚠️ retitle candidate |
+| जब ललन चाचा रील में हेलो बोले लगलें 😂 | Bhojpuri Funny Video | 0 | — | ⚠️ retitle candidate |
+| जब फूफा जी फोटो में किनारे हो गइलन 😂 | Bhojpuri Comedy | 0 | — | ⚠️ retitle candidate |
+| जब फूफा जी विशेष कुरसी खातिर रूसा गइले 😂 | Bhojpuri Comedy V | 0 | 0% | ⚠️ retitle candidate |
+| जब ललन चाचा के टीवी सीरीयल देखत बेरा लाइट कट  😂 | Bhojpuri A | 0 | 0% | ⚠️ retitle candidate |
 | जब फूफा जी वाईफाई पासवर्ड पर रूसा गइले 😂 | Bhojpuri AI Comed | 0 | 0% | ⚠️ retitle candidate |
 | ललन चाचा, फूलमती चाची आ बबलू के हफ्ता भर के बवाल 😂 | Bhojpur | 0 | 0% | ⚠️ retitle candidate |
-| ललन चाचा, फूलमती चाची आ बबलू के हफ्ता भर के बवाल 😂 | Bhojpur | 0 | 0% | ⚠️ retitle candidate |
+| ललन चाचा, फूलमती चाची आ बबलू के हफ्ता भर के बवाल 😂 | Bhojpur | 0 | — | ⚠️ retitle candidate |
 | फूफा जी के लड्डू पुराण 😂 | Bhojpuri Comedy | 0 | — | 🔒 private |
 | Inovio Stock | இனோவியோ நிறுவன பங்குகள் 224% உயர்வு | 0 | — | 🔒 unlisted |
 | Gas Price Hike Tamil | அமெரிக்காவில் பெட்ரோல் விலை உயர்வு | 0 | — | 🔒 unlisted |
 
 ## Where views came from (28 days)
 
-**Subscribers (28d):** +0 / -0 (0.00% of 773 views)
+**Subscribers (28d):** +0 / -0 (0.00% of 409 views)
 
 | Source | Views | Share | Watch min |
 |---|---|---|---|
-| YouTube search | 753 | 97% | 59 |
-| Channel page | 9 | 1% | 0 |
-| Shorts feed | 6 | 1% | 1 |
-| Subscribers | 2 | 0% | 0 |
+| YouTube search | 400 | 98% | 34 |
+| Channel page | 5 | 1% | 0 |
 | Other YouTube pages | 1 | 0% | 0 |
 | Outside YouTube | 1 | 0% | 0 |
 | Playlists | 1 | 0% | 0 |
+| Shorts feed | 1 | 0% | 0 |
 | Direct / unknown | 0 | 0% | 0 |
 
 ## Where viewers are (28 days)
 
 | Country | Views | Share | Watch min |
 |---|---|---|---|
-| IN | 624 | 81% | 48 |
-| Other | 149 | 19% | |
+| IN | 221 | 54% | 18 |
+| Other | 188 | 46% | |
 
 ## Road to monetisation
 
@@ -108,12 +117,12 @@
 |---|---|---|---|
 | Subscribers | 2 | 500 | 1,000 |
 | Watch hours (12 months) | 0 | 3,000 | 4,000 |
-| Shorts views (90 days) | 3,166 | 3,000,000 | 10,000,000 |
+| Shorts views (90 days) | 3,223 | 3,000,000 | 10,000,000 |
 
 Each tier needs its subscribers plus either the hours or the Shorts views. Watch hours here exclude Shorts.
 
 ## What to do next
 
-- 15 video(s) under 40% of median. Packaging is the usual cause — try a new thumbnail first, then a new title. Change one at a time.
-- 28 video(s) under 30% average view percentage. That is a cold-open problem, not a topic problem.
-- 3,999 watch hours still needed for the Partner Programme.
+- 20 video(s) under 40% of median. Packaging is the usual cause — try a new thumbnail first, then a new title. Change one at a time.
+- 32 video(s) under 30% average view percentage. That is a cold-open problem, not a topic problem.
+- 4,000 watch hours still needed for the Partner Programme.

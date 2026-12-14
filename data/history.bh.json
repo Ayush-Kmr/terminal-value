@@ -17,11 +17,11 @@
       "runtime": 28.5,
       "created_at": "2026-11-08T15:09:33.371269+00:00",
       "stats": {
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 9,
-        "avg_pct": 32.76,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
         "minutes": 0
       }
     },
@@ -49,9 +49,9 @@
         "views": 70,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 7,
-        "avg_pct": 30.15,
-        "minutes": 3
+        "avg_duration_s": 5,
+        "avg_pct": 19.62,
+        "minutes": 0
       }
     },
     {
@@ -77,10 +77,7 @@
       "stats": {
         "views": 9,
         "likes": 0,
-        "comments": 0,
-        "avg_duration_s": 9,
-        "avg_pct": 39.71,
-        "minutes": 0
+        "comments": 0
       }
     },
     {
@@ -102,9 +99,9 @@
         "views": 40,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 6,
-        "avg_pct": 30.079999999999995,
-        "minutes": 2
+        "avg_duration_s": 4,
+        "avg_pct": 18.87,
+        "minutes": 0
       }
     },
     {
@@ -127,9 +124,9 @@
         "views": 52,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 18,
-        "avg_pct": 87.06,
-        "minutes": 5
+        "avg_duration_s": 17,
+        "avg_pct": 84.52,
+        "minutes": 0
       }
     },
     {
@@ -151,10 +148,7 @@
       "stats": {
         "views": 10,
         "likes": 0,
-        "comments": 0,
-        "avg_duration_s": 4,
-        "avg_pct": 17.01,
-        "minutes": 0
+        "comments": 0
       }
     },
     {
@@ -180,10 +174,7 @@
       "stats": {
         "views": 4,
         "likes": 0,
-        "comments": 0,
-        "avg_duration_s": 8,
-        "avg_pct": 28.809999999999995,
-        "minutes": 0
+        "comments": 0
       }
     },
     {
@@ -211,9 +202,9 @@
         "views": 46,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 5,
-        "avg_pct": 19.93,
-        "minutes": 2
+        "avg_duration_s": 1,
+        "avg_pct": 6.559999999999999,
+        "minutes": 0
       }
     },
     {
@@ -242,9 +233,9 @@
         "views": 26,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 7,
-        "avg_pct": 22.35,
-        "minutes": 1
+        "avg_duration_s": 9,
+        "avg_pct": 28.970000000000002,
+        "minutes": 0
       }
     },
     {
@@ -276,10 +267,7 @@
       "stats": {
         "views": 29,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 3,
-        "avg_pct": 11.53,
-        "minutes": 0
+        "comments": 1
       }
     },
     {
@@ -311,10 +299,7 @@
       "stats": {
         "views": 6,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 24,
-        "avg_pct": 80.42,
-        "minutes": 1
+        "comments": 1
       }
     },
     {
@@ -343,9 +328,9 @@
         "views": 33,
         "likes": 1,
         "comments": 1,
-        "avg_duration_s": 5,
-        "avg_pct": 18.44,
-        "minutes": 2
+        "avg_duration_s": 0,
+        "avg_pct": 2.92,
+        "minutes": 0
       }
     },
     {
@@ -373,9 +358,9 @@
         "views": 12,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 9,
-        "avg_pct": 30.870000000000005,
-        "minutes": 1
+        "avg_duration_s": 3,
+        "avg_pct": 12.41,
+        "minutes": 0
       }
     },
     {
@@ -405,10 +390,7 @@
       "stats": {
         "views": 1,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
-        "minutes": 0
+        "comments": 1
       },
       "commented": true
     },
@@ -439,10 +421,7 @@
       "stats": {
         "views": 2,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
-        "minutes": 0
+        "comments": 1
       },
       "commented": true
     },
@@ -472,9 +451,9 @@
         "views": 30,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 8,
-        "avg_pct": 24.53,
-        "minutes": 2
+        "avg_duration_s": 11,
+        "avg_pct": 35.96,
+        "minutes": 0
       }
     },
     {
@@ -502,9 +481,9 @@
         "views": 37,
         "likes": 1,
         "comments": 1,
-        "avg_duration_s": 10,
-        "avg_pct": 34.02,
-        "minutes": 2
+        "avg_duration_s": 13,
+        "avg_pct": 43.63,
+        "minutes": 1
       }
     },
     {
@@ -537,9 +516,9 @@
         "views": 26,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 15,
-        "avg_pct": 49.04,
-        "minutes": 3
+        "avg_duration_s": 10,
+        "avg_pct": 31.77,
+        "minutes": 0
       }
     },
     {
@@ -572,8 +551,8 @@
         "views": 26,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 4,
-        "avg_pct": 18.6,
+        "avg_duration_s": 3,
+        "avg_pct": 12,
         "minutes": 0
       }
     },
@@ -603,8 +582,8 @@
         "views": 24,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 8,
-        "avg_pct": 45.04,
+        "avg_duration_s": 16,
+        "avg_pct": 84.57,
         "minutes": 1
       }
     },
@@ -655,12 +634,12 @@
       "deep_dive": "",
       "created_at": "2026-11-13T20:19:48.574180+00:00",
       "stats": {
-        "views": 31,
+        "views": 33,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 8,
-        "avg_pct": 39.93,
-        "minutes": 2
+        "avg_duration_s": 7,
+        "avg_pct": 36.49,
+        "minutes": 1
       },
       "commented": true
     },
@@ -690,11 +669,11 @@
       "deep_dive": "",
       "created_at": "2026-11-13T20:26:36.282260+00:00",
       "stats": {
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 4,
-        "avg_pct": 20.11,
+        "avg_duration_s": 6,
+        "avg_pct": 31.36,
         "minutes": 0
       },
       "commented": true
@@ -725,8 +704,8 @@
         "views": 10,
         "likes": 1,
         "comments": 1,
-        "avg_duration_s": 6,
-        "avg_pct": 20.44,
+        "avg_duration_s": 0,
+        "avg_pct": 1.33,
         "minutes": 0
       },
       "commented": true
@@ -763,10 +742,7 @@
       "stats": {
         "views": 0,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
-        "minutes": 0
+        "comments": 1
       }
     },
     {
@@ -798,9 +774,9 @@
         "views": 39,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 10,
-        "avg_pct": 36.68,
-        "minutes": 5
+        "avg_duration_s": 12,
+        "avg_pct": 45.11,
+        "minutes": 4
       },
       "commented": true
     },
@@ -887,7 +863,7 @@
       "deep_dive": "https://youtu.be/UHtqXvvKZNs",
       "created_at": "2026-11-20T12:18:45.401952+00:00",
       "stats": {
-        "views": 24,
+        "views": 25,
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 6,
@@ -1074,7 +1050,7 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-24T14:36:22.636294+00:00",
       "stats": {
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "comments": 2,
         "avg_duration_s": 3,
@@ -1104,7 +1080,7 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-11-27T02:59:46.698793+00:00",
       "stats": {
-        "views": 10,
+        "views": 12,
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 10,
@@ -1257,11 +1233,11 @@
       "created_at": "2026-11-30T14:34:26.886607+00:00",
       "commented": true,
       "stats": {
-        "views": 22,
+        "views": 27,
         "likes": 1,
         "comments": 1,
         "avg_duration_s": 11,
-        "avg_pct": 50.66,
+        "avg_pct": 49.87,
         "minutes": 3
       }
     },
@@ -1287,11 +1263,11 @@
       "created_at": "2026-11-30T14:54:32.824767+00:00",
       "commented": true,
       "stats": {
-        "views": 2,
+        "views": 4,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
+        "avg_duration_s": 1,
+        "avg_pct": 4.58,
         "minutes": 0
       }
     },
@@ -1347,12 +1323,12 @@
       "created_at": "2026-12-01T22:21:38.555092+00:00",
       "commented": true,
       "stats": {
-        "views": 9,
+        "views": 10,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 13,
-        "avg_pct": 44.56,
-        "minutes": 0
+        "avg_duration_s": 14,
+        "avg_pct": 48.17,
+        "minutes": 1
       }
     },
     {
@@ -1378,12 +1354,12 @@
       "created_at": "2026-12-03T03:10:10.994795+00:00",
       "commented": true,
       "stats": {
-        "views": 3,
+        "views": 7,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 26,
-        "avg_pct": 94.29,
-        "minutes": 0
+        "avg_duration_s": 17,
+        "avg_pct": 61.86000000000001,
+        "minutes": 1
       }
     },
     {
@@ -1411,8 +1387,8 @@
         "views": 6,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
+        "avg_duration_s": 4,
+        "avg_pct": 13.930000000000001,
         "minutes": 0
       }
     },
@@ -1441,7 +1417,10 @@
       "stats": {
         "views": 2,
         "likes": 0,
-        "comments": 1
+        "comments": 1,
+        "avg_duration_s": 4,
+        "avg_pct": 12.809999999999999,
+        "minutes": 0
       }
     },
     {
@@ -1466,9 +1445,12 @@
       "created_at": "2026-12-05T12:37:45.062497+00:00",
       "commented": true,
       "stats": {
-        "views": 0,
+        "views": 5,
         "likes": 0,
-        "comments": 1
+        "comments": 1,
+        "avg_duration_s": 4,
+        "avg_pct": 15.75,
+        "minutes": 0
       }
     },
     {
@@ -1492,9 +1474,12 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-06T13:04:21.172271+00:00",
       "stats": {
-        "views": 2,
+        "views": 26,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 9,
+        "avg_pct": 33.5,
+        "minutes": 1
       },
       "commented": true
     },
@@ -1518,7 +1503,15 @@
       "question": "रउआ घर में केकर टेक्नोलॉजी देख के माथा पिंधा जाला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-07T14:48:07.075305+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "Phoolmati Chachi's TV serial is about to reveal the villain when the power goes ",
@@ -1540,7 +1533,15 @@
       "question": "रउआ घर में लाइट कटे पर सबसे पहिले के चिल्लाला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-08T15:27:34.098442+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "Fufa Ji refuses to eat until he gets \"his\" special chair, which Chacha secretly ",
@@ -1563,7 +1564,15 @@
       "question": "रउआ घर में मेहमानन के कौन बात पर सबसे बेसी गुस्सा आवेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-08T15:37:06.060481+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "The doctor puts Chacha on a diet, and he tries to prove that litti chokha counts",
@@ -1585,7 +1594,15 @@
       "question": "रउआ घर में केकर डाइट हमेशा खाए के बाद शुरू होला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-09T17:48:12.316111+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 9,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 14,
+        "avg_pct": 54.40999999999999,
+        "minutes": 0
+      }
     },
     {
       "company": "Fufa Ji came for two days and is now in his third week; Chacha and Chachi plan i",
@@ -1608,7 +1625,15 @@
       "question": "रउआ घर में मेहमान कतना दिन रुक के जाेलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-09T18:03:07.105172+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "Bablu shows Chacha an AI chatbot; Chacha asks it to find a good bride for Bablu ",
@@ -1630,7 +1655,15 @@
       "question": "रउआ घर में केहू मोबाइल से अइसन गजब काम कइले बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-10T19:08:31.028838+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 1,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "The cricket match is on; Chachi does not understand cricket but keeps predicting",
@@ -1652,7 +1685,15 @@
       "question": "रउआ घर में केकरा खेल के सबसे बेसी ज्ञान बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-10T19:20:56.265887+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "In the family wedding photo Fufa Ji is standing at the edge, so he declares the ",
@@ -1675,7 +1716,12 @@
       "question": "रउआ घर के बियाह में फूफा जी कइसन नौटंकी करेलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-11T20:19:20.361774+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 3
+      }
     },
     {
       "company": "Bablu wants to become a famous reels influencer and makes Chacha act in his vide",
@@ -1696,9 +1742,14 @@
       "part": 1,
       "question": "रउआ घर के बुजुर्ग वीडियो कॉल पर कइसे बतियावेलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-14T09:16:22.235657+00:00"
+      "created_at": "2026-12-14T09:16:22.235657+00:00",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      }
     }
   ],
   "rejected_topics": [],
-  "channel_median_views": 10.0
+  "channel_median_views": 8.0
 }
