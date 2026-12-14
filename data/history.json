@@ -3608,7 +3608,8 @@
       "hook": "Value stocks opened a 26-year lead this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-13T05:20:40.292179+00:00"
+      "created_at": "2026-12-13T05:20:40.292179+00:00",
+      "commented": true
     },
     {
       "company": "Plunging US Bank Stocks Spark Economic Warning",
@@ -3627,7 +3628,8 @@
       "hook": "Eight major US bank stocks tumbled into bear markets this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-13T05:24:14.753436+00:00"
+      "created_at": "2026-12-13T05:24:14.753436+00:00",
+      "commented": true
     },
     {
       "company": "Social Security Severed From State Systems in Cyber Breach",
@@ -3648,6 +3650,65 @@
       "queue": "",
       "created_at": "2026-12-13T05:28:15.790886+00:00",
       "commented": true
+    },
+    {
+      "company": "How Micron makes money",
+      "angle": "How does Micron make money from the memory chips AI servers need, ahead of its December results?",
+      "title": "Micron Earnings: 75% Sold Out for 2027 and AI Chip Revenue #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "KM0dhyyCG9s",
+      "kind": "short",
+      "day": "2026-12-14",
+      "publish_at": "2026-12-14T19:30:00-05:00",
+      "warnings": [],
+      "question": "What is your main strategy when evaluating high-flying semiconductor stocks?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Micron expects $62 billion in revenue this week.",
+      "title_style": "search",
+      "queue": "shorts:How Micron makes money",
+      "created_at": "2026-12-14T04:24:35.504047+00:00"
+    },
+    {
+      "company": "Vietnam 0% Tariff Deal on US Goods",
+      "angle": "Why did Vietnam agree to cut tariffs on all US industrial goods to 0%, and will it offset America's exploding trade deficit?",
+      "title": "Vietnam Rates: $209.5B Trade Deficit Under 0% Tariff Deal #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "bs2hapulkB8",
+      "kind": "short",
+      "day": "2026-12-14",
+      "publish_at": "2026-12-14T16:15:00-05:00",
+      "warnings": [],
+      "question": "Why would the US slash tariffs while running its largest bilateral deficit?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Vietnam agreed to zero tariffs on industrial and farm goods this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-14T04:28:35.340265+00:00"
+    },
+    {
+      "company": "Nvidia and Global AI Market Rebound",
+      "angle": "Can Jensen Huang stabilize Nvidia's stock after a 2% Asian tech bounce tests Wall Street's lingering AI bubble fears?",
+      "title": "Nvidia Stock 7.3%: Can Jensen Huang Stop the Bubble Fears? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "XE1bW_c-7KM",
+      "kind": "short",
+      "day": "2026-12-14",
+      "publish_at": "2026-12-14T12:30:00-05:00",
+      "warnings": [
+        "Fact check removed 1 unsupported line(s)"
+      ],
+      "question": "Do you think artificial intelligence stocks are currently in a market bubble?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Asian tech stocks rebounded two percent overnight amid lingering fears over the artificial intelligence boom.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-14T04:31:42.273057+00:00"
     }
   ],
   "rejected_topics": [],
