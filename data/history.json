@@ -3825,7 +3825,8 @@
         "views": 3,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
     }
   ],
   "rejected_topics": [],
