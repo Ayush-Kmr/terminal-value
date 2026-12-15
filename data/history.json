@@ -3775,7 +3775,8 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
     },
     {
       "company": "Vietnam 0% Tariff Deal on US Goods",
@@ -3799,7 +3800,8 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
     },
     {
       "company": "Nvidia and Global AI Market Rebound",
@@ -3827,6 +3829,63 @@
         "comments": 0
       },
       "commented": true
+    },
+    {
+      "company": "Oracle December results",
+      "angle": "Oracle reported its quarterly results after the close on 14 December 2026. Open on the one number that matters most for its AI data-centre bet (its cloud revenue, its order backlog or its capital spending, whichever the release made the headline), then the twist: how the stock moved after hours and what it said about paying for the build-out. Never investing advice.",
+      "title": "Oracle Results: 146% Cloud Surge, but Why Did the Backlog Shrink? #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "V3PYyqEzml0",
+      "kind": "short",
+      "day": "2026-12-15",
+      "publish_at": "2026-12-15T19:30:00-05:00",
+      "warnings": [],
+      "question": "Can heavy data center spending pay off for cloud providers?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Oracle reported sixty-three billion dollars in contracted backlog this week.",
+      "title_style": "search",
+      "queue": "shorts:Oracle December results",
+      "created_at": "2026-12-15T10:56:21.944671+00:00"
+    },
+    {
+      "company": "Trump Touts $500 Billion India Trade Deal",
+      "angle": "Can Donald Trump actually deliver on a record $500 billion trade pact with India, and what does it mean for American companies and tariffs?",
+      "title": "US India Trade Deal: $500 Billion Pledged While Deficits Continue #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "Vb9kd5mgL8Q",
+      "kind": "short",
+      "day": "2026-12-15",
+      "publish_at": "2026-12-15T16:15:00-05:00",
+      "warnings": [],
+      "question": "Can trade agreements truly balance a country's import deficit?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "President Donald Trump announced a five hundred billion dollar trade pact with India this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-15T11:58:07.956783+00:00"
+    },
+    {
+      "company": "House Passes Bill Banning Congressional Stock Trading",
+      "angle": "Will a historic House vote finally force lawmakers and presidents to liquidate their stock holdings, and how will Wall Street feel the impact?",
+      "title": "House Passes Bill: $47.37 NANC ETF Drop After Congress Stock Ban Vote #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "wnPRvfV8DL0",
+      "kind": "short",
+      "day": "2026-12-15",
+      "publish_at": "2026-12-15T12:30:00-05:00",
+      "warnings": [],
+      "question": "Should lawmakers be allowed to trade stocks while in office?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Two hundred ninety-six lawmakers voted yes this week to ban official stock trades.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-15T12:58:54.006293+00:00"
     }
   ],
   "rejected_topics": [],
