@@ -3847,7 +3847,8 @@
       "hook": "Oracle reported sixty-three billion dollars in contracted backlog this week.",
       "title_style": "search",
       "queue": "shorts:Oracle December results",
-      "created_at": "2026-12-15T10:56:21.944671+00:00"
+      "created_at": "2026-12-15T10:56:21.944671+00:00",
+      "commented": true
     },
     {
       "company": "Trump Touts $500 Billion India Trade Deal",
@@ -3888,6 +3889,65 @@
       "queue": "",
       "created_at": "2026-12-15T12:58:54.006293+00:00",
       "commented": true
+    },
+    {
+      "company": "Nvidia CEO Jensen Huang Personal Scandal and Stock Plunge",
+      "angle": "How much value has Nvidia lost amid fresh executive scandals involving CEO Jensen Huang?",
+      "title": "Nvidia CEO Jensen Huang Resigns: $2.6 Trillion Lost in Market Value #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "fLKQhyFDH14",
+      "kind": "short",
+      "day": "2026-12-16",
+      "publish_at": "2026-12-16T19:30:00-05:00",
+      "warnings": [
+        "Fact check removed 1 unsupported line(s)"
+      ],
+      "question": "Should political leaders ever intervene to reinstate a company executive?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Nvidia lost $2.6 trillion this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-16T09:15:56.976558+00:00"
+    },
+    {
+      "company": "Global Stock Markets on the Brink of Losing 2026 Gains as AI Trade Unravels",
+      "angle": "Why are global stock markets erasing their entire 2026 gains as the AI trade unravels?",
+      "title": "Global Stock Market News: 14% Drop in Nvidia Shares Sparks Wider Panic #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "9P3VfFlsSHQ",
+      "kind": "short",
+      "day": "2026-12-16",
+      "publish_at": "2026-12-16T16:15:00-05:00",
+      "warnings": [],
+      "question": "Do you think artificial intelligence stocks will recover their value this year?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Nasdaq lost 5.28% on Monday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-16T09:19:53.193728+00:00"
+    },
+    {
+      "company": "Stellantis North American Production Pause and Inventory Cuts",
+      "angle": "Why is Stellantis pausing production at nine North American plants and cutting Q1 output?",
+      "title": "Stellantis: 1,900% Sales Jump Explained by Carvana Buyout #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "JzDs_4_M_yY",
+      "kind": "short",
+      "day": "2026-12-16",
+      "publish_at": "2026-12-16T12:30:00-05:00",
+      "warnings": [],
+      "question": "Have you noticed massive inventory changes at local car dealerships near you?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Nine Stellantis plants are halting production this winter.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-16T09:23:16.212213+00:00"
     }
   ],
   "rejected_topics": [],
