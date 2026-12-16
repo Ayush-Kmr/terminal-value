@@ -1769,7 +1769,8 @@
       "part": 1,
       "question": "रउआ घर में अइसन बुद्धिमान चाचा के बाड़न का? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-15T16:37:42.812465+00:00"
+      "created_at": "2026-12-15T16:37:42.812465+00:00",
+      "commented": true
     },
     {
       "company": "Bablu comes home with a trendy haircut and Chacha thinks a crow attacked him.",
@@ -1791,7 +1792,30 @@
       "part": 1,
       "question": "रउआ घर में केकर नया हेयरकट देख के बवाल मचेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-15T23:52:01.727647+00:00"
+      "created_at": "2026-12-15T23:52:01.727647+00:00",
+      "commented": true
+    },
+    {
+      "company": "Chacha changes his phone password to keep it \"safe\" and forgets it, then tries e",
+      "title": "जब ललन चाचा पासवर्ड भूल जालें 😂 | Bhojpuri Comedy",
+      "idea": "password-forgot",
+      "characters": [
+        "lallan",
+        "bablu",
+        "phoolmati"
+      ],
+      "language": "bho",
+      "video_id": "meyrdagLI3c",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-17",
+      "runtime": 27.1,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में केकर पासवर्ड सबसे अजब बा? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-16T15:14:01.784789+00:00"
     }
   ],
   "rejected_topics": [],
