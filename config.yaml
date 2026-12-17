@@ -327,6 +327,20 @@ visuals:
     mono:    "assets/fonts/IBMPlexMono-Medium.ttf"
   short_font_weights: {display: Black, body: SemiBold}
   grain: 0                     # graphics are never grained; plates get their own grain
+  # Cinematic camera (2026-12-18, Ayush: "add the cinematic skill to every future post").
+  # Engine of the cinematic-film skill (github.com/Moh4696/cinematic-skill, MIT), vendored in
+  # src/visuals/cine. Instead of cutting shot to shot, every shot sits on one board as a pinned
+  # print or a card and one camera whips between them, lands on each and pushes in; stock clips
+  # keep playing inside their print; the line's number lands on the spoken word (impact + shake);
+  # effects are synthesised (nothing to license). Headline plate and captions stay as they are.
+  # A failed cinematic render falls back to the cut-based one (render.build_picture).
+  cinematic:
+    shorts: true               # every English Short
+    long: false                # long videos are paused; untested at 6-10 min
+    look: slate                # engine look: slate = cool blue-grey board, for business stories
+    print_aspect: 1.0          # photos and clips cut square: fills the band between plate and captions
+    sfx_volume: 0.45           # effects under the voice and over the music bed
+    workers: 0                 # 0 = as many render workers as fit in memory
   lower_thirds: true           # caption plate over photographs and clips
   shot_seconds: [4, 9]         # min/max per shot. Under 4s reads as slop.
   ai_video:

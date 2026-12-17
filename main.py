@@ -417,9 +417,9 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
         tall, script_mod.all_shots(sc, int(cfg.get_path("format.short.max_shot_words", 12))),
         workdir, story.get("region"), language)
     assets.gather(tall, shot_list, workdir, company)
-    clips = render.build_shot_clips(tall, shot_list, workdir)
+    clips, picture, sfx = render.build_picture(tall, shot_list, workdir)
     video = render.concat_with_audio(tall, clips, shot_list, workdir,
-                                     render.pick_music(cfg, company))
+                                     render.pick_music(cfg, company), picture=picture, sfx=sfx)
     save_shots(shot_list, workdir)
 
     best_fact = next((f.get("claim", "") for f in fb.facts if f.get("is_surprising")), "")

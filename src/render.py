@@ -335,12 +335,32 @@ def _join(cfg: Config, shots: list[dict], workdir: Path) -> Path:
     return silent
 
 
+def build_picture(cfg: Config, shots: list[dict], workdir: Path,
+                  headline: str = "") -> tuple[list[Path], Path | None, Path | None]:
+    """The picture for a video: (clips, silent picture, effects track).
+
+    With visuals.cinematic on for this shape, one camera travels over one board
+    (visuals/cinematic.py) and the silent picture comes back whole, with its
+    synthesised effects. Otherwise, or if that render fails, one clip per shot
+    for _join to cut together, as before."""
+    from .visuals import cinematic
+    if cinematic.enabled(cfg):
+        try:
+            silent, sfx = cinematic.render(cfg, shots, workdir)
+            return [], silent, sfx
+        except Exception as exc:  # noqa: BLE001 - the day's upload matters more than the look
+            log.warning("Cinematic render failed, cutting shots instead: %s", exc)
+    return build_shot_clips(cfg, shots, workdir, headline), None, None
+
+
 def concat_with_audio(
     cfg: Config, clips: list[Path], shots: list[dict], workdir: Path,
-    music: Path | None = None,
+    music: Path | None = None, picture: Path | None = None, sfx: Path | None = None,
 ) -> Path:
-    """Joined picture, narration laid over, music ducked underneath."""
-    silent = _join(cfg, shots, workdir)
+    """Joined picture, narration laid over, music ducked underneath. `picture` is
+    a finished silent picture (the cinematic render) used instead of joining
+    the clips; `sfx` an effects track laid in under the voice."""
+    silent = picture or _join(cfg, shots, workdir)
     total = sum(float(s.get("duration", 5.0)) for s in shots)
 
     # Build the narration track: each shot's audio at its cumulative offset.
@@ -387,6 +407,16 @@ def concat_with_audio(
         amap = "[aout]"
     else:
         amap = "[narr]"
+
+    if sfx and sfx.exists():
+        # Effects are felt, not followed: under the voice, over the bed
+        # (cinematic-film sound rules). Index after narration and music.
+        fx = idx + 1 + (1 if music and music.exists() else 0)
+        cmd += ["-i", str(sfx)]
+        level = float(cfg.get_path("visuals.cinematic.sfx_volume", 0.45))
+        chain += (f";[{fx}:a]aformat=channel_layouts=stereo,volume={level}[fx]"
+                  f";{amap}[fx]amix=inputs=2:duration=first:normalize=0[withfx]")
+        amap = "[withfx]"
 
     # A Short replays straight into its first line, so it ends at full level
     # (a 60 ms ramp only, against a click); a long video fades out.

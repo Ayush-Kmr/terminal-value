@@ -18,6 +18,7 @@ lxml>=5.2
 Pillow>=10.4
 matplotlib>=3.9
 numpy>=2.0
+skia-python>=87.6   # cinematic camera (src/visuals/cinematic.py); needs libgl1 libegl1 libfontconfig1
 
 # --- audio ---
 mutagen>=1.47

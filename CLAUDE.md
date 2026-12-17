@@ -3,7 +3,7 @@
 Claude Code loads this file on every prompt. It sets the working rules and
 the architecture. History and the reasons behind decisions are in
 `PROJECT.md`. Where the two differ, the code and config win, then this file.
-Last checked against the code: 2026-11-16.
+Last checked against the code: 2026-11-16 (cinematic camera added 2026-12-18).
 
 ---
 
@@ -108,7 +108,9 @@ Timing logic (`src/upload.py`):
       - `not names_loop` (never says "loop" or "back to the start");
       - `ends_clean`.
    4. `factcheck.check`, then `add_follow_line` (a follow ask before the last sentence).
-   5. `voice.narrate_shots`, `assets.gather`, `render.build_shot_clips`, `concat_with_audio`.
+   5. `voice.narrate_shots`, `assets.gather`, `render.build_picture`, `concat_with_audio`.
+      - `build_picture`: with `visuals.cinematic.shorts: true` (since 2026-12-18) the picture is one camera over one board (`src/visuals/cinematic.py`, the vendored engine of the **cinematic-film** skill in `src/visuals/cine/`, MIT). Each shot is a pinned print (photos and stock clips cut square, clips keep playing) or a card; the camera whips between them, lands, pushes in; the spotlight dims the rest; the shot's number lands on its spoken word (impact + shake, from `shot["words"]`). Effects are synthesised (`cine/build_sfx.py`) and mixed under the voice (`sfx_volume`). No fades, so the loop holds. If it fails, `build_shot_clips` + `_join` as before.
+      - Needs `skia-python` and, on Linux, `libgl1 libegl1 libfontconfig1` (episode.yml). Look at stills with `cinematic.probe(cfg, shots, workdir, times)` before changing the layout.
    6. `seo.titles` (max 70 characters, the number required, search style only since 2026-12-10; the on-screen headline is `screen_headline`, the part before a colon when it keeps the number), `set_title`, `seo.pick_delivered`, then `shorts.standalone` (headline plate, captions, 58 s cap).
    7. Upload: `upload.upload`, `upload_captions`, `add_to_playlists`, `engage.localise` (es/hi titles), `state.record_episode`, and a Telegram report.
 
@@ -230,6 +232,7 @@ Timing logic (`src/upload.py`):
 | `voice.py` | Providers: `kokoro`, `indic`, `clone` (Chatterbox, `.venv-voice`), `elevenlabs`. Details below the table. |
 | `speech_text.py` | `spoken()`: figures written out as words, and finance shorthand expanded for TTS (Hindi numbers too). |
 | `captions.py` | Word-by-word captions from Whisper word timings. "Caption News" style for English Shorts (one keyword on a honey-coloured block). Devanagari through `visuals.fonts.caption` and libraqm. Also writes the `.srt`. |
+| `visuals/cinematic.py` | The cinematic camera for Shorts (see §3, step 5). `visuals/cine/` holds the skill's engine, `build_sfx.py` and `prep_assets.py` unchanged (MIT, `LICENSE` there); update them by copying from `~/.claude/skills/cinematic-film/scripts/`. |
 | `render.py` | ffmpeg assembly. `XFADE=0.4` s overlaps; `visuals.hard_cuts` for the skits; the "News Package" layer (strap, bug, tabs) on long videos; Ken Burns on stills. `pick_music` is chosen by the story; `music_credit` writes the CC credit. |
 | `shorts.py` | `finish()` adds the headline plate and captions and caps at **58 s**. `standalone()` is for Shorts rendered 9:16 from the start. `cut()` / `build_all()` cut Shorts from a long video (only used for a manual topic). |
 | `assets.py`, `visuals/` | Visuals per shot. `motion.py`: stat, quote, timeline, chart and document cards, lower thirds, the News Package. `stock.py`: Wikimedia first for real people and places; Pixabay (Pexels has no key). `ai_images.py`: Cloudflare FLUX with a Pollinations fallback (English only). |
