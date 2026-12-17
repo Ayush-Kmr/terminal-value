@@ -433,7 +433,8 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
     best["title"] = set_title(story.get("title", ""),
                               [str(f.get("claim", "")) for f in fb.facts], best["title"])
     best["title"] = seo.pick_delivered([best["title"], *[o["title"] for o in options[:5]]],
-                                       " ".join(s.get("narration", "") for s in shot_list))
+                                       " ".join(s.get("narration", "") for s in shot_list),
+                                       maxlen=seo.SHORT_TITLE_MAX)
     if story.get("stock") and "stock" not in best["title"].lower():
         full = f"{story['stock']} Stock: {best['title']}"
         # The old "Why X Stock Moved" fallback said nothing (Arista: 67 views,

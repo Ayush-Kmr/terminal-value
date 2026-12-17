@@ -521,7 +521,30 @@ TITLES:
 Return JSON: {{"delivers": [true or false for each title, in order]}}"""
 
 
-def pick_delivered(candidates: list[str], narration: str) -> str:
+FROM_SCRIPT_PROMPT = """Write one YouTube Shorts title for the narration below.
+Rules: at most {maxlen} characters; the subject (who or what) in the first 40 characters; the
+narration's main number written in digits (9, 3.7%, $120 Billion); say only what the narration
+says, nothing from outside it; no clickbait words; Title Case.
+Return JSON: {{"title": "..."}}
+
+NARRATION:
+{narration}"""
+
+
+def title_from_script(narration: str, maxlen: int) -> str:
+    """A title written from the script itself, for when no title option matches
+    it. Empty when the model fails or breaks the length or number rule."""
+    try:
+        got = llm.json_call(FROM_SCRIPT_PROMPT.format(maxlen=maxlen, narration=narration[:3000]),
+                            temperature=0.2)
+        title = str((got or {}).get("title") or "").strip().strip('"')
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Title from script unavailable (%s)", exc)
+        return ""
+    return headline_case(title) if title and len(title) <= maxlen and re.search(r"\d", title) else ""
+
+
+def pick_delivered(candidates: list[str], narration: str, maxlen: int = 0) -> str:
     """The first title the script really delivers (review of 2026-11-04: a
     queued groceries title went out on a script about other household costs).
     One model call checks all of them; if it fails, the first title stands."""
@@ -541,5 +564,12 @@ def pick_delivered(candidates: list[str], narration: str) -> str:
             if title != titles[0]:
                 log.warning("Title %r does not match the script; using %r", titles[0], title)
             return title
+    # Reach 2026-12-17: "Stellantis: 1,900% Sales Jump Explained by Carvana
+    # Buyout" went out on a script about nine plants halting production (19
+    # views). With maxlen set, a title is written from the script instead.
+    own = title_from_script(narration, maxlen) if maxlen else ""
+    if own:
+        log.warning("No title option matched the script; wrote %r from it", own)
+        return own
     log.warning("No title option matched the script; keeping %r", titles[0])
     return titles[0]
