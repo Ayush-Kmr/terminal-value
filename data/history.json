@@ -3909,7 +3909,8 @@
       "hook": "Nvidia lost $2.6 trillion this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-16T09:15:56.976558+00:00"
+      "created_at": "2026-12-16T09:15:56.976558+00:00",
+      "commented": true
     },
     {
       "company": "Global Stock Markets on the Brink of Losing 2026 Gains as AI Trade Unravels",
@@ -3928,7 +3929,8 @@
       "hook": "Nasdaq lost 5.28% on Monday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-16T09:19:53.193728+00:00"
+      "created_at": "2026-12-16T09:19:53.193728+00:00",
+      "commented": true
     },
     {
       "company": "Stellantis North American Production Pause and Inventory Cuts",
@@ -3947,7 +3949,65 @@
       "hook": "Nine Stellantis plants are halting production this winter.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-16T09:23:16.212213+00:00"
+      "created_at": "2026-12-16T09:23:16.212213+00:00",
+      "commented": true
+    },
+    {
+      "company": "$200M Nvidia Chip Heist",
+      "angle": "How did a California freeway chase uncover a $200 million black market for stolen Nvidia AI chips?",
+      "title": "$200M Nvidia Chips Stolen: Inside the Massive Black Market Bust #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "mk92_oD2zHM",
+      "kind": "short",
+      "day": "2026-12-17",
+      "publish_at": "2026-12-17T19:30:00-05:00",
+      "warnings": [],
+      "question": "Do you think stolen AI processors can easily be liquidated on the international black market?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "California police seized $200 million in Nvidia chips Friday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-17T10:37:58.153759+00:00"
+    },
+    {
+      "company": "House Rejects $1.15T Defense Bill",
+      "angle": "Why did the House sink the $1.15 trillion defense bill for a third time, and what does it mean for major US defense contractors?",
+      "title": "Defense Bill: $1.15T Rejected by 216 Votes, 65-Year Streak Ends #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "4VZas3VDCGo",
+      "kind": "short",
+      "day": "2026-12-17",
+      "publish_at": "2026-12-17T16:15:00-05:00",
+      "warnings": [],
+      "question": "Should defense spending be tied to other budget bills?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Congress failed three times this week on a one trillion,",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-17T10:42:08.794089+00:00"
+    },
+    {
+      "company": "Exploding US Trade Deficit",
+      "angle": "Why is the US trade deficit swelling toward record highs despite sweeping new tariffs enacted by Donald Trump?",
+      "title": "US Trade Deficit: $120 Billion Deficit Defies New Import Tariffs #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "kvcPqSz9pc4",
+      "kind": "short",
+      "day": "2026-12-17",
+      "publish_at": "2026-12-17T12:30:00-05:00",
+      "warnings": [],
+      "question": "Are you surprised by how much technology hardware the United States imports?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "The US trade deficit hit one hundred twenty billion dollars in October.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-17T10:46:14.454313+00:00"
     }
   ],
   "rejected_topics": [],
