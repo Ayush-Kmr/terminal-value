@@ -1,15 +1,21 @@
-Welcome to this week's issue, where we break down the latest business headlines so you can see how they affect your everyday life.
+Welcome to this week’s breakdown of the business headlines shaping your everyday budget and work life.
 
-### The Fed Hikes Interest Rates Again
-The Federal Reserve delivered a unanimous interest rate hike and signaled that borrowing will become even more expensive next year. Central bank projections now outline at least two more rate increases in 2027. This decision keeps financial pressure elevated for consumers who need loans or carry balances.
-Watch: https://youtu.be/ElVQqGrJmSk
+### Inflation Torpedoes Hopes for Lower Borrowing Costs
 
-### Inflation Stays at 3.7% as Price Pressures Outpace Pay
-A 3.7% inflation report caught Wall Street off guard and crushed hopes for lower borrowing costs anytime soon. Although gasoline prices fell, core price pressures continued to outpace wage growth. That means living costs are still rising faster than the money coming in from workers' paychecks.
+November inflation came in at 3.7%, catching Wall Street off guard and torpedoing hopes for lower borrowing costs. Despite falling gasoline prices, core price pressures continued to outpace wage growth. 
+
 Watch: https://youtu.be/GQsy2CvJiig
 
-### Cyberattack Disrupts Social Security Staff
-Thousands of state DDS employees lost direct database access during a major cyber breach. Investigators believe the attackers utilized artificial intelligence tools to carry out the incident. The attack creates immediate operational roadblocks for the staff members who rely on that data to do their jobs.
-Watch: https://youtu.be/qKZZJwUoE7k
+### Stellantis Cuts Output Across Nine North American Plants
 
-How are higher borrowing costs and price pressures affecting your household budget right now?
+Stellantis is cutting first-quarter output across nine North American plants to control costs. These wide production pauses contrast with a 1,900 percent sales jump at one dealership following a buyout.
+
+Watch: https://youtu.be/JzDs_4_M_yY
+
+### Market Sell-Off Brings Mixed Signals for Employment
+
+Doubts over AI financing spread across the financial sector as the S&P 500 fell 2.91% amid persistent inflation. Alongside the market drop, recent economic reports showed mixed signals for employment and economic growth.
+
+Watch: https://youtu.be/0whQAijwXW0
+
+How are persistent inflation and higher borrowing costs impacting your household this month?

@@ -96,11 +96,11 @@
       "runtime": 22.1,
       "created_at": "2026-11-09T12:23:45.398213+00:00",
       "stats": {
-        "views": 40,
+        "views": 41,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 4,
-        "avg_pct": 18.87,
+        "avg_duration_s": 3,
+        "avg_pct": 16.3,
         "minutes": 0
       }
     },
@@ -202,8 +202,8 @@
         "views": 46,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 1,
-        "avg_pct": 6.559999999999999,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
         "minutes": 0
       }
     },
@@ -233,8 +233,8 @@
         "views": 26,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 9,
-        "avg_pct": 28.970000000000002,
+        "avg_duration_s": 14,
+        "avg_pct": 44.24,
         "minutes": 0
       }
     },
@@ -327,10 +327,7 @@
       "stats": {
         "views": 33,
         "likes": 1,
-        "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 2.92,
-        "minutes": 0
+        "comments": 1
       }
     },
     {
@@ -481,9 +478,9 @@
         "views": 37,
         "likes": 1,
         "comments": 1,
-        "avg_duration_s": 13,
-        "avg_pct": 43.63,
-        "minutes": 1
+        "avg_duration_s": 8,
+        "avg_pct": 29.080000000000002,
+        "minutes": 0
       }
     },
     {
@@ -516,8 +513,8 @@
         "views": 26,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 10,
-        "avg_pct": 31.77,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
         "minutes": 0
       }
     },
@@ -551,8 +548,8 @@
         "views": 26,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 3,
-        "avg_pct": 12,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
         "minutes": 0
       }
     },
@@ -582,9 +579,9 @@
         "views": 24,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 16,
-        "avg_pct": 84.57,
-        "minutes": 1
+        "avg_duration_s": 24,
+        "avg_pct": 126.58,
+        "minutes": 0
       }
     },
     {
@@ -638,7 +635,7 @@
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 7,
-        "avg_pct": 36.49,
+        "avg_pct": 37.04,
         "minutes": 1
       },
       "commented": true
@@ -774,9 +771,9 @@
         "views": 39,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 12,
-        "avg_pct": 45.11,
-        "minutes": 4
+        "avg_duration_s": 13,
+        "avg_pct": 46.43,
+        "minutes": 0
       },
       "commented": true
     },
@@ -836,9 +833,9 @@
         "views": 25,
         "likes": 1,
         "comments": 3,
-        "avg_duration_s": 5,
-        "avg_pct": 22.34,
-        "minutes": 1
+        "avg_duration_s": 2,
+        "avg_pct": 10.96,
+        "minutes": 0
       }
     },
     {
@@ -1053,8 +1050,8 @@
         "views": 12,
         "likes": 0,
         "comments": 2,
-        "avg_duration_s": 3,
-        "avg_pct": 10.76,
+        "avg_duration_s": 5,
+        "avg_pct": 14.730000000000002,
         "minutes": 0
       },
       "commented": true
@@ -1236,8 +1233,8 @@
         "views": 27,
         "likes": 1,
         "comments": 1,
-        "avg_duration_s": 11,
-        "avg_pct": 49.87,
+        "avg_duration_s": 10,
+        "avg_pct": 47.41,
         "minutes": 3
       }
     },
@@ -1448,8 +1445,8 @@
         "views": 5,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 4,
-        "avg_pct": 15.75,
+        "avg_duration_s": 7,
+        "avg_pct": 27.32,
         "minutes": 0
       }
     },
@@ -1474,12 +1471,12 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-06T13:04:21.172271+00:00",
       "stats": {
-        "views": 26,
+        "views": 27,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 9,
-        "avg_pct": 33.5,
-        "minutes": 1
+        "avg_duration_s": 8,
+        "avg_pct": 32.25,
+        "minutes": 2
       },
       "commented": true
     },
@@ -1596,12 +1593,12 @@
       "created_at": "2026-12-09T17:48:12.316111+00:00",
       "commented": true,
       "stats": {
-        "views": 9,
+        "views": 13,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 14,
-        "avg_pct": 54.40999999999999,
-        "minutes": 0
+        "avg_duration_s": 10,
+        "avg_pct": 40.08,
+        "minutes": 1
       }
     },
     {
@@ -1627,7 +1624,7 @@
       "created_at": "2026-12-09T18:03:07.105172+00:00",
       "commented": true,
       "stats": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 0,
@@ -1687,11 +1684,11 @@
       "created_at": "2026-12-10T19:20:56.265887+00:00",
       "commented": true,
       "stats": {
-        "views": 2,
+        "views": 8,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
+        "avg_duration_s": 19,
+        "avg_pct": 76.35,
         "minutes": 0
       }
     },
@@ -1718,9 +1715,12 @@
       "created_at": "2026-12-11T20:19:20.361774+00:00",
       "commented": true,
       "stats": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
-        "comments": 3
+        "comments": 3,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
       }
     },
     {
@@ -1744,9 +1744,12 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-14T09:16:22.235657+00:00",
       "stats": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 16,
+        "avg_pct": 61.53999999999999,
+        "minutes": 0
       },
       "commented": true
     },
@@ -1770,7 +1773,12 @@
       "question": "रउआ घर में अइसन बुद्धिमान चाचा के बाड़न का? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-15T16:37:42.812465+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "Bablu comes home with a trendy haircut and Chacha thinks a crow attacked him.",
@@ -1793,7 +1801,12 @@
       "question": "रउआ घर में केकर नया हेयरकट देख के बवाल मचेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-15T23:52:01.727647+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "Chacha changes his phone password to keep it \"safe\" and forgets it, then tries e",
@@ -1816,7 +1829,12 @@
       "question": "रउआ घर में केकर पासवर्ड सबसे अजब बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-16T15:14:01.784789+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "Chacha wants to buy life insurance for his buffalo and fills the form himself, w",
@@ -1837,9 +1855,14 @@
       "part": 1,
       "question": "रउआ घर में अउरी केकर फॉर्म भरे के तरीका अजीब बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-17T10:35:20.322912+00:00"
+      "created_at": "2026-12-17T10:35:20.322912+00:00",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      }
     }
   ],
   "rejected_topics": [],
-  "channel_median_views": 8.0
+  "channel_median_views": 7.0
 }
