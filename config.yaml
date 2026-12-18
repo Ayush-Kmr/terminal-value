@@ -181,10 +181,11 @@ format:
     # per 1,000 Short views; the old lines gave no reason to follow). Keep
     # them true to the schedule. Strategy 2026-11-27: one series, "Today's
     # Number", three a day; the line names it so a viewer knows what comes next.
+    # Subscribers 2026-12-18: no drop where the follow line plays, but only ~45%
+    # of viewers are still there; the biggest loss is 15-30% in (seconds 4-8,
+    # 1.27 -> 0.84 of starters). Kept to the shortest line, which saves ~2 s.
     follow_lines:
       - "Follow: the day's biggest money number, every day."
-      - "Follow for today's number: the biggest money move, explained in thirty seconds."
-      - "Follow, and you'll know tomorrow's biggest money number before everyone else."
     target_seconds: 25          # 21-28 s Shorts held 60-110% viewed, 42-44 s ones 30%
     shot_seconds: [2.5, 5]      # a new picture about every 3 s keeps thumbs still
     # ET. Midday and evening. A slot that has already gone when the (often

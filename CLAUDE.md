@@ -328,6 +328,7 @@ CHANNEL=bh .venv/bin/python main.py --skit --topic "<premise>" --no-upload
 - Winning topics: market shocks with big numbers, the AI bubble, AI money, and money Shorts (Kalshi held 91%). Price explainers did worst.
 - 4–13 Nov: Nvidia/AI with a named leader, Washington power stories and national disruptions won (463–1,025 views); oil/Middle East and lesser-known single stocks lost (61–87 views, 43–48% watched). In `US_RULES`.
 - About 1 subscriber per 1,000 Short views: the follow lines now state a promise (daily market story, Sunday deep dive) instead of a plea.
+- 2026-12-18: the follow line causes no drop, but only ~45% of viewers reach it; the biggest loss is seconds 4-8. One (shortest) follow line; the Short script makes line 2 raise the stakes and line 3 skip backstory.
 
 **English long videos:**
 - They lose most viewers in the first tenth. Hence the 30–40-word cold open, cuts within 3 s, and follow asks at minutes 1 and 4.
