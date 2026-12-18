@@ -4016,7 +4016,8 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
     },
     {
       "company": "House Rejects $1.15T Defense Bill",
@@ -4040,7 +4041,8 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
     },
     {
       "company": "Exploding US Trade Deficit",
@@ -4064,7 +4066,27 @@
         "views": 5,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
+    },
+    {
+      "company": "Micron December results",
+      "angle": "Micron reported its quarterly results after the close on 17 December 2026. Open on its revenue or its AI memory (HBM) figure, then the twist: what the AI demand for memory means for chip prices and for the stock after hours. Never investing advice.",
+      "title": "Micron Shares $39.93 EPS Beat, but Stock Drops 6% After Hours #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "LSTfMV20phQ",
+      "kind": "short",
+      "day": "2026-12-18",
+      "publish_at": "2026-12-18T19:30:00-05:00",
+      "warnings": [],
+      "question": "How would a completely sold‑out AI memory market influence your tech purchases?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Micron posted $63.61 billion revenue Friday.",
+      "title_style": "search",
+      "queue": "shorts:Micron December results",
+      "created_at": "2026-12-18T10:08:47.808853+00:00"
     }
   ],
   "rejected_topics": [],
