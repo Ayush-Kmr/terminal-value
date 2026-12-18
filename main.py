@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from src import (assets, captions, engage, factcheck, gate, hooks, reach, render,
-                 research, script as script_mod, seo, shorts, skit, state, thumbnail, upload,
+                 llm, research, script as script_mod, seo, shorts, skit, state, thumbnail, upload,
                  voice)
 from src.config import ROOT, Config, latin_only, load, portrait
 
@@ -356,6 +356,65 @@ def loops(sc: dict) -> bool:
     return bool(key(lines[0]) & key(lines[-1]))
 
 
+TIGHTEN_PROMPT = """This is the first sentence of a YouTube Short. It runs {n} words; viewers
+decide in the first 3 seconds, so it must be 6-9 words.
+
+FIRST SENTENCE: {first}
+THE REST OF THE SHORT: {rest}
+
+Write 3 versions of the first sentence, each 6-9 words, as a flat statement that:
+- names WHO or WHAT (the person, company or agency),
+- keeps the SAME main number, written the same way as above,
+- says WHEN in one or two words if the original does ('Thursday', 'this week'),
+- says nothing that is not in the original sentence or the rest of the Short.
+Drop the detail the rest of the Short already covers.
+Return JSON: {{"options": ["...", "...", "..."]}}"""
+
+
+def tighten_opening(sc: dict, subject: str = "") -> bool:
+    """Rewrites only a first sentence over 10 words (test 50280544002: three
+    whole-script rewrites all opened with 13-18 words and the last one went
+    out). Keeps the main number, so the first shot's stat card still matches,
+    and prefers a version that still loops into the last line. False when no
+    version passes; the script is then left as it was."""
+    import re
+    shots = [s for b in sc.get("beats", []) for s in b.get("shots", [])
+             if (s.get("narration") or "").strip()]
+    first = first_sentence(sc)
+    if not shots or len(first.split()) <= 10:
+        return True
+    nums = lambda t: ({w for w in re.findall(r"[a-z0-9.,]+", t.lower().replace("-", " "))
+                       if w.strip(".,") in NUMBER_WORDS or re.search(r"\d", w)}
+                      - {"percent", "dollars"})
+    rest = " ".join(s["narration"] for s in shots)[len(first):].strip()
+    try:
+        got = llm.json_call(TIGHTEN_PROMPT.format(n=len(first.split()), first=first,
+                                                  rest=rest[:1500]), temperature=0.3)
+        options = [str(o).strip() for o in (got or {}).get("options") or [] if str(o).strip()]
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Opening rewrite unavailable (%s)", exc)
+        return False
+    old = shots[0]["narration"]
+    good = []
+    for line in options:
+        line = line if line.endswith((".", "!", "%")) else line + "."
+        trial = {"beats": [{"shots": [{**shots[0], "narration": old.replace(first, line, 1)},
+                                      *shots[1:]]}]}
+        if 5 <= hook_words(trial) <= 10 and not bare_open(trial, subject) \
+                and (not nums(first) or nums(first) & nums(line)) and not echoes_open(trial):
+            good.append((not loops(trial), line))
+    if not good:
+        log.warning("No shorter opening kept the number; keeping %r", first)
+        return False
+    line = sorted(good, key=lambda g: g[0])[0][1]
+    shots[0]["narration"] = old.replace(first, line, 1)
+    sc["word_count"] = sum(len(s["narration"].split()) for s in shots)
+    if "full_narration" in sc:
+        sc["full_narration"] = " ".join(s["narration"] for s in shots)
+    log.info("Opening cut from %d to %d words: %r", len(first.split()), len(line.split()), line)
+    return True
+
+
 def add_follow_line(cfg, sc: dict, seed: str) -> None:
     """A spoken follow line just before the last sentence, so the loop into the
     opening still works (audit 2026-11-10: 6 subscribers from 6,504 views;
@@ -412,6 +471,8 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
                 "A KEY WORD OR NUMBER FROM THE FIRST."}
     for b_ in sc["beats"]:              # a silent shot in a Short is dead air
         b_["shots"] = [s for s in b_.get("shots", []) if (s.get("narration") or "").strip()]
+    if language == "en":
+        tighten_opening(sc, company)
     (workdir / "script.json").write_text(
         json.dumps(sc, indent=2, ensure_ascii=False), encoding="utf-8")
     sc, checked = factcheck.check(sc, fb)
