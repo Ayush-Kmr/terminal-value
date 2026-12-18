@@ -1860,7 +1860,30 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
+    },
+    {
+      "company": "Chachi orders a saree online and Chacha thinks the delivery boy is a thief; Babl",
+      "title": "जब ललन चाचा डिलीवरी ब्वॉय के चोर समझ लिहले 😂 | Bhojpuri AI Comedy",
+      "idea": "online-shopping",
+      "characters": [
+        "lallan",
+        "phoolmati",
+        "bablu"
+      ],
+      "language": "bho",
+      "video_id": "lTicFyc7MfA",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-18",
+      "runtime": 27.8,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घरे ऑनलाइन सामान अइला पर पइसा के भरेला? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-18T10:17:59.778827+00:00"
     }
   ],
   "rejected_topics": [],
