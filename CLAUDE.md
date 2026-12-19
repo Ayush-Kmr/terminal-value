@@ -9,13 +9,14 @@ Last checked against the code: 2026-11-16 (cinematic camera added 2026-12-18).
 
 ## 0. Rules for every task (read first)
 
-1. **The owner is Ayush** (GitHub `Ayush-Kmr`, private repo `Ayush-Kmr/terminal-value`).
+1. **The owner is Ayush** (GitHub `Ayush-Kmr`, PUBLIC repo `Ayush-Kmr/terminal-value`: no secrets or personal data in commits).
    - They are not deeply technical: give plain answers and copy-paste steps.
    - Push only with the `Ayush-Kmr` gh account, never `ayushkumar-glitch`.
 2. **GitHub `main` is the source of truth.**
    - Bot commits ("chore: … history [skip ci]") land on it several times a day. Always `git fetch` first, and rebase before pushing.
    - `~/terminal-value` (no git) is an old copy. Its `.env` holds working local keys, but never edit code there.
-3. **Uncommitted lip-sync work sits in this checkout. Never commit it by accident.**
+3. **Unfinished lip-sync work sits uncommitted in this checkout. Never commit it to `main` by accident.**
+   - Backed up on branch `wip/lipsync` (19 Dec 2026, untested). Do not merge it until a `no_upload` Bhojpuri run passes.
    - Untracked: `scripts/lipsync.py`, `requirements-lipsync.txt`.
    - Modified: `.github/workflows/bhojpuri.yml`, `.gitignore`, `channels/bh.yaml`, `src/animate.py`, `src/skit.py`.
    - Workflow for code changes:
@@ -358,7 +359,7 @@ CHANNEL=bh .venv/bin/python main.py --skit --topic "<premise>" --no-upload
 
 ## 9. Open items (2026-11-14)
 
-- [ ] Lip-sync (SadTalker on CPU) is uncommitted work in progress. Commit it only once it is finished and tested.
+- [ ] Lip-sync (SadTalker on CPU) is unfinished; backed up on branch `wip/lipsync`. Merge it only once it is finished and tested.
 - [ ] **Mon 16 Nov:** the first real Bhojpuri run with 9:16 pictures, voice before pictures and garbled-line retakes. Check:
   - whether two skits a day fit the shared Cloudflare allowance;
   - how many skits the voice gate drops.
