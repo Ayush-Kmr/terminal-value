@@ -85,6 +85,12 @@ skit:
   search_phrases: ["Bhojpuri Comedy", "Bhojpuri Funny Video", "Bhojpuri AI Comedy", "Bhojpuri Comedy Video"]
   # One skit a day on what India is watching: YouTube's India trending chart,
   # videos with 1M+ views; the subject only, never the video or real people.
+  # Lip-sync every line with SadTalker on the runner's CPU (scripts/lipsync.py).
+  # Off, missing or failed: the voice-driven bounce animation alone.
+  lipsync:
+    enabled: true
+    expression: 1.3              # mouth movement strength; cartoons read better above 1
+    timeout_minutes: 40          # per skit
   trending:
     # Audit 2026-11-25: trending-chart skits (film trailers, GTA, Haryanvi
     # songs, Panchayat) got 1-26 views; festival and food ideas from the bank

@@ -9,3 +9,5 @@ data/token.json
 assets/voice/sample_full.wav
 .venv-indic/
 .venv-kokoro/
+.venv-lipsync/
+.sadtalker/

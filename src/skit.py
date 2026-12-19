@@ -560,6 +560,7 @@ def talking_clips(cfg: Config, shots: list[dict], workdir: Path, lines: list[dic
     chars = cfg.get_path("skit.characters", {})
     folder = workdir / "clips"
     folder.mkdir(parents=True, exist_ok=True)
+    lips = lipsync(cfg, shots, workdir)
     out = []
     for shot in shots:
         who = chars.get(shot["speaker"], {})
@@ -567,9 +568,49 @@ def talking_clips(cfg: Config, shots: list[dict], workdir: Path, lines: list[dic
         animate.talking_clip(Path(shot["asset"]), Path(shot["audio"]) if shot.get("audio") else None,
                              float(shot["duration"]) + render.XFADE, dest,
                              name=who.get("name_bho", ""), colour=who.get("colour", "#FF4D6D"),
-                             vis=cfg.get("visuals", {}), seed=shot["index"])
+                             vis=cfg.get("visuals", {}), seed=shot["index"],
+                             video=lips.get(shot["index"]))
         shot["clip"] = str(dest)
         out.append(dest)
+    return out
+
+
+def lipsync(cfg: Config, shots: list[dict], workdir: Path) -> dict[int, Path]:
+    """Every line lip-synced by scripts/lipsync.py (SadTalker on CPU, its own
+    environment). {shot index: clip}; empty when switched off, not installed
+    or failed: the bounce animation is used for any line missing here."""
+    import os
+    import sys
+
+    root = Path(os.environ.get("SADTALKER_DIR") or ROOT / ".sadtalker")
+    python = Path(os.environ.get("LIPSYNC_PYTHON") or ROOT / ".venv-lipsync" / "bin" / "python")
+    if not cfg.get_path("skit.lipsync.enabled", True) or not root.exists() or not python.exists():
+        log.info("Lip-sync off (SadTalker not installed); bounce animation only")
+        return {}
+    folder = workdir / "lipsync"
+    folder.mkdir(parents=True, exist_ok=True)
+    items = []
+    for shot in shots:
+        if not shot.get("audio"):
+            continue
+        wav = folder / f"shot_{shot['index']:03d}.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", shot["audio"], "-ac", "1",
+                        "-ar", "16000", str(wav)], check=False)
+        items.append({"image": str(Path(shot["asset"]).resolve()), "audio": str(wav.resolve()),
+                      "out": str((folder / f"lip_{shot['index']:03d}.mp4").resolve())})
+    jobs = folder / "jobs.json"
+    jobs.write_text(json.dumps({"items": items, "size": 256,
+                                "expression": cfg.get_path("skit.lipsync.expression", 1.3)}),
+                    encoding="utf-8")
+    try:
+        subprocess.run([str(python), str(ROOT / "scripts" / "lipsync.py"), str(root), str(jobs)],
+                       stdout=sys.stderr, stderr=subprocess.STDOUT,
+                       timeout=int(cfg.get_path("skit.lipsync.timeout_minutes", 40)) * 60)
+    except Exception as exc:  # noqa: BLE001 - never lose the skit over lip-sync
+        log.warning("Lip-sync failed: %s", exc)
+    out = {s["index"]: folder / f"lip_{s['index']:03d}.mp4" for s in shots
+           if (folder / f"lip_{s['index']:03d}.mp4").exists()}
+    log.info("Lip-sync: %d/%d lines", len(out), len(shots))
     return out
 
 

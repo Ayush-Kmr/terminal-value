@@ -6,7 +6,8 @@ by frame, drives a small bounce, push and squash, so the character visibly
 a coloured tag. Frames are drawn with Pillow and piped straight into ffmpeg,
 so the clip and its audio share one clock: frame k is audio time k / fps.
 
-No lip-sync model: open ones need a GPU and draw cartoon mouths badly.
+When scripts/lipsync.py has lip-synced a line (SadTalker, on CPU), that clip is
+the base and the mouth moves with the words; otherwise the still picture is.
 """
 from __future__ import annotations
 
@@ -61,15 +62,39 @@ def tag(name: str, colour: str, vis: dict) -> Image.Image:
     return img
 
 
+def _frames(picture: Path, video: Path | None, fps: int):
+    """Base frames, W x H: a lip-synced clip's frames (its last held once it
+    ends), else the still picture for ever."""
+    still = Image.open(picture).convert("RGB").resize((W, H))
+    if video and Path(video).exists():
+        proc = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(video), "-vf",
+                                 f"fps={fps},scale={W}:{H}", "-f", "rawvideo",
+                                 "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        size = W * H * 3
+        last = still
+        while True:
+            buf = proc.stdout.read(size)
+            if len(buf) < size:
+                break
+            last = Image.frombytes("RGB", (W, H), buf)
+            yield last
+        proc.wait()
+        while True:
+            yield last
+    while True:
+        yield still
+
+
 def talking_clip(picture: Path, audio: Path | None, seconds: float, dest: Path,
                  name: str = "", colour: str = "#FF4D6D", vis: dict | None = None,
-                 fps: int = 30, seed: int = 0) -> Path:
-    """A clip of `seconds` in which the picture talks along with `audio`."""
+                 fps: int = 30, seed: int = 0, video: Path | None = None) -> Path:
+    """A clip of `seconds` in which the picture talks along with `audio`. With
+    `video` (the line lip-synced by scripts/lipsync.py) the mouth moves too."""
     frames = max(int(round(seconds * fps)), 1)
     env = envelope(audio, fps, frames)
-    base = Image.open(picture).convert("RGB").resize((W, H))
-    big = base.resize((int(W * 1.12), int(H * 1.12)), Image.BILINEAR)
-    bw, bh = big.size
+    # A lip-synced face already moves: keep the bounce gentler on top of it.
+    amount = 0.5 if video and Path(video).exists() else 1.0
+    source = _frames(picture, video, fps)
     label = tag(name, colour, vis or {}) if name else None
     drift = 1 if seed % 2 else -1                 # alternate the slow push sideways
     proc = subprocess.Popen(
@@ -79,15 +104,17 @@ def talking_clip(picture: Path, audio: Path | None, seconds: float, dest: Path,
         stdin=subprocess.PIPE)
     try:
         for k in range(frames):
-            p, e = k / frames, float(env[k])
+            base = next(source)
+            p, e = k / frames, float(env[k]) * amount
             # Slow push across the line, plus the talk: push, lift and squash.
-            z = 1.0 + 0.03 * p + 0.035 * e
-            sx, sy = z * (1 + 0.012 * e), z * (1 - 0.008 * e)
-            cw, ch = bw / 1.12 / sx, bh / 1.12 / sy
-            cx = bw / 2 + drift * 18 * p
-            cy = bh / 2 - 22 * e + 6 * np.sin(k / fps * 9) * e
+            z = 1.03 + 0.03 * p + 0.035 * e
+            cw, ch = W / (z * (1 + 0.012 * e)), H / (z * (1 - 0.008 * e))
+            cx = W / 2 + drift * 16 * p
+            cy = H / 2 - 20 * e + 5 * np.sin(k / fps * 9) * e
+            cx = min(max(cx, cw / 2), W - cw / 2)
+            cy = min(max(cy, ch / 2), H - ch / 2)
             box = (int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))
-            frame = big.crop(box).resize((W, H), Image.BILINEAR)
+            frame = base.crop(box).resize((W, H), Image.BILINEAR)
             if label is not None:
                 # Pops in over the first 6 frames, then holds.
                 s = min(1.0, (k + 1) / 6)

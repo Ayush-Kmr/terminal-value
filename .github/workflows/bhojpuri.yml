@@ -39,7 +39,7 @@ jobs:
   # (YT_REFRESH_TOKEN_BH; the same channel's earlier secret is used until then).
   bhojpuri:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     steps:
       - name: Is the Bhojpuri channel set up?
         id: on
@@ -89,6 +89,41 @@ jobs:
             .venv-indic/bin/pip install -q -r requirements-indic.txt
           fi
 
+      # Lip-sync: SadTalker on CPU, in its own Python 3.10 environment. Cached;
+      # a failed install only means the skits use the bounce animation.
+      - name: Cache lip-sync environment and models
+        if: steps.on.outputs.go
+        uses: actions/cache@v4
+        with:
+          path: |
+            .venv-lipsync
+            .sadtalker
+          key: lipsync-v1-${{ runner.os }}-${{ hashFiles('requirements-lipsync.txt') }}
+
+      - name: Install lip-sync
+        if: steps.on.outputs.go
+        continue-on-error: true
+        run: |
+          if [ ! -x .venv-lipsync/bin/python ] || [ ! -f .sadtalker/checkpoints/SadTalker_V0.0.2_256.safetensors ]; then
+            rm -rf .venv-lipsync .sadtalker
+            pip install -q uv
+            uv venv -q -p 3.10 .venv-lipsync
+            VIRTUAL_ENV=$PWD/.venv-lipsync uv pip install -q torch==2.0.1 torchvision==0.15.2 --index-url https://download.pytorch.org/whl/cpu
+            VIRTUAL_ENV=$PWD/.venv-lipsync uv pip install -q -r requirements-lipsync.txt
+            git clone -q https://github.com/OpenTalker/SadTalker.git .sadtalker
+            git -C .sadtalker checkout -q cd4c046
+            mkdir -p .sadtalker/checkpoints .sadtalker/gfpgan/weights
+            R=https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc
+            for f in mapping_00109-model.pth.tar mapping_00229-model.pth.tar SadTalker_V0.0.2_256.safetensors; do
+              curl -sfL --retry 3 -o .sadtalker/checkpoints/$f $R/$f
+            done
+            F=https://github.com/xinntao/facexlib/releases/download
+            curl -sfL --retry 3 -o .sadtalker/gfpgan/weights/alignment_WFLW_4HG.pth $F/v0.1.0/alignment_WFLW_4HG.pth
+            curl -sfL --retry 3 -o .sadtalker/gfpgan/weights/detection_Resnet50_Final.pth $F/v0.1.0/detection_Resnet50_Final.pth
+            curl -sfL --retry 3 -o .sadtalker/gfpgan/weights/parsing_parsenet.pth $F/v0.2.2/parsing_parsenet.pth
+          fi
+          .venv-lipsync/bin/python -c "import torch, face_alignment, basicsr; print('lip-sync ready, torch', torch.__version__)"
+
       - name: Make today's skits
         if: steps.on.outputs.go
         env:
@@ -128,6 +163,7 @@ jobs:
             output/**/metadata.json
             output/**/script.json
             output/**/assets/scene_*.jpg
+            output/**/lipsync/lip_*.mp4
           retention-days: 7
 
       - name: Commit history
