@@ -4106,7 +4106,8 @@
       "hook": "Judge Rita Lin restored eight billion dollars on Friday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-19T09:51:53.084349+00:00"
+      "created_at": "2026-12-19T09:51:53.084349+00:00",
+      "commented": true
     },
     {
       "company": "Trump Taiwan Chipmaker Snub",
@@ -4125,7 +4126,8 @@
       "hook": "TSMC lost 5 percent in one day this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-19T09:56:38.992392+00:00"
+      "created_at": "2026-12-19T09:56:38.992392+00:00",
+      "commented": true
     },
     {
       "company": "SpaceX Starship Flight 16",
@@ -4144,7 +4146,67 @@
       "hook": "Two ships caught this week, and rivals have no answer.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-19T10:01:56.632093+00:00"
+      "created_at": "2026-12-19T10:01:56.632093+00:00",
+      "commented": true
+    },
+    {
+      "company": "White House Approves $6B Arms Package",
+      "angle": "Why did the Trump administration fast-track a $6 billion defense transaction despite escalating bipartisan resistance on Capitol Hill?",
+      "title": "$6B Deal Creates White House Controversy Before New Congress #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "Z62h7jZ0FW4",
+      "kind": "short",
+      "day": "2026-12-20",
+      "publish_at": "2026-12-20T19:30:00-05:00",
+      "warnings": [],
+      "question": "Do you think an outgoing administration should finalize foreign defense sales before new majorities take over?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "The White House cleared six billion in weapons Friday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-20T10:03:56.685100+00:00"
+    },
+    {
+      "company": "Congress Overhauls $3B College Sports Industry",
+      "angle": "How will the Protect College Sports Act clear Donald Trump's desk to reshape the multi-billion-dollar student-athlete NIL economy?",
+      "title": "Congress Overview: $2.8 Billion Settlement and the New NIL Rules #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "q8zgLhPk1hQ",
+      "kind": "short",
+      "day": "2026-12-20",
+      "publish_at": "2026-12-20T16:15:00-05:00",
+      "warnings": [],
+      "question": "How will federal oversight change the way you watch college sports?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "College sports paid 2.8 billion dollars this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-20T10:10:59.211135+00:00"
+    },
+    {
+      "company": "Tech Talent Squeeze as EB-1 Visa Rejections Surge",
+      "angle": "Why are federal rejections of EB-1 'Einstein visas' surging, and how will the sudden talent bottleneck hit Silicon Valley AI labs?",
+      "title": "EB-1 visa denials 2024: The hidden rule that lets talent self‑petition #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "t7_t2oVQ2zw",
+      "kind": "short",
+      "day": "2026-12-20",
+      "publish_at": "2026-12-20T12:30:00-05:00",
+      "warnings": [
+        "Only 2 news sources (minimum 3)."
+      ],
+      "question": "Did you know you don’t need a U.S. job offer for an EB‑1?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Thirty percent more EB-1 denials hit companies this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-20T10:16:51.503867+00:00"
     }
   ],
   "rejected_topics": [],
