@@ -1968,7 +1968,8 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
     },
     {
       "company": "Bablu puts GPS on Chacha's phone to find the market, and the voice keeps saying ",
@@ -1994,7 +1995,50 @@
         "views": 0,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
+    },
+    {
+      "company": "Chacha believes a WhatsApp forward that says drinking tea upside down cures ever",
+      "title": "जब ललन चाचा उलटा लटक के चाय पियले 😂 | Bhojpuri Comedy Video",
+      "idea": "whatsapp-forward",
+      "characters": [
+        "lallan",
+        "phoolmati"
+      ],
+      "language": "bho",
+      "video_id": "zrIM_Jp2aps",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-21",
+      "runtime": 27.5,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में के व्हाट्सएप के नुस्खा सबसे पहिले आजमावेला? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-21T11:23:42.405584+00:00"
+    },
+    {
+      "company": "Chachi sets a loud devotional ringtone and it goes off at the worst moment while",
+      "title": "जब ललन चाचा सोया के नाटक कइलें 😂 | Bhojpuri Comedy",
+      "idea": "chachi-ringtone",
+      "characters": [
+        "lallan",
+        "phoolmati"
+      ],
+      "language": "bho",
+      "video_id": "MFzRceR84JI",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-21",
+      "runtime": 21.2,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में काम से बचे खातिर केहू अइसन नाटक करे ला? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-21T11:39:46.692535+00:00"
     }
   ],
   "rejected_topics": [],
