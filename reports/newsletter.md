@@ -1,21 +1,15 @@
-Welcome to this week’s breakdown of the business headlines shaping your everyday budget and work life.
+Welcome back to another edition of business news made simple.
 
-### Inflation Torpedoes Hopes for Lower Borrowing Costs
+**Oracle's Cloud Surge vs. Backlog Mystery**
+Oracle reported a 146% year-over-year jump in cloud infrastructure revenue for its fiscal second quarter. However, the total contracted backlog actually fell quarter-over-quarter despite the company adding major new contracts. This matters because it highlights a disconnect between soaring current revenue growth and the future pipeline of secured contracts. 
+Watch: https://youtu.be/V3PYyqEzml0
 
-November inflation came in at 3.7%, catching Wall Street off guard and torpedoing hopes for lower borrowing costs. Despite falling gasoline prices, core price pressures continued to outpace wage growth. 
+**Nvidia's Historic Market Drama and Chip Thefts**
+Nvidia shares suffered a 14-day 14% drop in a single session, dragging down semiconductor stocks and major indexes. The panic followed a bizarre sequence where CEO Jensen Huang resigned and returned within eleven days after presidential intervention, prompting investor lawsuits. Meanwhile, California law enforcement recovered over $200 million in stolen Nvidia computing chips after a freeway pursuit. 
+Watch: https://youtu.be/fLKQhyFDH14
 
-Watch: https://youtu.be/GQsy2CvJiig
+**The U.S. Trade Deficit Hits 19-Month High**
+The U.S. goods trade deficit jumped above $120 billion in October, reaching a 19-month high despite new import tariffs. Massive data center hardware purchases drove the surge by pushing imports of computer parts up by billions. At the same time, a new interim U.S.-India trade deal aims to reshape bilateral trade flows by the end of the decade while a $58.4 billion deficit persists. 
+Watch: https://youtu.be/kvcPqSz9pc4
 
-### Stellantis Cuts Output Across Nine North American Plants
-
-Stellantis is cutting first-quarter output across nine North American plants to control costs. These wide production pauses contrast with a 1,900 percent sales jump at one dealership following a buyout.
-
-Watch: https://youtu.be/JzDs_4_M_yY
-
-### Market Sell-Off Brings Mixed Signals for Employment
-
-Doubts over AI financing spread across the financial sector as the S&P 500 fell 2.91% amid persistent inflation. Alongside the market drop, recent economic reports showed mixed signals for employment and economic growth.
-
-Watch: https://youtu.be/0whQAijwXW0
-
-How are persistent inflation and higher borrowing costs impacting your household this month?
+How do you think heavy data center hardware purchases will impact trade deficits moving forward?
