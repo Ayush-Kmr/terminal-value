@@ -4173,7 +4173,8 @@
         "views": 102,
         "likes": 1,
         "comments": 0
-      }
+      },
+      "commented": true
     },
     {
       "company": "Congress Overhauls $3B College Sports Industry",
@@ -4197,7 +4198,8 @@
         "views": 68,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
     },
     {
       "company": "Tech Talent Squeeze as EB-1 Visa Rejections Surge",
@@ -4223,7 +4225,65 @@
         "views": 32,
         "likes": 0,
         "comments": 0
-      }
+      },
+      "commented": true
+    },
+    {
+      "company": "US Senate Export-Control Legislation and Nvidia",
+      "angle": "How will the US Senate's new export-control legislation impact Nvidia's chip shipments and overseas revenue?",
+      "title": "US Congress Senate: $13.3 Billion Nvidia Chip Export Ban #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "sgaTLGH4g_0",
+      "kind": "short",
+      "day": "2026-12-21",
+      "publish_at": "2026-12-21T19:30:00-05:00",
+      "warnings": [],
+      "question": "How do sudden trade bans alter the future of major technology companies?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Thirteen billion in Nvidia contracts stopped on Sunday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-21T11:13:03.597555+00:00"
+    },
+    {
+      "company": "Senate Confirms 100+ Trump Nominees",
+      "angle": "How does the late-hour Senate confirmation of over 100 Trump nominees reshape federal agency oversight before the GOP loses its majority?",
+      "title": "Trump Nominees: 103 Executive Roles Filled Before Senate Majority Loss #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "5yjUH7Ond14",
+      "kind": "short",
+      "day": "2026-12-21",
+      "publish_at": "2026-12-21T16:15:00-05:00",
+      "warnings": [],
+      "question": "Does the speed of government appointments affect how federal agencies serve you?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "One hundred three Trump nominees cleared the U.S. Senate on Sunday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-21T11:19:42.970740+00:00"
+    },
+    {
+      "company": "Lawmakers Scrutinize Lutnick Testimony",
+      "angle": "Why remainders in the US Senate are expressing skepticism over Howard Lutnick's recent congressional testimony and policy plans?",
+      "title": "Howard Lutnick Testimony on Dec 17, 2026: Will Congress Strip Power? #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "hDZ1VlE6WqA",
+      "kind": "short",
+      "day": "2026-12-21",
+      "publish_at": "2026-12-21T12:30:00-05:00",
+      "warnings": [],
+      "question": "Which government department is best suited to manage sensitive technology exports?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "One billion dollars in US technology reached China this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-21T11:25:51.898227+00:00"
     }
   ],
   "rejected_topics": [],
