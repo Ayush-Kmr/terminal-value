@@ -4305,7 +4305,8 @@
       "hook": "Three hundred thirty-one lawmakers passed export controls on Friday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-22T10:49:54.765975+00:00"
+      "created_at": "2026-12-22T10:49:54.765975+00:00",
+      "commented": true
     },
     {
       "company": "SpaceX shares placed in Trump Accounts for children",
@@ -4324,7 +4325,8 @@
       "hook": "Trump Accounts hold two private SpaceX shares each this Friday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-22T10:55:46.579635+00:00"
+      "created_at": "2026-12-22T10:55:46.579635+00:00",
+      "commented": true
     },
     {
       "company": "Trump administration sale of Red Cross headquarters",
@@ -4343,7 +4345,27 @@
       "hook": "Twenty-five million dollars sold the Red Cross headquarters this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-22T11:01:56.420493+00:00"
+      "created_at": "2026-12-22T11:01:56.420493+00:00",
+      "commented": true
+    },
+    {
+      "company": "U.S. Bank Stocks 20% Plunge",
+      "angle": "What sparked the sudden 20% year-end plunge across America's largest commercial banks?",
+      "title": "Major U.S. Banks Plunged 20% This Month #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "VBHih2zPx-Y",
+      "kind": "short",
+      "day": "2026-12-23",
+      "publish_at": "2026-12-23T19:30:00-05:00",
+      "warnings": [],
+      "question": "Would you move your savings to an AI financial app?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Major U.S.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-23T10:54:18.446450+00:00"
     }
   ],
   "rejected_topics": [],
