@@ -4385,7 +4385,8 @@
       "hook": "Thirty-three hundred billion dollars in chip value faces new risk.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-24T11:03:17.269907+00:00"
+      "created_at": "2026-12-24T11:03:17.269907+00:00",
+      "commented": true
     },
     {
       "company": "Trump Signs Sweeping Farm Bill at Mar-a-Lago",
@@ -4404,7 +4405,8 @@
       "hook": "Trump signed a trillion-dollar bill on Monday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-24T11:07:54.006321+00:00"
+      "created_at": "2026-12-24T11:07:54.006321+00:00",
+      "commented": true
     },
     {
       "company": "House Democrats Hire Top Counsel to Probe Trump Business Deals",
@@ -4423,7 +4425,65 @@
       "hook": "Six Supreme Court cases defined David O'Neil's career before Friday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-24T11:13:24.956233+00:00"
+      "created_at": "2026-12-24T11:13:24.956233+00:00",
+      "commented": true
+    },
+    {
+      "company": "Anthracite Coal 100% Tariff",
+      "angle": "How will the newly signed 100 percent tariff on anthracite coal impact US energy markets and industrial costs?",
+      "title": "Anthracite Coal Mine: 100% Tariff Signed in December 2026 Proclamation #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "DKmd865FaZY",
+      "kind": "short",
+      "day": "2026-12-25",
+      "publish_at": "2026-12-25T19:30:00-05:00",
+      "warnings": [],
+      "question": "How closely do you follow federal trade investigations and tariff announcements?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "One hundred percent tariffs on anthracite coal arrived this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-25T11:06:58.281904+00:00"
+    },
+    {
+      "company": "Musk Confirms Ukraine Starlink Slowdown",
+      "angle": "Why did Elon Musk confirm a Starlink slowdown in Ukraine and did Kyiv breach its SpaceX contract?",
+      "title": "Musk on Ukraine Starlink: 80mph Speed Limit Confirmed by SpaceX #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "QTVPIgx2o8s",
+      "kind": "short",
+      "day": "2026-12-25",
+      "publish_at": "2026-12-25T16:15:00-05:00",
+      "warnings": [],
+      "question": "Is it fair for satellite operators to treat military and civilian users differently?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "SpaceX imposed eighty miles per hour this October.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-25T11:11:15.261129+00:00"
+    },
+    {
+      "company": "South Korea AI Data Breach",
+      "angle": "How did a suspected AI-driven cyberattack compromise the personal data of 860,000 travellers in South Korea?",
+      "title": "South Korea Airport Data Leak: 860,000 Files Targeted in AI Cyber Raid #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "7PfafcAG7UA",
+      "kind": "short",
+      "day": "2026-12-25",
+      "publish_at": "2026-12-25T12:30:00-05:00",
+      "warnings": [],
+      "question": "Are you worried about artificial intelligence being used to target national databases?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Eighty-six만 travelers faced a breach this Tuesday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-25T11:16:57.786768+00:00"
     }
   ],
   "rejected_topics": [],
