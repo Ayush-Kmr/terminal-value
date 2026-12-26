@@ -4445,7 +4445,8 @@
       "hook": "One hundred percent tariffs on anthracite coal arrived this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-25T11:06:58.281904+00:00"
+      "created_at": "2026-12-25T11:06:58.281904+00:00",
+      "commented": true
     },
     {
       "company": "Musk Confirms Ukraine Starlink Slowdown",
@@ -4464,7 +4465,8 @@
       "hook": "SpaceX imposed eighty miles per hour this October.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-25T11:11:15.261129+00:00"
+      "created_at": "2026-12-25T11:11:15.261129+00:00",
+      "commented": true
     },
     {
       "company": "South Korea AI Data Breach",
@@ -4483,7 +4485,46 @@
       "hook": "Eighty-six만 travelers faced a breach this Tuesday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-25T11:16:57.786768+00:00"
+      "created_at": "2026-12-25T11:16:57.786768+00:00",
+      "commented": true
+    },
+    {
+      "company": "Endangered Species Act Overhaul Shocks Wildlife Officials",
+      "angle": "Why were federal wildlife officials left entirely in the dark when President Trump abruptly upended the Endangered Species Act?",
+      "title": "Endangered Species Act Explained: 40 Minutes to Review a Secret Draft #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "79PlsgRikMs",
+      "kind": "short",
+      "day": "2026-12-26",
+      "publish_at": "2026-12-26T19:30:00-05:00",
+      "warnings": [],
+      "question": "Would you feel confident reviewing a major policy document in under an hour?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Forty minutes was all one federal attorney got on Friday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-26T10:38:51.838557+00:00"
+    },
+    {
+      "company": "The Scam of AI Demand and Enterprise Spending",
+      "angle": "Why are prominent tech critics warning that enterprise AI demand is heavily inflated, and what does it mean for market valuations?",
+      "title": "Scam AI: $200 Billion in Idle Nvidia Chips and Market Valuations #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "fX5yysz0GGc",
+      "kind": "short",
+      "day": "2026-12-26",
+      "publish_at": "2026-12-26T16:15:00-05:00",
+      "warnings": [],
+      "question": "Do you think artificial intelligence stocks are currently overvalued?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Ed Zitron warned Nvidia needs six hundred seventy billion dollars.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-26T10:45:13.867773+00:00"
     }
   ],
   "rejected_topics": [],
