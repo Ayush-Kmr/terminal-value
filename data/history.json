@@ -4505,7 +4505,8 @@
       "hook": "Forty minutes was all one federal attorney got on Friday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-26T10:38:51.838557+00:00"
+      "created_at": "2026-12-26T10:38:51.838557+00:00",
+      "commented": true
     },
     {
       "company": "The Scam of AI Demand and Enterprise Spending",
@@ -4524,7 +4525,67 @@
       "hook": "Ed Zitron warned Nvidia needs six hundred seventy billion dollars.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-26T10:45:13.867773+00:00"
+      "created_at": "2026-12-26T10:45:13.867773+00:00",
+      "commented": true
+    },
+    {
+      "company": "2026 biggest numbers: the AI sell-off",
+      "angle": "2026's biggest numbers, part 1: the AI sell-off. Open on the size of the market value wiped out in the year's worst AI sell-off, then the twist: where those stocks ended the year. Never investing advice.",
+      "title": "Biggest Number AI: $2.5 Trillion Lost Before Year-end Recovery #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "ZXqCGj6NLG0",
+      "kind": "short",
+      "day": "2026-12-27",
+      "publish_at": "2026-12-27T19:30:00-05:00",
+      "warnings": [],
+      "question": "Were you surprised by how quickly the stock market recovered its losses?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Wall Street lost $2.5 trillion on Thursday.",
+      "title_style": "search",
+      "queue": "shorts:2026 biggest numbers: the AI sell-off",
+      "created_at": "2026-12-27T10:44:44.422514+00:00"
+    },
+    {
+      "company": "Elizabeth Holmes Prison Release Motion",
+      "angle": "Why are Elizabeth Holmes's attorneys demanding her immediate prison release over alleged concealed evidence?",
+      "title": "Elizabeth Holmes Prison Sentence: 28 Million Files in New Court Bid #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "0ucsk1bu0iE",
+      "kind": "short",
+      "day": "2026-12-27",
+      "publish_at": "2026-12-27T16:15:00-05:00",
+      "warnings": [
+        "Only 2 news sources (minimum 3)."
+      ],
+      "question": "Will federal judges agree that suppressed evidence warrants setting aside a fraud sentence?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Elizabeth Holmes wants freedom now.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-27T10:48:16.452845+00:00"
+    },
+    {
+      "company": "SpaceX Industrial Valuation and Outlook",
+      "angle": "Why are Wall Street analysts naming SpaceX the most critical industrial company for 2027 market performance?",
+      "title": "SpaceX Stock Valuation: $300 Target and Wall Street's 2027 Outlook #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "_tRTo4OEYJM",
+      "kind": "short",
+      "day": "2026-12-27",
+      "publish_at": "2026-12-27T12:30:00-05:00",
+      "warnings": [],
+      "question": "Would you buy shares at this price target?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "SpaceX hits three hundred dollars on Friday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-27T10:51:55.217447+00:00"
     }
   ],
   "rejected_topics": [],
