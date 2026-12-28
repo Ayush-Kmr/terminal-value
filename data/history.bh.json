@@ -48,10 +48,7 @@
       "stats": {
         "views": 70,
         "likes": 0,
-        "comments": 0,
-        "avg_duration_s": 5,
-        "avg_pct": 19.62,
-        "minutes": 0
+        "comments": 0
       }
     },
     {
@@ -96,11 +93,11 @@
       "runtime": 22.1,
       "created_at": "2026-11-09T12:23:45.398213+00:00",
       "stats": {
-        "views": 41,
+        "views": 43,
         "likes": 0,
         "comments": 0,
         "avg_duration_s": 2,
-        "avg_pct": 10,
+        "avg_pct": 11.3,
         "minutes": 0
       }
     },
@@ -121,11 +118,11 @@
       "runtime": 20.3,
       "created_at": "2026-11-09T14:23:05.355612+00:00",
       "stats": {
-        "views": 52,
+        "views": 54,
         "likes": 0,
         "comments": 0,
-        "avg_duration_s": 17,
-        "avg_pct": 84.52,
+        "avg_duration_s": 2,
+        "avg_pct": 13.81,
         "minutes": 0
       }
     },
@@ -229,10 +226,7 @@
       "stats": {
         "views": 26,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
-        "minutes": 0
+        "comments": 1
       }
     },
     {
@@ -351,10 +345,7 @@
       "stats": {
         "views": 12,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 3,
-        "avg_pct": 12.41,
-        "minutes": 0
+        "comments": 1
       }
     },
     {
@@ -444,10 +435,7 @@
       "stats": {
         "views": 30,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 10,
-        "avg_pct": 31.06,
-        "minutes": 0
+        "comments": 1
       }
     },
     {
@@ -472,12 +460,9 @@
       "created_at": "2026-11-12T21:04:07.063871+00:00",
       "commented": true,
       "stats": {
-        "views": 37,
+        "views": 40,
         "likes": 1,
-        "comments": 1,
-        "avg_duration_s": 13,
-        "avg_pct": 46,
-        "minutes": 0
+        "comments": 1
       }
     },
     {
@@ -619,12 +604,12 @@
       "deep_dive": "",
       "created_at": "2026-11-13T20:19:48.574180+00:00",
       "stats": {
-        "views": 33,
+        "views": 34,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 10,
-        "avg_pct": 48.49,
-        "minutes": 1
+        "avg_duration_s": 8,
+        "avg_pct": 41.43,
+        "minutes": 0
       },
       "commented": true
     },
@@ -686,11 +671,11 @@
       "deep_dive": "",
       "created_at": "2026-11-14T09:39:28.921503+00:00",
       "stats": {
-        "views": 10,
+        "views": 11,
         "likes": 1,
         "comments": 1,
         "avg_duration_s": 0,
-        "avg_pct": 1.33,
+        "avg_pct": 0,
         "minutes": 0
       },
       "commented": true
@@ -783,11 +768,11 @@
       "deep_dive": "https://youtu.be/UHtqXvvKZNs",
       "created_at": "2026-11-16T06:09:15.697644+00:00",
       "stats": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
+        "avg_duration_s": 20,
+        "avg_pct": 69.33,
         "minutes": 0
       },
       "commented": true
@@ -817,10 +802,7 @@
       "stats": {
         "views": 25,
         "likes": 1,
-        "comments": 3,
-        "avg_duration_s": 4,
-        "avg_pct": 18.08,
-        "minutes": 0
+        "comments": 3
       }
     },
     {
@@ -848,8 +830,8 @@
         "views": 26,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 6,
-        "avg_pct": 20.75,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
         "minutes": 0
       },
       "commented": true
@@ -878,10 +860,7 @@
       "stats": {
         "views": 3,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 30,
-        "avg_pct": 93.75,
-        "minutes": 0
+        "comments": 1
       },
       "commented": true
     },
@@ -936,9 +915,9 @@
         "views": 19,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 6,
-        "avg_pct": 30.519999999999996,
-        "minutes": 1
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
       },
       "commented": true
     },
@@ -967,10 +946,7 @@
       "stats": {
         "views": 5,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 3,
-        "avg_pct": 11.79,
-        "minutes": 0
+        "comments": 1
       }
     },
     {
@@ -996,10 +972,7 @@
       "stats": {
         "views": 3,
         "likes": 0,
-        "comments": 2,
-        "avg_duration_s": 4,
-        "avg_pct": 15.17,
-        "minutes": 0
+        "comments": 2
       },
       "commented": true
     },
@@ -1032,8 +1005,8 @@
         "views": 14,
         "likes": 0,
         "comments": 2,
-        "avg_duration_s": 6,
-        "avg_pct": 17.92,
+        "avg_duration_s": 13,
+        "avg_pct": 39.41,
         "minutes": 0
       },
       "commented": true
@@ -1062,9 +1035,9 @@
         "views": 12,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 10,
-        "avg_pct": 33.39,
-        "minutes": 1
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
       },
       "commented": true
     },
@@ -1092,10 +1065,7 @@
       "stats": {
         "views": 4,
         "likes": 0,
-        "comments": 1,
-        "avg_duration_s": 8,
-        "avg_pct": 27.589999999999996,
-        "minutes": 0
+        "comments": 1
       },
       "commented": true
     },
@@ -1124,8 +1094,8 @@
         "views": 3,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 5,
-        "avg_pct": 23.1,
+        "avg_duration_s": 2,
+        "avg_pct": 10.8,
         "minutes": 0
       }
     },
@@ -1183,8 +1153,8 @@
         "views": 7,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 8,
-        "avg_pct": 32.18,
+        "avg_duration_s": 5,
+        "avg_pct": 20.38,
         "minutes": 0
       },
       "commented": true
@@ -1212,7 +1182,7 @@
       "created_at": "2026-11-30T14:34:26.886607+00:00",
       "commented": true,
       "stats": {
-        "views": 27,
+        "views": 28,
         "likes": 1,
         "comments": 1,
         "avg_duration_s": 10,
@@ -1575,7 +1545,7 @@
       "created_at": "2026-12-09T17:48:12.316111+00:00",
       "commented": true,
       "stats": {
-        "views": 15,
+        "views": 16,
         "likes": 0,
         "comments": 1,
         "avg_duration_s": 10,
@@ -1666,11 +1636,11 @@
       "created_at": "2026-12-10T19:20:56.265887+00:00",
       "commented": true,
       "stats": {
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 16,
-        "avg_pct": 62.53999999999999,
+        "avg_duration_s": 14,
+        "avg_pct": 54.81,
         "minutes": 1
       }
     },
@@ -1757,12 +1727,12 @@
       "created_at": "2026-12-15T16:37:42.812465+00:00",
       "commented": true,
       "stats": {
-        "views": 8,
+        "views": 13,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 20,
-        "avg_pct": 68,
-        "minutes": 0
+        "avg_duration_s": 22,
+        "avg_pct": 75.13,
+        "minutes": 1
       }
     },
     {
@@ -1791,8 +1761,8 @@
         "views": 1,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
+        "avg_duration_s": 4,
+        "avg_pct": 16.85,
         "minutes": 0
       }
     },
@@ -1819,12 +1789,12 @@
       "created_at": "2026-12-16T15:14:01.784789+00:00",
       "commented": true,
       "stats": {
-        "views": 5,
+        "views": 13,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 19,
-        "avg_pct": 69.42,
-        "minutes": 1
+        "avg_duration_s": 15,
+        "avg_pct": 54.059999999999995,
+        "minutes": 2
       }
     },
     {
@@ -1848,11 +1818,11 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-17T10:35:20.322912+00:00",
       "stats": {
-        "views": 2,
+        "views": 11,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 15,
-        "avg_pct": 58.85,
+        "avg_duration_s": 9,
+        "avg_pct": 35.26,
         "minutes": 0
       },
       "commented": true
@@ -1880,11 +1850,11 @@
       "created_at": "2026-12-18T10:17:59.778827+00:00",
       "commented": true,
       "stats": {
-        "views": 7,
+        "views": 15,
         "likes": 0,
         "comments": 1,
-        "avg_duration_s": 0,
-        "avg_pct": 0,
+        "avg_duration_s": 11,
+        "avg_pct": 40.27,
         "minutes": 0
       }
     },
@@ -1911,9 +1881,12 @@
       "created_at": "2026-12-19T09:53:29.357410+00:00",
       "commented": true,
       "stats": {
-        "views": 1,
+        "views": 3,
         "likes": 0,
-        "comments": 1
+        "comments": 1,
+        "avg_duration_s": 26,
+        "avg_pct": 106.4,
+        "minutes": 0
       }
     },
     {
@@ -1939,9 +1912,12 @@
       "created_at": "2026-12-19T10:17:05.535146+00:00",
       "commented": true,
       "stats": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
-        "comments": 1
+        "comments": 1,
+        "avg_duration_s": 11,
+        "avg_pct": 39.64,
+        "minutes": 0
       }
     },
     {
@@ -1965,9 +1941,12 @@
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-20T09:52:28.291552+00:00",
       "stats": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
       },
       "commented": true
     },
@@ -1994,7 +1973,10 @@
       "stats": {
         "views": 0,
         "likes": 0,
-        "comments": 0
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
       },
       "commented": true
     },
@@ -2018,7 +2000,15 @@
       "question": "रउआ घर में के व्हाट्सएप के नुस्खा सबसे पहिले आजमावेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-21T11:23:42.405584+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 5,
+        "likes": 0,
+        "comments": 2,
+        "avg_duration_s": 4,
+        "avg_pct": 14.730000000000002,
+        "minutes": 0
+      }
     },
     {
       "company": "Chachi sets a loud devotional ringtone and it goes off at the worst moment while",
@@ -2040,7 +2030,15 @@
       "question": "रउआ घर में काम से बचे खातिर केहू अइसन नाटक करे ला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-21T11:39:46.692535+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 11,
+        "likes": 0,
+        "comments": 2,
+        "avg_duration_s": 10,
+        "avg_pct": 49.45,
+        "minutes": 0
+      }
     },
     {
       "company": "Chacha trusts his knee pain more than Bablu's weather app to forecast rain; they",
@@ -2062,7 +2060,15 @@
       "question": "रउआ घर में टेक्नोलॉजी पे केकरा भरोसा बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-23T00:25:39.057279+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 1,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "Fufa Ji gets deeply offended and packs his bags because Lallan Chacha uses a QR ",
@@ -2085,7 +2091,15 @@
       "question": "रउआ घर में फूफा जी के रूठे पर सबसे पहिला समोसा केकरा मिलेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-23T00:40:08.416581+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 4,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 22,
+        "avg_pct": 82.59,
+        "minutes": 0
+      }
     },
     {
       "company": "Lallan Chacha uses Google Lens on his palm believing it to be a digital palmist ",
@@ -2108,7 +2122,15 @@
       "question": "रउआ घरे अइसन कवन रिश्तेदार बा जे जाए के नांव ना लेला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-24T19:47:02.598987+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 0,
+        "avg_pct": 0,
+        "minutes": 0
+      }
     },
     {
       "company": "Lallan Chacha switches his phone to Airplane Mode and frantically orders Phoolma",
@@ -2131,7 +2153,15 @@
       "question": "रउआ घर में केकरा टेक्नोलॉजी के नाम पर सबसे बेसी डर लागला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-24T19:59:23.687394+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 3,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 6,
+        "avg_pct": 21.31,
+        "minutes": 0
+      }
     },
     {
       "company": "Lallan proudly gifts Fufa Ji a festive kurta ordered online claiming 'XS' stands",
@@ -2154,7 +2184,15 @@
       "question": "रउआ घर में ऑनलाइन शॉपिंग के चक्कर में केकर बेइज्जत भइल बा? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-25T19:27:21.455525+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 5,
+        "likes": 0,
+        "comments": 1,
+        "avg_duration_s": 1,
+        "avg_pct": 4.38,
+        "minutes": 0
+      }
     },
     {
       "company": "Lallan proudly places his smartphone inside a clay pot under the sun to 'charge ",
@@ -2177,7 +2215,12 @@
       "question": "रउआ घर में फूफा जी कतना जल्दी रूसेलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-25T19:45:25.314275+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 4,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "When Lallan Chacha tries to pay the village barber using a phone scanner but acc",
@@ -2200,7 +2243,12 @@
       "question": "रउआ घर में सबसे जल्दी केकरा फूफा नियर गुस्सा आ जाला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-26T18:16:32.834669+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 1
+      }
     },
     {
       "company": "When Lallan Chacha tries to cure Fufa Ji's hiccup by ordering an internet-connec",
@@ -2223,9 +2271,14 @@
       "question": "रउआ घर में फूफा जी केतना जल्दी रूसलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
       "created_at": "2026-12-26T18:30:52.276372+00:00",
-      "commented": true
+      "commented": true,
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 2
+      }
     }
   ],
   "rejected_topics": [],
-  "channel_median_views": 7.0
+  "channel_median_views": 6.0
 }

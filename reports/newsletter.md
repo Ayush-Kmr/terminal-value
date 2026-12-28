@@ -1,15 +1,21 @@
-Welcome back to another edition of business news made simple.
+Welcome to this week’s edition, where we break down the biggest business stories affecting your wallet in plain English.
 
-**Oracle's Cloud Surge vs. Backlog Mystery**
-Oracle reported a 146% year-over-year jump in cloud infrastructure revenue for its fiscal second quarter. However, the total contracted backlog actually fell quarter-over-quarter despite the company adding major new contracts. This matters because it highlights a disconnect between soaring current revenue growth and the future pipeline of secured contracts. 
-Watch: https://youtu.be/V3PYyqEzml0
+**A $1.374 Trillion Farm Bill Is Signed**
 
-**Nvidia's Historic Market Drama and Chip Thefts**
-Nvidia shares suffered a 14-day 14% drop in a single session, dragging down semiconductor stocks and major indexes. The panic followed a bizarre sequence where CEO Jensen Huang resigned and returned within eleven days after presidential intervention, prompting investor lawsuits. Meanwhile, California law enforcement recovered over $200 million in stolen Nvidia computing chips after a freeway pursuit. 
-Watch: https://youtu.be/fLKQhyFDH14
+A sweeping $1.374 trillion farm bill was signed into law, committing federal funds over the next 10 years. The legislation sets nationwide agricultural and food assistance policy through fiscal 2031. This package directly shapes federal support for farming and key food programs that millions rely on.
 
-**The U.S. Trade Deficit Hits 19-Month High**
-The U.S. goods trade deficit jumped above $120 billion in October, reaching a 19-month high despite new import tariffs. Massive data center hardware purchases drove the surge by pushing imports of computer parts up by billions. At the same time, a new interim U.S.-India trade deal aims to reshape bilateral trade flows by the end of the decade while a $58.4 billion deficit persists. 
-Watch: https://youtu.be/kvcPqSz9pc4
+Watch: https://youtu.be/RPbH8VmGu3w
 
-How do you think heavy data center hardware purchases will impact trade deficits moving forward?
+**Major U.S. Bank Stocks Plunge Over 20%**
+
+Major commercial lenders entered bear markets this month as bank stocks plummeted more than 20%. The plunge comes amid rising credit default fears, year-end liquidity strains, and new automated AI financial agents threatening $1.6 trillion in zero-interest deposits. These strains signal growing turbulence inside the banking institutions that hold everyday savings.
+
+Watch: https://youtu.be/VBHih2zPx-Y
+
+**New AI Chip Limits Trigger Trade War Warnings**
+
+Congress unanimously passed bipartisan legislation restricting overseas sales of advanced AI chips, barring top-tier exports and requiring congressional notice for others. Donald Trump warned that these restrictions put $3.3 trillion in chips at risk and could trigger a trade war that sinks U.S. stocks. This clash impacts global tech trade and the broader stock market where many Americans hold their savings.
+
+Watch: https://youtu.be/C5jUhDQw2Os
+
+Which of these business stories do you think will impact your household the most this year?
