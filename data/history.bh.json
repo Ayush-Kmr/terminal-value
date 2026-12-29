@@ -2298,7 +2298,8 @@
       "part": 1,
       "question": "रउआ घर में फूफा जी कतना जल्दी रूसेलें? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-28T12:23:54.138541+00:00"
+      "created_at": "2026-12-28T12:23:54.138541+00:00",
+      "commented": true
     },
     {
       "company": "When Lallan Chacha tries to fix the village house's slow internet by holding his",
@@ -2320,7 +2321,53 @@
       "part": 1,
       "question": "रउआ घर में बात बात पर केकर मूड खराब होला? 😂",
       "deep_dive": "https://youtu.be/oCfL1b0NOvg",
-      "created_at": "2026-12-28T12:33:29.206784+00:00"
+      "created_at": "2026-12-28T12:33:29.206784+00:00",
+      "commented": true
+    },
+    {
+      "company": "When Lallan Chacha tries to boost his home internet speed by wrapping a wet red ",
+      "title": "जब ललन चाचा वाईफाई बढ़ावे खातिर मिर्च बांधलें 😂 | Bhojpuri Comedy Video",
+      "idea": "invented-20261229113430-532",
+      "characters": [
+        "lallan",
+        "fufa",
+        "phoolmati"
+      ],
+      "language": "bho",
+      "video_id": "1CyE1_BH-Sk",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-29",
+      "runtime": 27.2,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में केकर फूफा सबसे जल्दी रूसेलें?",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-29T11:55:14.341145+00:00"
+    },
+    {
+      "company": "When Lallan Chacha tries to scan a QR code printed on a bag of cattle feed to wi",
+      "title": "जब ललन चाचा गाय के चारा वाला क्यूआर कोड स्कैन 😂 | Bhojpuri Comedy",
+      "idea": "invented-20261229113430-512",
+      "characters": [
+        "lallan",
+        "fufa",
+        "phoolmati",
+        "bablu"
+      ],
+      "language": "bho",
+      "video_id": "9ICt9P7lvFc",
+      "keyword": "",
+      "source": {},
+      "kind": "short",
+      "day": "2026-12-29",
+      "runtime": 31.7,
+      "series": "",
+      "part": 1,
+      "question": "रउआ घर में केकर फूफा सबसे जल्दी बैग बांध के रूसेलें? 😂",
+      "deep_dive": "https://youtu.be/oCfL1b0NOvg",
+      "created_at": "2026-12-29T12:08:56.869976+00:00"
     }
   ],
   "rejected_topics": [],
