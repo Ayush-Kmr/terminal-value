@@ -4724,7 +4724,8 @@
       "hook": "Nasdaq futures dropped zero point nine three percent on Friday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-28T12:20:11.407306+00:00"
+      "created_at": "2026-12-28T12:20:11.407306+00:00",
+      "commented": true
     },
     {
       "company": "Trump AI Chip Export Bill Decision",
@@ -4743,7 +4744,8 @@
       "hook": "Thirty-three one senators voted yes on Friday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-28T12:23:42.253090+00:00"
+      "created_at": "2026-12-28T12:23:42.253090+00:00",
+      "commented": true
     },
     {
       "company": "Northeast Nor'easter Travel and Economic Disruption",
@@ -4762,7 +4764,65 @@
       "hook": "Sixty million Americans face travel chaos this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-28T12:27:39.057662+00:00"
+      "created_at": "2026-12-28T12:27:39.057662+00:00",
+      "commented": true
+    },
+    {
+      "company": "2026 biggest numbers: the FAA ground stop",
+      "angle": "2026's biggest numbers, part 3: the nationwide FAA ground stop. Open on the number of flights halted, then the twist: what it cost airlines and travellers and what changed afterwards. Never investing advice.",
+      "title": "Biggest Numbers Ever: FAA Ground Stop Cost $1 Billion After Router Failure #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "ltxD0mnzjqg",
+      "kind": "short",
+      "day": "2026-12-29",
+      "publish_at": "2026-12-29T19:30:00-05:00",
+      "warnings": [],
+      "question": "Have you ever had a flight canceled during a major airline breakdown?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Ten thousand flights grounded on Friday.",
+      "title_style": "search",
+      "queue": "shorts:2026 biggest numbers: the FAA ground stop",
+      "created_at": "2026-12-29T11:39:10.548819+00:00"
+    },
+    {
+      "company": "US Tech Curbs Strain Trade Truce",
+      "angle": "Will Washington's newly tightened semiconductor export restrictions collapse the multi-billion-dollar trade truce with Beijing?",
+      "title": "Us Tech Curbs 145%: Can a July 10 Trade Truce Survive New Chip Bans? #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "Zk6ZJNdVv8M",
+      "kind": "short",
+      "day": "2026-12-29",
+      "publish_at": "2026-12-29T16:15:00-05:00",
+      "warnings": [],
+      "question": "How far in advance do you plan your business purchases?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "House members passed a 331-0 bill this week restricting advanced chip exports.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-29T11:43:10.634403+00:00"
+    },
+    {
+      "company": "Nike Multibillion-Dollar Market Slump",
+      "angle": "How did Nike lose tens of billions in market capitalization, and can its new leadership execute a viable turnaround?",
+      "title": "Nike Lost 46% This Year And Shares Hit 13-Year Lows #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "jd7AhGKE8Yg",
+      "kind": "short",
+      "day": "2026-12-29",
+      "publish_at": "2026-12-29T12:30:00-05:00",
+      "warnings": [],
+      "question": "Which sneaker brand do you buy most often now?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Nike lost forty-six percent this year.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-29T11:47:30.072259+00:00"
     }
   ],
   "rejected_topics": [],
