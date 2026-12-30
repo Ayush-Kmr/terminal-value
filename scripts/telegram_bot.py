@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import http.client
 import os
 import re
 import sys
@@ -86,12 +87,14 @@ def send(text: str) -> None:
 # ------------------------------------------------------------------ youtube
 
 _cache: dict = {}
+CLIENT_SECONDS = 300    # YouTube closes an idle connection; do not reuse an old one
 
 
 def yt(ch: dict):
-    if ch["key"] not in _cache:
-        _cache[ch["key"]] = upload.client(ch["token"])
-    return _cache[ch["key"]]
+    saved = _cache.get(ch["key"])
+    if not saved or time.time() - saved[0] > CLIENT_SECONDS:
+        saved = _cache[ch["key"]] = (time.time(), upload.client(ch["token"]))
+    return saved[1]
 
 
 def n(x) -> str:
@@ -112,7 +115,14 @@ def remember(key: tuple, fetch):
     saved = _fresh.get(key)
     if saved and time.time() - saved[0] < FRESH_SECONDS:
         return saved[1]
-    value = fetch()
+    try:
+        value = fetch()
+    except (OSError, http.client.HTTPException) as exc:
+        # A dropped connection (BrokenPipeError at 16:00 UTC on 29 Dec 2026
+        # killed the bot and that day's summary): sign in again, once.
+        print(f"YouTube connection lost ({type(exc).__name__}); reconnecting", flush=True)
+        _cache.clear()
+        value = fetch()
     _fresh[key] = (time.time(), value)
     return value
 
@@ -374,8 +384,12 @@ def poll(seconds: int) -> None:
     while time.time() < deadline - 5:
         now = datetime.now(timezone.utc)
         if now.hour == 16 and now.minute < 10 and digest_day != now.date():
-            digest_day = now.date()          # 21:30 IST
-            digest(chs)
+            try:                             # 21:30 IST
+                digest(chs)
+                digest_day = now.date()
+            except Exception as exc:  # noqa: BLE001 - commands must keep working
+                print(f"daily summary failed, trying again: {type(exc).__name__}: {exc}", flush=True)
+                time.sleep(20)
         wait = int(min(50, max(1, deadline - time.time() - 5)))
         try:
             updates = tg("getUpdates", offset=offset, timeout=wait,
@@ -404,17 +418,21 @@ def poll(seconds: int) -> None:
         tg("getUpdates", offset=offset, timeout=0)     # mark everything as handled
 
 
-REVIEW_ON = "2026-11-16"
-
-
 def digest(chs: list[dict]) -> None:
-    if date.today().isoformat() == REVIEW_ON:
-        send("📋 <b>Review day</b>\nThe US content now has real data. Run /youtube analyze in "
-             "Claude Code, and check click-through rate in YouTube Studio.\n"
-             "If long videos sit under 35% watched, shorten the rest to 8 minutes.")
-    send("🌙 <b>Daily summary</b>\n\n" + cmd_status(chs))
-    send(cmd_today(chs))
-    send(cmd_schedule(chs))
+    """One message a day (it was three, each repeating the last run)."""
+    ch = chs[0]
+    waiting = sorted((v for v in videos(ch, 15) if v["status"].get("publishAt")
+                      and v["status"]["privacyStatus"] != "public"),
+                     key=lambda v: v["status"]["publishAt"])
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
+    recent = [v for v in videos(ch, 15) if v["status"]["privacyStatus"] == "public"
+              and datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00")) > cutoff]
+    send("🌙 <b>Daily summary</b>\n\n" + summary(ch)
+         + "\n\n<b>Public in the last 48 hours</b>\n"
+         + ("\n".join(video_line(v) for v in recent) or "none")
+         + "\n\n<b>Going public next</b>\n"
+         + ("\n".join(video_line(v) for v in waiting) or "nothing waiting")
+         + "\n\n<b>Last pipeline run</b>\n" + last_episode_run())
 
 
 def main() -> int:

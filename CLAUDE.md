@@ -279,3 +279,4 @@ Timing logic (`src/upload.py`):
 ## 10. Session log
 
 - 2026-12-30: Bhojpuri channel removed; Terminal Value: same-story fix, refill round, Washington-first picks, storm block, "U.S." and foreign-letter opening fixes, new follow line.
+- 2026-12-30 (later): Short titles name the person or agency in the first 40 characters (−25 otherwise) and prefer, no longer require, a number (−10). Telegram bot: a stale YouTube connection crashed the daily summary on 29 Dec; clients are now renewed after 5 min and reconnect once, a failed summary is retried, and it is one message instead of three.
