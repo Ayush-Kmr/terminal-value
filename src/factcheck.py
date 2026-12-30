@@ -33,6 +33,90 @@ LINES:
 Return JSON: {{"lines": ["<line 1>", ...]}} with exactly {n} strings, in order."""
 
 
+MIN_LINES = 4            # a Short with fewer true lines left is refused
+
+CLAIMS_PROMPT = """You are the fact checker of a news channel. Compare every line of
+this script with the research. Numbers in the script are often written as words.
+
+RESEARCH:
+{evidence}
+
+LINES:
+{lines}
+
+A line FAILS when any of these is true:
+- its number, unit, date or period differs from the research (a total over years
+  told as one day; 576 said as "fifty-seven six"); rounding with "about", "nearly",
+  "over" or "more than" is fine;
+- it says a different person or body did something, or something else was done
+  (imported is not smuggled, planned is not passed);
+- it states as fact what the research gives as an accusation, a charge or a claim;
+- it states a specific event, motive or reaction the research does not have
+  ("Nobody expected it");
+- it is garbled or not a complete, sensible sentence.
+Everything else passes: general explanation ("Lower rates reduce mortgage payments"), and
+a true line that is short, plain or could say more. Never fail a line for style or detail.
+
+For a failing line write a replacement: true to the research, plain spoken English, a
+complete sentence of at most 12 words, figures as words, same point if the research
+supports it. Line 1 must be 6-9 words and name who or what with its number. The last
+line must repeat a key word or number of line 1 without copying it.
+Return JSON: {{"lines": [{{"n": 1, "ok": true, "why": "", "fix": ""}}, ...]}} with all {n} lines."""
+
+
+def check_claims(shots: list[dict], source: str) -> list[dict]:
+    """Shots whose line the research does not support, each with `fix`. The
+    digit check below cannot see "four billion dollars ... on Friday": a test
+    build of 30 Dec 2026 opened on that, while the research said $4.6 billion
+    imported over years, and called the chips' transfer an allegation."""
+    got = llm.json_call(CLAIMS_PROMPT.format(
+        evidence=source[:9000], n=len(shots),
+        lines="\n".join(f"{i}. {s['narration']}" for i, s in enumerate(shots, 1))),
+        temperature=0.0)
+    rows = got.get("lines") if isinstance(got, dict) else got
+    marks = {}
+    for row in rows if isinstance(rows, list) else []:
+        if isinstance(row, dict) and str(row.get("n", "")).isdigit():
+            marks[int(row["n"])] = row
+    if set(marks) != set(range(1, len(shots) + 1)):
+        raise ValueError("the claim check did not mark every line")
+    return [{"shot": s, "why": str(marks[i].get("why", "")), "fix": str(marks[i].get("fix") or "").strip()}
+            for i, s in enumerate(shots, 1) if str(marks[i].get("ok")).lower() != "true"]
+
+
+def fix_claims(script: dict, source: str) -> list[str]:
+    """Corrects unsupported lines, checks again, and drops what still fails. A
+    false first line, or fewer than MIN_LINES left, refuses the script. When the
+    model cannot be reached the script is refused too: nobody else reads it
+    before it is public."""
+    live = lambda: [s for b in script["beats"] for s in b.get("shots", [])
+                    if (s.get("narration") or "").strip()]
+    shots = live()
+    if not shots:
+        return []
+    fixed = 0
+    for _ in range(2):
+        bad = check_claims(shots, source)
+        if not bad:
+            break
+        for b in bad:
+            log.info("Claim check: %r fails (%s) -> %r", b["shot"]["narration"], b["why"][:140], b["fix"])
+            if b["fix"]:
+                b["shot"]["narration"] = b["fix"] if b["fix"][-1] in ".?!" else b["fix"] + "."
+                fixed += 1
+    else:
+        bad = check_claims(shots, source)
+    notes = [f"Claim check corrected {fixed} line(s)"] if fixed else []
+    if bad:
+        if any(b["shot"] is shots[0] for b in bad) or len(shots) - len(bad) < MIN_LINES:
+            raise RuntimeError(f"Claim check failed: {bad[0]['shot']['narration']!r} ({bad[0]['why'][:120]})")
+        drop = {id(b["shot"]) for b in bad}
+        for beat in script["beats"]:
+            beat["shots"] = [s for s in beat.get("shots", []) if id(s) not in drop]
+        notes.append(f"Claim check removed {len(bad)} line(s)")
+    return notes
+
+
 def evidence(fb: Any) -> str:
     d = fb.to_dict() if hasattr(fb, "to_dict") else fb
     parts = {k: d.get(k) for k in ("company", "angle", "summary", "facts", "timeline",
@@ -73,10 +157,14 @@ def check(script: dict, fb: Any) -> tuple[dict, list[str]]:
     shots = [s for b in script["beats"] for s in b.get("shots", [])
              if (s.get("narration") or "").strip()]
     total = len(shots) or 1
+    # Shorts only (one beat): a long script does not fit one check.
+    claim_notes = fix_claims(script, source) if len(script["beats"]) == 1 else []
+    shots = [s for b in script["beats"] for s in b.get("shots", [])
+             if (s.get("narration") or "").strip()]
     for s in shots:
         _clean_card(s.get("visual_spec") or {}, source)
     bad = [s for s in shots if problems(s["narration"], source)]
-    notes: list[str] = []
+    notes: list[str] = claim_notes
     if bad:
         log.info("Fact check: %d of %d lines need rewriting: %s", len(bad), total,
                  "; ".join(", ".join(problems(s["narration"], source))[:40] for s in bad[:5]))

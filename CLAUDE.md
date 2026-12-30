@@ -169,7 +169,7 @@ Timing logic (`src/upload.py`):
 | `engage.py` | `post_questions`: the question comment, with a link to the deep dive. `localise`: es/hi titles and subtitles (`localize.languages`; each caption costs 400 quota units). |
 | `gate.py` | Telegram: `notify` never raises. The topic and review gates exist but are off (`gates.*: false`). |
 | `state.py` | Loads and saves the history file for the channel. `record_episode`, `latest_long_url`, `covered_companies`. Episode keys: `company`, `title`, `video_id`, `kind` (short/long), `day`, `queue`, `hook`, `question`, `deep_dive`, …; plus `stats`. |
-| `factcheck.py` | Lines with a figure or name not in the research are rewritten or dropped; at most 25% of shots may be lost. Cards lose figures the research lacks. |
+| `factcheck.py` | `fix_claims` (Shorts, since 2026-12-31): the model compares every line with the research, so numbers in words, wrong dates and accusations told as fact are corrected, dropped or the story refused. Then: Lines with a figure or name not in the research are rewritten or dropped; at most 25% of shots may be lost. Cards lose figures the research lacks. |
 | `hooks.py`, `script.py` | See §3. `channel/voice.md` (house style: numbers, attribution, no advice, no rhetorical openers) is pasted into every prompt; `channel/visual-identity.md` too. |
 | `reach.py` | Weekly report: stats, retention, drop-off, traffic sources, countries, YPP progress. Writes `reports/reach-report*.md` and the history `stats`. |
 | `viral.py`, `keywords.py`, `topics.py`, `newsletter.py` | Proven-demand search (subjects only, never copying); YouTube autocomplete keywords; the old documentary mode (`mode: documentary`); the weekly newsletter draft. |
@@ -280,3 +280,4 @@ Timing logic (`src/upload.py`):
 
 - 2026-12-30: Bhojpuri channel removed; Terminal Value: same-story fix, refill round, Washington-first picks, storm block, "U.S." and foreign-letter opening fixes, new follow line.
 - 2026-12-30 (later): Short titles name the person or agency in the first 40 characters (−25 otherwise) and prefer, no longer require, a number (−10). Telegram bot: a stale YouTube connection crashed the daily summary on 29 Dec; clients are now renewed after 5 min and reconnect once, a failed summary is retried, and it is one message instead of three.
+- 2026-12-31: claim check added. The old check read only digits, while scripts spell numbers as words: a test build said a company "moved four billion dollars of restricted chips on Friday" (research: $4.6 billion imported over years; the transfer is alleged).
