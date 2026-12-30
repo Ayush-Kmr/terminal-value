@@ -32,10 +32,22 @@ CLICKBAIT = [
 # a number on a numbers series, and the "curious" titles (usually number-less)
 # got the same median as search titles (56 vs 56.5 views) while giving up the
 # search words. Shorts get eight search titles, each carrying the number.
-SHORT_NUMBER_RULE = """- This is a Short in the "Today's Number" series: EVERY title must contain
-  the story's key number from the facts ("$2.5 Trillion", "25 Bps", "8%"),
-  in the first 40 characters together with the subject. Put the search words
-  after it ("Fed Rate Hike: 25 Bps to 4.25%, What It Means for Mortgages")."""
+#
+# Checked again 2026-12-30: Washington stories whose title names the person or
+# agency in the first 40 characters had a median of 300 views (14 Shorts since
+# 11 Dec), the others 68 (7). Before the number was required, titles without
+# one did better inside the same kind of story (Washington 175 vs 79, the rest
+# 61 vs 42). Small samples, so the number is now a preference, not a must.
+SHORT_NUMBER_RULE = """- This is a Short. The first 40 characters say WHO did WHAT: the best-known
+  person, agency or company in the story and the action ("Trump Sells Red
+  Cross Headquarters for $25M", "Senate Confirms 103 Trump Nominees").
+- Five of the eight carry the story's key number from the facts ("$2.5
+  Trillion", "8%"); three leave it out and state the conflict in plain words.
+  Never use a year or a date as the number, and never a side detail."""
+# Names viewers of this channel click on, when the story is about them.
+POWER = re.compile(r"\b(trump|white house|congress|senate|house (?:democrats|republicans|gop|passes|panel)|"
+                   r"supreme court|federal reserve|fed|lutnick|bessent|hassett|powell|faa|ftc|sec|"
+                   r"pentagon|treasury|justice department|doj)\b", re.I)
 LONG_NUMBER_RULE = """- The title and thumbnail must combine into one idea, so let the thumbnail
   carry the number if the title carries the claim."""
 SHORT_STYLES = 'Write all eight as "search" titles by the rules above.'
@@ -266,10 +278,14 @@ def titles(cfg: Config, company: str, angle: str, best_fact: str,
         # 2026-11-26 shipped "AI Stock Plunge and Fed Rate Pressures" while the
         # script opened on "12 percent". -40, not -15 (audit 2026-12-10): -15
         # still passed the -20 style filter below, so number-less titles won.
+        # -10 since 2026-12-30: see SHORT_NUMBER_RULE.
         if short and not re.search(r"\d", o["title"]) \
                 and re.search(r"\d", " ".join(facts)):
-            adj -= 40
+            adj -= 10
             issues.append("no number, though the research has one")
+        if short and POWER.search(f"{company} {angle}") and not POWER.search(o["title"][:40]):
+            adj -= 25
+            issues.append("the person or agency is not in the first 40 characters")
         # The searched phrase in the first 40 characters (audit 2026-12-11:
         # "The Fed Just Ruined Hopes for Cheap Debt" missed "fed rate", the
         # phrase people typed that day; search is down to 12% of views).
