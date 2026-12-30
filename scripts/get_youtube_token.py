@@ -2,12 +2,11 @@
 """One-time OAuth: produces the YT_REFRESH_TOKEN the pipeline needs.
 
     python scripts/get_youtube_token.py ~/Downloads/client_secret_XXXX.json
-    python scripts/get_youtube_token.py ~/Downloads/client_secret_XXXX.json --secret YT_REFRESH_TOKEN_BH
+    python scripts/get_youtube_token.py ~/Downloads/client_secret_XXXX.json --secret YT_REFRESH_TOKEN
 
 Sign in with the Google account that OWNS the channel. When that account has
 more than one channel, Google asks which one: pick the channel this token is
-for (the English one for YT_REFRESH_TOKEN, Bhojpuri AI Comedy for
-YT_REFRESH_TOKEN_BH). Google will warn that the app is unverified — that is
+for (Terminal Value). Google will warn that the app is unverified — that is
 expected, it is your own app. Click Advanced, then Continue.
 
 With --secret NAME the token is also saved straight into the repo's GitHub

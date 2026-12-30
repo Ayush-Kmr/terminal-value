@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Telegram bot: both channels' numbers and the pipeline's state, on
+"""The Telegram bot: the channel's numbers and the pipeline's state, on
 demand, from slash commands.
 
     python scripts/telegram_bot.py --poll 20700  answer commands for 5 h 45 min
@@ -37,27 +37,19 @@ IST = ZoneInfo("Asia/Kolkata")
 
 
 def _channels() -> list[dict]:
-    """Both channels, from config.yaml and channels/*.yaml, with the secret
-    that signs in as each."""
+    """The channel, as a one-item list: the commands below loop over it."""
     main = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))["channel"]
-    out = [{"key": "english", "name": main["name"], "id": main["channel_id"],
-            "token": os.getenv("YT_REFRESH_TOKEN")}]
-    for f in sorted((ROOT / "channels").glob("*.yaml")):
-        ch = (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("channel", {})
-        key = {"bh": "bhojpuri"}.get(f.stem, f.stem)
-        out.append({"key": key, "name": ch.get("name", f.stem), "id": ch.get("channel_id"),
-                    "token": os.getenv(f"YT_REFRESH_TOKEN_{f.stem.upper()}")})
-    return [c for c in out if c["id"]]
+    return [{"key": "english", "name": main["name"], "id": main["channel_id"],
+             "token": os.getenv("YT_REFRESH_TOKEN")}]
 
 
 COMMANDS = [
-    ("status", "Both channels at a glance + last run"),
-    ("english", "English channel: stats and latest videos"),
-    ("bhojpuri", "Bhojpuri comedy channel: stats and latest videos"),
+    ("status", "The channel at a glance + last run"),
+    ("english", "Terminal Value: stats and latest videos"),
     ("today", "Everything uploaded in the last 24 hours"),
     ("schedule", "Videos waiting to go public, with times"),
     ("week", "Last 7 days: views, watch time, subscribers"),
-    ("top", "Best videos so far on each channel"),
+    ("top", "Best videos so far"),
     ("runs", "Latest pipeline runs on GitHub"),
     ("next", "When the next videos are made and published"),
     ("review", "The newest long videos to check by hand"),
@@ -186,16 +178,12 @@ def video_line(v: dict) -> str:
     return f"{kind} <a href=\"{url}\">{title}</a>\n     {state} · {when(v['snippet']['publishedAt'])}"
 
 
-def flag(ch: dict) -> str:
-    return "😂 Bhojpuri" if ch["key"] == "bhojpuri" else "🇬🇧 English"
-
-
 def summary(ch: dict) -> str:
     info = channel_info(ch)
     s = info["statistics"]
     subs = "hidden" if s.get("hiddenSubscriberCount") else n(s.get("subscriberCount"))
     handle = info["snippet"].get("customUrl", "")
-    return (f"<b>{esc(info['snippet']['title'])}</b> ({flag(ch)}) {esc(handle)}\n"
+    return (f"<b>{esc(info['snippet']['title'])}</b> {esc(handle)}\n"
             f"👥 {subs} subscribers · 👁 {n(s.get('viewCount'))} views · "
             f"🎞 {n(s.get('videoCount'))} videos")
 
@@ -249,7 +237,7 @@ def run_line(run: dict, jobs: bool = True) -> str:
             js = gh(f"actions/runs/{run['id']}/jobs").get("jobs", [])
         except requests.RequestException:
             return line
-        names = {"produce": "English", "bhojpuri": "Bhojpuri"}
+        names = {"produce": "Videos"}
         line += "\n     " + " · ".join(f"{names.get(j['name'], j['name'])} "
                                        f"{ICON.get(j['conclusion'], '⏳')}" for j in js)
     return line
@@ -258,11 +246,8 @@ def run_line(run: dict, jobs: bool = True) -> str:
 def last_episode_run() -> str:
     """Never the reason a command fails: YouTube numbers still go out without it."""
     try:
-        lines = []
-        for name, wf in (("English", "episode.yml"), ("Bhojpuri", "bhojpuri.yml")):
-            runs = gh(f"actions/workflows/{wf}/runs?per_page=1").get("workflow_runs", [])
-            lines.append(f"{name}: " + (run_line(runs[0]) if runs else "no runs yet"))
-        return "\n".join(lines)
+        runs = gh("actions/workflows/episode.yml/runs?per_page=1").get("workflow_runs", [])
+        return run_line(runs[0]) if runs else "no runs yet"
     except requests.RequestException as exc:
         return f"(GitHub unavailable right now: {esc(type(exc).__name__)})"
 
@@ -340,15 +325,15 @@ def cmd_next(_: list[dict]) -> str:
     now = datetime.now(IST)
     run = now.replace(hour=9, minute=0, second=0, microsecond=0)
     run = run if run > now else run + timedelta(days=1)
-    long_times = ", ".join(cfg["format"]["long"]["publish_times"])
+    longs = cfg["format"]["long"]
+    long_line = (f"public at {', '.join(longs['publish_times'])} ET" if longs.get("days")
+                 else "paused (audit 2026-12-10)")
     short_times = ", ".join(cfg["format"]["short"]["publish_times"])
     return ("⏭ <b>NEXT</b>\n\n"
             f"🛠 Next daily run starts: {run:%a %d %b, %I:%M %p} IST "
             "(GitHub sometimes starts it late)\n"
-            f"🎬 Long video: every other Sunday (no Shorts that day), public at {long_times} ET\n"
-            f"📱 Shorts: every day but a long Sunday, {cfg['format']['short']['per_day']} a day, public at {short_times} ET\n"
-            "😂 Bhojpuri: Sunday one long comedy video (the week's best skits); "
-            "Mon-Sat four skits a day, public at 12:30, 16:30, 19:30 and 21:30 IST.")
+            f"🎬 Long videos: {long_line}\n"
+            f"📱 Shorts: {cfg['format']['short']['per_day']} a day, public at {short_times} ET")
 
 
 def cmd_review(chs: list[dict]) -> str:

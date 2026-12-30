@@ -2,7 +2,6 @@
 """Publish every video waiting for its slot, on the channel of the current token.
 
     python scripts/publish_now.py
-    CHANNEL=ta python scripts/publish_now.py
 
 Only touches scheduled videos: a private video with no publish time was held on
 purpose and stays private.

@@ -65,7 +65,7 @@ channel:
 
 # ---------- trending topic selection ----------
 trending:
-  spares: 3              # extra stories asked for, as stand-ins when one fails research (main.candidates_for)
+  spares: 5              # (3 until 2026-12-30: repeats and thin sources used them all up) extra stories asked for, as stand-ins when one fails research (main.candidates_for)
   cooldown_days: 10                # do not repeat a story within this window
   # weight = priority. trends_geo = Google Trends country (not available for
   # China). news = Google News edition, or a search query for that region.
@@ -82,9 +82,11 @@ trending:
   # categories YouTube restricts ads on.
   # Checked in code after the model picks: a story using any of these words is
   # thrown out, whatever the model thought of it. Whole words, any case.
-  block_words: [election, elections, midterm, midterms, candidate, candidates, congressional race, senate race, governor race, ballot, ballots, exit poll, voters, primary election, nfl, nba, mlb, nhl, ufc, ipl, super bowl, world series, playoffs, draft pick, gta, grand theft auto, earthquake, cyclone, megaquake]
+  block_words: [election, elections, midterm, midterms, candidate, candidates, congressional race, senate race, governor race, ballot, ballots, exit poll, voters, primary election, nfl, nba, mlb, nhl, ufc, ipl, super bowl, world series, playoffs, draft pick, gta, grand theft auto, earthquake, cyclone, megaquake, winter storm, snowstorm, blizzard, nor'easter, nor’easter, tornado, hurricane]
   # gta..megaquake added by the 2026-11-25 audit: GTA 6 Shorts got 2-23 views, quakes
-  # and cyclones drew India-only viewers off the channel's US/AI niche.
+  # and cyclones drew India-only viewers off the channel's US/AI niche. The storm
+  # words (audit 2026-12-30): "avoid" already bans natural hazards, but the
+  # picker took a storm on 23, 28 and 30 Dec.
   avoid:
     - Deaths, accidents, disasters, attacks or crimes where victims are still being counted or named
     - Accusations against a named individual that no court or regulator has ruled on
@@ -184,8 +186,10 @@ format:
     # Subscribers 2026-12-18: no drop where the follow line plays, but only ~45%
     # of viewers are still there; the biggest loss is 15-30% in (seconds 4-8,
     # 1.27 -> 0.84 of starters). Kept to the shortest line, which saves ~2 s.
+    # Audit 2026-12-30: 6 subscribers from 11,458 views, while Washington power
+    # stories draw 3-4x the views of anything else; the promise now names them.
     follow_lines:
-      - "Follow: the day's biggest money number, every day."
+      - "Follow: who's moving your money in Washington, every day."
     target_seconds: 25          # 21-28 s Shorts held 60-110% viewed, 42-44 s ones 30%
     shot_seconds: [2.5, 5]      # a new picture about every 3 s keeps thumbs still
     # ET. Midday and evening. A slot that has already gone when the (often
@@ -326,7 +330,7 @@ visuals:
     accent:  "#FFC21A"        # honey: the point, gains, the keyword block
     gold:    "#FFC21A"
     danger:  "#FF4A3D"        # losses, the bad number
-  short_fonts:                 # not used by a channel that sets fonts.caption (the Bhojpuri channel's Devanagari)
+  short_fonts:                 # not used by a channel that sets fonts.caption
     display: "assets/fonts/InterTight-Variable.ttf"
     body:    "assets/fonts/InterTight-Variable.ttf"
     mono:    "assets/fonts/IBMPlexMono-Medium.ttf"

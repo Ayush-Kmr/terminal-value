@@ -1,11 +1,10 @@
 """Narration, rendered per shot so audio and visuals stay locked.
 
-Four providers (voice.provider in config.yaml): "kokoro" is the open Kokoro-82M
+Three providers (voice.provider in config.yaml): "kokoro" is the open Kokoro-82M
 model, run on the build machine, clear American English at no cost per character;
 "clone" speaks in the channel
 owner's own cloned voice with an open model that runs on the build machine and
-costs nothing per character; "indic" is AI4Bharat's open Indic Parler-TTS, also
-run on the build machine, for the Bhojpuri skits (a voice per character);
+costs nothing per character;
 "elevenlabs" calls the ElevenLabs API.
 
 Per-shot rendering (rather than one long file) means a re-write of one sentence
@@ -130,39 +129,6 @@ def _clone_batch(cfg: Config, todo: list[tuple[str, Path]], language: str | None
         raw.unlink()
 
 
-def _indic_batch(cfg: Config, todo: list[tuple[str, Path]], audio_dir: Path,
-                 seed: int = 7) -> None:
-    """Speak every missing shot in one run of scripts/indic_tts.py (its own
-    virtualenv). Figures are spelled out in words first: the model reads
-    words, not digits. A shot whose character has a voice of their own leaves
-    it beside the take as shot_NNN.desc (src/skit.py)."""
-    python = (os.environ.get("INDIC_PYTHON")
-              or str(ROOT / ".venv-indic" / "bin" / "python"))
-    if not Path(python).exists():
-        raise VoiceError(f"Indic voice environment not found at {python}. See SETUP.md.")
-    raws = [path.with_suffix(".wav") for _, path in todo]
-    jobs = audio_dir / "indic_jobs.json"
-    jobs.write_text(json.dumps({
-        "description": cfg.get_path("voice.indic.description", ""),
-        "seed": seed,
-        "items": [{"text": spoken(text, cfg.get_path("channel.language", "en")),
-                   "out": str(raw),
-                   "description": (path.with_suffix(".desc").read_text(encoding="utf-8")
-                                   if path.with_suffix(".desc").exists() else "")}
-                  for (text, path), raw in zip(todo, raws)],
-    }, ensure_ascii=False, indent=1), encoding="utf-8")
-    log.info("Indic voice: speaking %d shots", len(todo))
-    res = subprocess.run([python, str(ROOT / "scripts" / "indic_tts.py"), str(jobs)],
-                         stdout=sys.stderr, stderr=subprocess.STDOUT,
-                         env={**os.environ, "TQDM_DISABLE": "1"})
-    if res.returncode != 0:
-        raise VoiceError(f"Indic voice run failed with exit code {res.returncode}")
-    tempo = float(cfg.get_path("voice.tempo", 1.0) or 1.0)
-    for (_, path), raw in zip(todo, raws):
-        _polish(raw, path, tempo)
-        raw.unlink()
-
-
 def _kokoro_batch(cfg: Config, todo: list[tuple[str, Path]], language: str | None,
                   audio_dir: Path) -> None:
     """Speak every missing shot in one run of scripts/kokoro_tts.py (its own
@@ -196,8 +162,6 @@ def _speak_batch(cfg: Config, todo: list[tuple[str, Path]], language: str | None
                  audio_dir: Path, seed: int = 7) -> None:
     if cfg.get_path("voice.provider") == "kokoro":
         _kokoro_batch(cfg, todo, language, audio_dir)
-    elif cfg.get_path("voice.provider") == "indic":
-        _indic_batch(cfg, todo, audio_dir, seed)
     else:
         _clone_batch(cfg, todo, language, audio_dir)
 
@@ -249,50 +213,31 @@ def match(script_text: str, heard: str, language: str | None) -> float:
     return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
 
 
-_RETAKE_CALLS = [0]
-
-
-def _retakes() -> int:
-    """Counts check_takes runs, so the rewrite pass after a garbled line
-    (skit.fix_garbled) does not reuse the first pass's seeds."""
-    return _RETAKE_CALLS[0]
-
-
 def check_takes(cfg: Config, todo_text: dict[Path, str], audio_dir: Path,
                 language: str | None, rounds: int = 2) -> dict[Path, dict]:
     """Listen to every take; re-speak the ones that do not say their line, and
     keep whichever take matched best. Returns each file's transcript."""
     heard: dict[Path, dict] = {}
     score: dict[Path, float] = {}
-    # Whisper hears Bhojpuri (as Hindi) less exactly than English, so the bar is set per
-    # channel; a lower bar still catches a take that skips or garbles a line.
     match_ok = float(cfg.get_path("voice.match_ok", MATCH_OK))
-    _RETAKE_CALLS[0] += 1
     for path, text in todo_text.items():
         t = transcribe(path, language)
         if t is None:
             return heard            # no transcriber: nothing to check against
         heard[path], score[path] = t, match(text, t.get("text", ""), language)
 
-    # After the normal rounds, a take still under skit.voice_floor (a garbled
-    # line, not just a loose one) gets voice.garbled_rounds more tries of its own.
-    floor = float(cfg.get_path("skit.voice_floor", 0) or 0)
-    extra = int(cfg.get_path("voice.garbled_rounds", 0) or 0) if rounds and floor else 0
-    for rnd in range(rounds + extra):
-        bar = match_ok if rnd < rounds else floor
-        bad = [p for p, sc in score.items() if sc < bar]
+    for rnd in range(rounds):
+        bad = [p for p, sc in score.items() if sc < match_ok]
         if not bad:
-            if rnd < rounds:
-                continue            # nothing loose left; still check for garbled
             break
         log.info("Voice check round %d: re-speaking %d/%d takes (%s)", rnd + 1, len(bad),
                  len(score), ", ".join(f"{p.stem}={score[p]:.2f}" for p in bad[:8]))
         for p in bad:
             shutil.move(p, p.with_suffix(".prev.mp3"))
-        # A fresh seed each round: the Indic voice samples from a fixed seed, so a
+        # A fresh seed each round: a voice sampling from a fixed seed gives a
         # line spoken alone twice with the same one comes back the same take.
         _speak_batch(cfg, [(todo_text[p], p) for p in bad], language, audio_dir,
-                     seed=7 + 101 * (rnd + 1) + 13 * _retakes())
+                     seed=7 + 101 * (rnd + 1))
         for p in bad:
             prev = p.with_suffix(".prev.mp3")
             t = transcribe(p, language)
@@ -305,7 +250,7 @@ def check_takes(cfg: Config, todo_text: dict[Path, str], audio_dir: Path,
     if score:
         log.info("Voice check: %d takes, lowest match %.2f", len(score), min(score.values()))
     for p, sc in score.items():
-        heard[p]["match"] = sc          # skit.fix_garbled reads it per shot
+        heard[p]["match"] = sc
     low = [f"{p.stem}={sc:.2f}" for p, sc in score.items() if sc < match_ok]
     if low:
         log.warning("Voice check: %d takes still below %.2f: %s", len(low), match_ok,
@@ -337,7 +282,7 @@ def narrate_shots(cfg: Config, shots: list[dict], outdir: Path,
                   region: str | None = None, language: str | None = None) -> list[dict]:
     """Synthesise one audio file per shot; attach real durations."""
     provider = cfg.get_path("voice.provider", "elevenlabs")
-    cloned = provider in ("clone", "indic", "kokoro")
+    cloned = provider in ("clone", "kokoro")
     audio_dir = outdir / "audio"
     audio_dir.mkdir(parents=True, exist_ok=True)
     if cloned:

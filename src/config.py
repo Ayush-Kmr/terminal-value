@@ -24,38 +24,10 @@ class Config(dict):
         return node
 
 
-def channel_key() -> str:
-    """Which channel this run is for: "" is the main (English) channel; "bh"
-    is the Bhojpuri comedy one, set with the CHANNEL environment variable."""
-    key = (os.getenv("CHANNEL") or "").strip().lower()
-    return "" if key in ("", "en", "main") else key
-
-
-# Lists of named things a channel file replaces whole instead of adding to.
-REPLACE = {"topic_playlists", "title_series", "hashtags", "playlists", "credits"}
-
-
-def _merge(base: dict, over: dict) -> dict:
-    out = dict(base)
-    for k, v in over.items():
-        nested = isinstance(v, dict) and isinstance(out.get(k), dict) and k not in REPLACE
-        out[k] = _merge(out[k], v) if nested else v
-    return out
-
-
 def load(path: Path | None = None) -> Config:
-    """config.yaml, with channels/<CHANNEL>.yaml laid over it for a second
-    channel: that file holds only what differs (name, language, voice)."""
-    path = path or ROOT / "config.yaml"
-    with open(path, "r", encoding="utf-8") as fh:
-        data = yaml.safe_load(fh)
-    key = channel_key()
-    if key:
-        over = ROOT / "channels" / f"{key}.yaml"
-        if not over.exists():
-            raise RuntimeError(f"CHANNEL={key} but {over} does not exist")
-        data = _merge(data, yaml.safe_load(over.read_text(encoding="utf-8")) or {})
-    return Config(data)
+    """config.yaml as a Config."""
+    with open(path or ROOT / "config.yaml", "r", encoding="utf-8") as fh:
+        return Config(yaml.safe_load(fh))
 
 
 def portrait(cfg: Config) -> Config:

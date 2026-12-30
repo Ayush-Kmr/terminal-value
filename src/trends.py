@@ -158,6 +158,19 @@ US_RULES = """- Choose American and global business stories: markets, big tech a
   is fine, "CPI rose 0.3%" is not), a preview of an event due later ("ahead
   of the Fed"), company results (42), market or sector recaps (61) and deals
   or layoffs (52).
+- Audit 2026-12-30 (Shorts of 19-26 Dec), and it outranks the rules above:
+  stories about POWER IN WASHINGTON had a median of 333 views, everything
+  else 91. The winners: 103 Trump nominees confirmed (1,042), Howard Lutnick's
+  testimony (893), the disputed $25M Red Cross headquarters sale (746), House
+  Democrats hiring a counsel to look into Trump's business deals (403), a $6B
+  arms package (392), the secret 40-minute review of a federal rule (359), the
+  farm bill (349). Rank FIRST a named person, agency or chamber of Washington
+  using its power: a deal, a sale, a hearing, a signing, a confirmation, a
+  court order, with one number and somebody who objects. At least half of the
+  stories you return should be of this kind when the signals have them.
+  Rank LAST: data leaks abroad (40), commodity tariffs with no company
+  viewers know (47), visa statistics (73), bank or sector falls (91), and
+  city or state budgets.
 - One Short per story: never pick an event, company or data release that the
   covered list already has from the last two days, even under another name
   ("Fed decision" = "Federal Reserve rate decision"), unless a new number

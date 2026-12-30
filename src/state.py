@@ -7,15 +7,11 @@ from __future__ import annotations
 
 import json
 from datetime import datetime, timedelta, timezone
-from pathlib import Path
 from typing import Any
 
-from .config import ROOT, channel_key
+from .config import ROOT
 
-# Each channel keeps its own history: data/history.json for the main channel,
-# data/history.<CHANNEL>.json for the others.
-_KEY = channel_key()
-HISTORY = ROOT / "data" / (f"history.{_KEY}.json" if _KEY else "history.json")
+HISTORY = ROOT / "data" / "history.json"
 
 
 def _blank() -> dict[str, Any]:

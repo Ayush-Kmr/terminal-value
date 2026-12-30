@@ -1,8 +1,6 @@
 name: Episode
 
-# The English channel (Terminal Value). The Bhojpuri channel has its own
-# workflow, bhojpuri.yml (split 2026-11-14), so a slow or failed skit run never
-# holds up or fails the English one.
+# Terminal Value's daily run.
 
 on:
   schedule:

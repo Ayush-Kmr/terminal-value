@@ -23,14 +23,11 @@ sys.path.insert(0, str(ROOT))
 
 from src import upload  # noqa: E402
 
-OURS = {"UC5QnQWBbS5AVKvgxsZl4V3w"}          # Bhojpuri AI Comedy; Terminal Value added below
+OURS: set[str] = set()          # Terminal Value is added below
 NICHES = {
     "english_finance_shorts": dict(
         queries=["how does it make money", "stock market crash explained", "why did the stock fall"],
         region="US", language="en"),
-    "bhojpuri_comedy_shorts": dict(
-        queries=["bhojpuri comedy", "bhojpuri comedy video shorts", "bhojpuri funny cartoon"],
-        region="IN", language="hi"),
 }
 
 

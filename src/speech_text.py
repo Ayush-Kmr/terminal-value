@@ -7,6 +7,7 @@ signs are spelled out here, in the narration language, just before synthesis.
 from __future__ import annotations
 
 import re
+import unicodedata
 
 from num2words import num2words
 
@@ -105,8 +106,7 @@ def _english(text: str) -> str:
 def spoken(text: str, language: str) -> str:
     """Narration with every figure written out in words."""
     text = re.sub(r"(\d)\.0+(?![\d.])", r"\1", str(text))   # "$3,958.00" is said "3,958"
-    # Bhojpuri counts like Hindi, written in Devanagari.
-    language = "hi" if language == "bho" else language if language in CURRENCY else "en"
+    language = language if language in CURRENCY else "en"
     if language == "en":
         text = _english(text)
 
@@ -125,3 +125,33 @@ def spoken(text: str, language: str) -> str:
     if language == "en":
         text = re.sub(r"\bone dollars\b", "one dollar", text)
     return re.sub(r"\s+([,.।?!;:])", r"\1", re.sub(r"\s{2,}", " ", text)).strip()
+
+
+# "Major U.S. banks" is one sentence: cutting after "U.S." shipped a Short that
+# opened on "Major U.S." and a pause (23 Dec 2026), and made the opening check
+# reject good first lines. A dot after one of these ends a sentence only before a
+# word that usually starts one.
+ABBREVIATIONS = r"(?:[A-Z]\.)+[A-Z]\.|(?:Inc|Corp|Co|Ltd|Dr|Mr|Mrs|Ms|Jr|Sr|St|vs|No|Gov|Sen|Rep|Gen)\."
+STARTERS = {"the", "a", "an", "it", "its", "he", "she", "they", "we", "you", "and", "but", "so",
+            "this", "that", "these", "those", "now", "then", "in", "on", "at", "for", "if",
+            "when", "nobody", "one", "your", "what", "why", "how"}
+
+
+def sentences(text: str) -> list[str]:
+    """Text cut at sentence ends, never inside "U.S. banks" or "Dr. Smith"."""
+    out: list[str] = []
+    for piece in re.split(r"(?<=[.?!।])\s+", text.strip()):
+        if out and re.search(rf"(?:^|[\s(\"'])(?:{ABBREVIATIONS})$", out[-1]) \
+                and re.sub(r"\W", "", piece.split()[0] if piece.split() else "").lower() not in STARTERS:
+            out[-1] += " " + piece
+        else:
+            out.append(piece)
+    return out
+
+
+def foreign_letters(text: str) -> str:
+    """Letters from another alphabet in an English line. A Short opened on
+    "Eighty-six만 travelers" (25 Dec 2026, 40 views): a Korean "ten thousand"
+    copied from the source, so the number was wrong as well."""
+    return "".join(c for c in text
+                   if c.isalpha() and not unicodedata.name(c, "").startswith("LATIN"))

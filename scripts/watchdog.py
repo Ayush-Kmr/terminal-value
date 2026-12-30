@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Did both channels get videos today? If not, restart what is missing.
+"""Did the channel get videos today? If not, restart what is missing.
 
-Judged by data/history*.json, which records real uploads, so test builds and
+Judged by data/history.json, which records real uploads, so test builds and
 half-finished runs do not count. Standard library only: it must work when
 everything else is broken. Run by .github/workflows/watchdog.yml.
 """
@@ -51,10 +51,7 @@ def tell(text: str) -> None:
         urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30)
 
 
-# Each channel has its own workflow (split 2026-11-14), so each is checked and
-# restarted on its own.
-CHANNELS = (("English", "data/history.json", "episode.yml"),
-            ("Bhojpuri", "data/history.bh.json", "bhojpuri.yml"))
+CHANNELS = (("Terminal Value", "data/history.json", "episode.yml"),)
 
 
 def main() -> int:

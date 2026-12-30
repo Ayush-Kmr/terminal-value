@@ -1,6 +1,6 @@
 name: Watchdog
 
-# Makes sure both channels really got videos today. GitHub sometimes starts the
+# Makes sure the channel really got its videos today. GitHub sometimes starts the
 # daily run hours late or not at all, so this checks what was uploaded, restarts
 # whatever is missing, and reports in Telegram.
 on:

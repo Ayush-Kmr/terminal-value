@@ -11,6 +11,7 @@ from typing import Any
 
 from . import llm
 from .config import Config, language_rules, read_channel_doc
+from .speech_text import sentences
 
 log = logging.getLogger(__name__)
 
@@ -273,10 +274,9 @@ def _shots_for_hook(hook: str, fb: dict) -> list[dict[str, Any]]:
 
 def pieces(text: str, max_words: int) -> list[str]:
     """Narration cut at sentence ends, then at clause breaks, so no shot runs long."""
-    import re
 
     out: list[str] = []
-    for sentence in re.split(r"(?<=[.?!।])\s+", text.strip()):
+    for sentence in sentences(text):
         while len(sentence.split()) > max_words:
             words = sentence.split()
             breaks = [i for i, w in enumerate(words[:-3], 1) if i >= 4 and (

@@ -6,7 +6,6 @@
     python main.py --publish slot           schedule for the next slot instead of posting at once
     python main.py --no-upload              build only, leave the files on disk
     python main.py --reach                  performance report only
-    CHANNEL=bh python main.py --skit        the Bhojpuri channel's comedy skits (src/skit.py)
 """
 from __future__ import annotations
 
@@ -19,9 +18,10 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from src import (assets, captions, engage, factcheck, gate, hooks, reach, render,
-                 llm, research, script as script_mod, seo, shorts, skit, state, thumbnail, upload,
+                 llm, research, script as script_mod, seo, shorts, state, thumbnail, upload,
                  voice)
 from src.config import ROOT, Config, latin_only, load, portrait
+from src.speech_text import foreign_letters, sentences
 
 logging.basicConfig(
     level=logging.INFO,
@@ -276,11 +276,14 @@ SHORT_BEAT = {
 }
 
 
+def spoken_lines(sc: dict) -> str:
+    return " ".join(s.get("narration") or "" for b in sc.get("beats", []) for s in b.get("shots", []))
+
+
 def first_sentence(sc: dict) -> str:
-    import re
     first = next((s.get("narration", "") for b in sc.get("beats", []) for s in b.get("shots", [])
                   if (s.get("narration") or "").strip()), "")
-    return re.split(r"(?<=[.?!।])\s+", first.strip())[0]
+    return sentences(first)[0]
 
 
 def hook_words(sc: dict) -> int:
@@ -459,7 +462,8 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
         limit = int(seconds / 60 * wpm)
         bare = language == "en" and bare_open(sc, company)
         if hook_words(sc) <= 10 and not bare and sc["word_count"] <= limit and loops(sc) \
-                and not names_loop(sc) and ends_clean(sc) and not echoes_open(sc):
+                and not names_loop(sc) and ends_clean(sc) and not echoes_open(sc) \
+                and not (language == "en" and foreign_letters(spoken_lines(sc))):
             break
         log.info("Short has a %d-word opening (bare %s), %d words, loop %s; rewriting (%d)",
                  hook_words(sc), bare, sc["word_count"], loops(sc), attempt + 1)
@@ -468,7 +472,8 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
                 + (f" ('{first_sentence(sc)}', WHICH DOES NOT SAY WHO OR WHAT)" if bare else "")
                 + f". THE LIMIT IS {limit} WORDS IN ALL; THE FIRST SENTENCE IS 6-9 WORDS AND NAMES "
                 "WHO OR WHAT WITH THE NUMBER, AND NO FULL DATE. THE LAST SENTENCE IS NEW BUT REPEATS "
-                "A KEY WORD OR NUMBER FROM THE FIRST."}
+                "A KEY WORD OR NUMBER FROM THE FIRST. ENGLISH LETTERS ONLY; WRITE FOREIGN "
+                "NUMBER UNITS OUT IN ENGLISH."}
     for b_ in sc["beats"]:              # a silent shot in a Short is dead air
         b_["shots"] = [s for s in b_.get("shots", []) if (s.get("narration") or "").strip()]
     if language == "en":
@@ -477,6 +482,9 @@ def produce_short(cfg, story: dict, workdir: Path) -> dict:
         json.dumps(sc, indent=2, ensure_ascii=False), encoding="utf-8")
     sc, checked = factcheck.check(sc, fb)
     warnings = [*warnings, *checked]
+    if language == "en" and (odd := foreign_letters(spoken_lines(sc))):
+        # A spare story takes over: a wrong number is worse than another topic.
+        raise RuntimeError(f"Script has non-English letters {odd!r}")
     add_follow_line(cfg, sc, company)   # after the fact check: it is not a claim
     shot_list = voice.narrate_shots(
         tall, script_mod.all_shots(sc, int(cfg.get_path("format.short.max_shot_words", 12))),
@@ -814,6 +822,12 @@ REPEAT_STOP = {
     "october", "november", "december", "2025", "2026", "2027", "week", "day", "year",
     "layoffs", "jobs", "cuts", "us", "u.s", "tech", "big", "global", "world", "wall", "street",
     "america", "american", "economy",
+    # Audit 2026-12-30: series words made "2026 biggest numbers: Trump vs the
+    # Fed" the "same story" as "...: the FAA ground stop", and "in" alone dropped
+    # a storm story as a repeat of "SpaceX shares placed in Trump Accounts".
+    "biggest", "numbers", "number", "in", "of", "on", "to", "at", "by", "an", "as", "is", "it",
+    "vs", "up", "or", "be", "out", "off", "are", "was", "has", "his", "her", "who", "will", "amid",
+    "against", "about", "more", "than", "not", "all", "their", "before", "during", "under",
 }
 # Washington and the AI trade are the channel's beat (audit 2026-12-11), not
 # one story: sharing only these never makes two stories the same.
@@ -869,13 +883,30 @@ def run_shorts_day(cfg, args) -> int:
         cfg, args, n, ("shorts",), [s.get("topic", "") for s in first]))
     if not args.topic:
         stories = drop_repeats(stories)
-    return make_shorts(cfg, args, stories[:n], stories[n:])
+    return make_shorts(cfg, args, stories[:n], stories[n:], want=0 if args.topic else n)
 
 
-def make_shorts(cfg, args, stories: list[dict], spares: list[dict] | None = None) -> int:
+def refill(cfg, args, n: int, tried: list[str]) -> list[dict]:
+    """A second round of picks when the day's list runs out. Between 18 and 30
+    Dec 2026, 4 days posted 1-2 Shorts instead of 3: every spare failed its
+    research or was dropped as a repeat."""
+    try:
+        more = candidates_for(cfg, args, n, tried)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("No second round of stories (%s)", str(exc)[:160])
+        return []
+    return [s for s in drop_repeats(more) if not any(same_story(s["topic"], t) for t in tried)]
+
+
+def make_shorts(cfg, args, stories: list[dict], spares: list[dict] | None = None,
+                want: int = 0) -> int:
     """One standalone Short per story, each at its own daily slot. A story that
-    fails is replaced by the next spare, so one bad story does not lose a Short."""
-    n = len(stories)
+    fails is replaced by the next spare, so one bad story does not lose a Short.
+    `want`: how many Shorts the day needs; when the list runs out before that,
+    the picker is asked once more (refill)."""
+    n = max(len(stories), want)
+    tried = [s["topic"] for s in [*stories, *(spares or [])]]
+    refilled = not want
     day = upload.publish_day(cfg)
     queue = [*stories, *(spares or [])]
     st = state.load()
@@ -892,7 +923,12 @@ def make_shorts(cfg, args, stories: list[dict], spares: list[dict] | None = None
     # viewers to the Enron film (7 views, 3% watched); format.short.more_line
     # points them at the Shorts instead.
     deep_dive = state.latest_long_url(st) if cfg.get_path("format.long.days") else ""
-    while queue and len(done) < n:
+    while len(done) < n:
+        if not queue and not refilled:
+            refilled = True
+            queue = refill(cfg, args, n - len(done), tried)
+        if not queue:
+            break
         story, i = queue.pop(0), len(done)
         company = story["topic"]
         if deep_dive and not story.get("parent_url"):
@@ -962,9 +998,6 @@ def run(args) -> int:
         path = reach.report(cfg)
         print(path.read_text(encoding="utf-8"))
         return 0
-
-    if args.skit:
-        return skit.run(cfg, args.publish, args.no_upload, args.count, args.topic or "")
 
     if not args.no_upload:
         engage.post_questions(cfg)
@@ -1127,9 +1160,6 @@ def main() -> int:
     ap.add_argument("--no-gates", action="store_true")
     ap.add_argument("--no-shorts", action="store_true")
     ap.add_argument("--reach", action="store_true")
-    ap.add_argument("--skit", action="store_true",
-                    help="the Bhojpuri channel (CHANNEL=bh): today's comedy skits; "
-                         "with --topic, a skit on that premise")
     args = ap.parse_args()
 
     try:
