@@ -1,7 +1,7 @@
 # PROJECT.md: the whole project in one file
 
 > **Read this first when coming back to the project** (for people and for Claude).
-> Last updated: **2026-11-10**, after commit `4942e88`.
+> Last updated: **2026-12-30**. The Bhojpuri channel was removed that day; older entries below that mention it are history.
 > - Setup steps are in `SETUP.md`.
 > - The reasons for the niche are in `docs/STRATEGY.md`.
 > - `README.md` is older. Where it disagrees with this file, this file is right (for example, the cadence).
@@ -10,28 +10,26 @@
 
 ## 1. What this is
 
-This one repo runs two YouTube channels automatically from GitHub Actions. There are no faces, and the videos are made with AI tools.
+This repo runs one YouTube channel automatically from GitHub Actions. There are no faces, and the videos are made with AI tools.
 
-| | **Terminal Value** (English) | **Bhojpuri AI Comedy** |
-|---|---|---|
-| Handle | `@terminalvaluedoc` | `@BhojpuriAIComedyShorts` |
-| Channel ID | `UCm1uFmKTwjzhIAUeYC0NcZQ` | `UC5QnQWBbS5AVKvgxsZl4V3w` (this was the Tamil channel, rebranded on 2026-11-08) |
-| Content | Explainers on US business and market news | Cartoon family comedy skits in Bhojpuri |
-| Config | `config.yaml` | `config.yaml`, with `channels/bh.yaml` laid over it (`CHANNEL=bh`) |
-| Code path | `main.py` → `src/*` | `main.py --skit` → `src/skit.py` |
-| History | `data/history.json` | `data/history.bh.json` |
-| Token secret | `YT_REFRESH_TOKEN` | `YT_REFRESH_TOKEN_BH`, falling back to `YT_REFRESH_TOKEN_TA` |
+| | **Terminal Value** |
+|---|---|
+| Handle | `@terminalvaluedoc` |
+| Channel ID | `UCm1uFmKTwjzhIAUeYC0NcZQ` |
+| Content | Explainers on US business, market and Washington news |
+| Config / code | `config.yaml` · `main.py` → `src/*` |
+| History / token | `data/history.json` · `YT_REFRESH_TOKEN` |
 
-- Owner: Ayush (GitHub `Ayush-Kmr`, private repo `Ayush-Kmr/terminal-value`).
+- Owner: Ayush (GitHub `Ayush-Kmr`, public repo `Ayush-Kmr/terminal-value`).
 - GitHub `main` is the source of truth. Run `git pull` before working.
 - `~/terminal-value` (without git) is an old copy. **Do not edit it.**
 
 ## 2. The weekly plan (strategy 2026-11-27; it replaces every earlier cadence)
 
-| Day | English | Bhojpuri |
-|---|---|---|
-| **Long videos: paused** (audit 2026-12-10; `format.long.days: []`) | None. The last 3 got 10, 4 and 7 views. Restart (`days: [sunday]`) when a Short passes 1,000 views or the channel reaches ~500 subscribers. The year review becomes the "2026's Biggest Numbers" Shorts series, 27–31 Dec. | No long video any more (`days: []` in `channels/bh.yaml`; both compilations got 0 views). |
-| **Every day** | **3 "Today's Number" Shorts** at 12:30, 16:15 and 19:30 ET. Weekdays: all trending (AI and Big Tech money first). Weekends: one is a "How Does X Actually Make Money?" Short from `data/money.yaml` (`second: money`, `second_days: [saturday, sunday]`). | **2 skits** every day at 12:30 and 19:30 IST, all from the idea bank (trending-chart skits off, `skit.trending.per_day: 0`). |
+| Day | What |
+|---|---|
+| **Long videos: paused** (audit 2026-12-10; `format.long.days: []`) | None. The last 3 got 10, 4 and 7 views. Restart (`days: [sunday]`) when a Short passes 1,000 views or the channel reaches ~500 subscribers. The year review becomes the "2026's Biggest Numbers" Shorts series, 27–31 Dec. |
+| **Every day** | **3 "Today's Number" Shorts** at 12:30, 16:15 and 19:30 ET. Weekdays: all trending (AI and Big Tech money first). Weekends: one is a "How Does X Actually Make Money?" Short from `data/money.yaml` (`second: money`, `second_days: [saturday, sunday]`). |
 
 How the timing works (`src/upload.py`):
 - **`publish_day`:** "today" means channel time now + 4 h. The 03:30 UTC cron really starts at about 11:30 UTC, roughly 8 hours late.
@@ -44,10 +42,9 @@ How the timing works (`src/upload.py`):
 | Workflow | When | What |
 |---|---|---|
 | `episode.yml` | Daily, cron 03:30 UTC (actually starts about 11:30 UTC), or run by hand | The English channel: a long video or Shorts. Inputs include topic, region and no-upload. |
-| `bhojpuri.yml` | Daily, cron 03:30 UTC, or run by hand | The Bhojpuri channel (split out 2026-11-14): skits, or the weekly long video. Own concurrency group; `GEMINI_API_KEY_BH` if set. Inputs: premise, publish, count, no-upload. |
-| `watchdog.yml` | Daily 13:00 UTC | Did both channels get their videos today? If not, it restarts what is missing (20 h window). |
+| `watchdog.yml` | Daily 13:00 UTC | Did the channel get its videos today? If not, it restarts what is missing (20 h window). |
 | `reach.yml` | Mondays 03:15 UTC | Reach report into `reports/` and the history files. |
-| `telegram.yml` | Hourly at :17 | Telegram bot: numbers and pipeline state for both channels. |
+| `telegram.yml` | Hourly at :17 | Telegram bot: numbers and pipeline state. |
 | `brand.yml` | By hand | Applies the banner, avatar, watermark, About text and keywords. |
 | `publish-now.yml` | By hand | Publishes everything still waiting for its slot. |
 | `doctor.yml` | By hand | Tests every API key with one small call. |
@@ -56,9 +53,8 @@ How the timing works (`src/upload.py`):
 **Secrets:**
 - LLM keys: `GEMINI_API_KEY`, `GROQ_API_KEY`, `XAI_API_KEY`, `OPENAI_API_KEY`.
 - Pictures: `CF_ACCOUNT_ID`, `CF_API_TOKEN` (Cloudflare FLUX), `PIXABAY_API_KEY`, `PEXELS_API_KEY` (blank; new keys are paused).
-- YouTube: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `YT_REFRESH_TOKEN_BH` / `_TA`.
+- YouTube: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
 - Telegram: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
-- Indic voice: `HF_TOKEN`.
 - `ELEVENLABS_*` is optional and not used by default.
 - **Never type Ayush's keys or passwords into web forms.**
 
@@ -85,41 +81,18 @@ How the timing works (`src/upload.py`):
 
 **LLM:** the failover order is Gemini → Groq → Grok → GPT (`src/llm.py`). Gemini often hits its 429 quota, and the Groq fallback works.
 
-## 5. How a Bhojpuri skit is made (`src/skit.py`)
-
-- **Characters** (`channels/bh.yaml`):
-  - Lallan Chacha (voice: Rohit)
-  - Phoolmati Chachi (voice: Divya)
-  - Bablu (voice: Aman)
-  - **Fufa Ji** (Rohit, slow and nasal, colour #2F9E44; added on 2026-11-10)
-- **Ideas:** these come from `data/bhojpuri_ideas.yaml`, which has dated festival ideas and a `lead:` field (the lead speaks the first line), and from India trending topics.
-- **Series:** each lead has a numbered series (`skit.series`).
-  - Title format: `head 😂 | <series> भाग N | keyword | phrase`.
-  - Series names: ललन चाचा के कांड, चाची के जलवा, बबलू के जुगाड़, फूफा जी.
-  - After the punchline, the lead says a follow line, "follow for भाग N+1" (`skit.follow_lines`). The rimshot stays on the punchline.
-- **Voice and picture:**
-  - Voice: Indic Parler-TTS (`scripts/indic_tts.py`).
-  - Pictures: Cloudflare FLUX.
-  - Animation: `src/animate.py`, with talking animation and name tags.
-  - Captions use the Baloo 2 font. Sound effects come from `scripts/make_sfx.py`. The comedy music beds are by Kevin MacLeod.
-- **Weekly long video:**
-  - Every skit is archived as an asset of the GitHub release **`skit-archive`** (needs `GH_TOKEN`).
-  - On Sunday, `weekly()` compiles 6–24 clips into 16:9 with a blurred background. It adds chapters, a PIL thumbnail and the question "which part was funniest".
-- **Language fields** in YouTube are `hi`, because `bho` fails YouTube's validation.
-
 ## 6. Where things are
 
 ```
-main.py                 entry point: --topic --region --kind --count --no-upload --no-shorts --reach --skit --publish
+main.py                 entry point: --topic --region --kind --count --no-upload --no-shorts --reach --publish
 config.yaml             English channel and shared settings (format.long / format.short, upload, voice, trending)
-channels/bh.yaml        Bhojpuri overrides: characters, series, skit.*, publish times, About text
 channel/voice.md        house voice, pasted into every script prompt
-data/                   queue.yaml, evergreen.yaml, bhojpuri_ideas.yaml, history*.json (written by the bot; commits say [skip ci])
-src/                    pipeline modules (section 4 and 5)
+data/                   queue.yaml, evergreen.yaml, money.yaml, history.json (written by the bot; commits say [skip ci])
+src/                    pipeline modules (section 4)
 scripts/                one-off and helper tools (doctor, brand, tokens, TTS runners, watchdog, telegram bot, publish_now)
-assets/                 brand art, fonts, music, sfx
+assets/                 brand art, fonts, music
 reports/                reach reports and newsletter draft (bot-written)
-docs/                   STRATEGY.md, SEO-PLAYBOOK.md, BHOJPURI-WEEK-PLAN.md
+docs/                   STRATEGY.md, SEO-PLAYBOOK.md
 ```
 
 **Local run** (needs a filled-in `.env`):
@@ -127,7 +100,6 @@ docs/                   STRATEGY.md, SEO-PLAYBOOK.md, BHOJPURI-WEEK-PLAN.md
 ```bash
 .venv/bin/python main.py --no-upload
 .venv/bin/python main.py --topic "Fed rate cut" --region US --no-upload
-CHANNEL=bh .venv/bin/python main.py --skit --no-upload
 ```
 
 ## 7. Numbers and audit state (2026-11-10)
@@ -163,19 +135,20 @@ CHANNEL=bh .venv/bin/python main.py --skit --no-upload
 - **Shipped:** Short titles up to 70 characters with the number required and no "curious" style; summary/hashtag fixes (`#TodaysNumber`); long videos paused and the Enron deep-dive link replaced by subscribe + Shorts tab; picker rules (named-leader test, never bend a story into the niche); Oracle/Micron results Shorts and the year-end series queued; money.yaml re-ranked, India topics parked; 3 mismatched Shorts retitled.
 - **Targets for ~4 Jan:** Short median 90+, search 20%+, suggested 5%+, 25+ subscribers in 28 days.
 
+### Check 2026-12-30
+- **21 subscribers** (+6 in 28 days), 11,458 views in 28 days (89% Shorts feed, 8% search, 66% US). Best Short so far: 103 Trump nominees, 1,042 views, 89% watched.
+- **Short median:** 86 (27 Nov–10 Dec) → 47 (11–18 Dec) → **162** (19–27 Dec). Power in Washington 333, everything else 91.
+- **Shipped:** Washington-power stories first, storms blocked, the same-story check fixed, a second round of picks so a day keeps 3 Shorts, clean openings ("U.S.", foreign letters), a follow line that names Washington and your money.
+- **Targets for ~6 Jan:** median 150+, 3 Shorts every day.
+
 ## 8. Open items and to-dos
 
 - [ ] **Newsletter:** set up a Substack (Ayush, by hand) and add its signup link to `channel.links` in `config.yaml` and to a pinned comment. `src/newsletter.py` already drafts it weekly.
 - [ ] **Micron's December results date is unconfirmed** (17 Dec in most calendars, 23 Dec in one); the money Short is queued for 14 Dec and the results Short for 18 Dec (`not_after` drops it if Micron has not reported).
 - [ ] **By hand in Studio (audit 2026-12-10):** set each Short's related video to the cluster winner (Nvidia → `Nvidia Stock Clash in White House Room`; Washington/tariffs → `Kevin Hassett Departure Rumors Explained`; disruptions → the FAA ground stop); add a business email to About; re-run the Brand workflow so the About text drops the Sunday deep dive.
 
-- [ ] **Lip-sync work in progress (SadTalker, CPU) is not committed.** It lives only in the working tree, with a backup in `git stash` "lipsync-wip".
-  - Files: `scripts/lipsync.py`, `requirements-lipsync.txt`, and changes to `episode.yml`, `.gitignore`, `channels/bh.yaml`, `src/animate.py`, `src/skit.py`.
-  - **Do not commit it by accident.** Commit those files on purpose when the work is finished and tested.
-- [ ] **After Sunday 15 Nov**, check the long video's retention in Studio. If more than 20% of viewers leave in the first 15 s, rebuild the opening. Also check that the Bhojpuri weekly compilation was published.
-- [ ] Re-run `/youtube analyze` (it was due on 2026-11-11).
 - [ ] Things the API can't do, which need Studio by hand: end screens, the Shorts related-video link, pinned comments.
-- [ ] Deleting the old Tamil videos is destructive and **needs Ayush's OK.** (17 were unlisted and 10 playlists made private.)
+- [ ] Old Bhojpuri channel: its YouTube videos, the `skit-archive` release, two unused secrets and the `wip/lipsync` branch are still there. Deleting them is permanent and **needs Ayush's OK.**
 - [ ] Optional: Ayush recording his own voice for the first 30 s of the Sunday long video. AI narration retains noticeably less.
 - [ ] Optional: the Pixabay video endpoint as a stock-video source.
 
@@ -183,7 +156,7 @@ CHANNEL=bh .venv/bin/python main.py --skit --no-upload
 
 - Ayush is not deeply technical. Give step-by-step instructions and plain answers.
 - Never put API keys or passwords into web forms. Keys live only in GitHub secrets and `.env`.
-- Commit only the files you changed. Check `git status` first, because the lip-sync files sit uncommitted (section 8).
+- Commit only the files you changed. Check `git status` first.
 - Bot commits ("chore: … history [skip ci]") land on `main` often, so pull or rebase before pushing.
 - Test with the Episode workflow's no-upload input (or `--no-upload` locally) before changing anything that publishes.
 - Update **section 2, 7 and 8 of this file** whenever the cadence, the numbers or the to-dos change.
@@ -202,3 +175,4 @@ CHANNEL=bh .venv/bin/python main.py --skit --no-upload
 | 2026-11-27 | **Event Shorts queued: Fed decision + Broadcom results (10 Dec), November CPI (11 Dec).** No fixed titles (the title must carry the real figure); new queue field `not_after` drops them if their day is missed. |
 | 2026-12-10 | **Audit: long videos paused, Short titles 70 characters with the number, Shorts link to subscribe + Shorts tab, picker rules, Oracle/Micron/year-end Shorts queued, money.yaml re-ranked, 3 Shorts retitled.** `reports/audit-2026-12-10.md`. |
 | 2026-11-10 | **New cadence: Sunday 1 long video, Mon–Sat 4 Shorts, on both channels.** Audit fixes, Fufa Ji, series, hook work (`de761fa` … `4942e88`). |
+| 2026-12-30 | **Bhojpuri channel removed; Terminal Value is the only channel.** Picker, same-story, refill and opening fixes (see section 7). |

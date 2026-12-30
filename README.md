@@ -1,10 +1,9 @@
 # Terminal Value
 
-> **Start with [PROJECT.md](PROJECT.md)**: the current plan, how everything works, and the open items. The schedule below is out of date: it is now Sunday one long video, and Monday to Saturday four Shorts, on both channels.
+> **Start with [PROJECT.md](PROJECT.md)**: the current plan, how everything works, and the open items. It makes 3 Shorts a day; long videos are paused.
 
 Automated YouTube channel for a US audience: it finds the American business
-stories people are searching for and explains them in English: a 9-minute video
-every other day and two standalone Shorts a day. A second channel, **Bhojpuri AI Comedy**, makes two cartoon comedy skit Shorts a day in Bhojpuri with three recurring characters (`channels/bh.yaml`, `src/skit.py`; see SETUP.md §11). It shares nothing with the news pipeline.
+stories people are searching for and explains them in English, three standalone Shorts a day.
 
 Channel: <https://www.youtube.com/@terminalvaluedoc>
 
@@ -12,7 +11,7 @@ Channel: <https://www.youtube.com/@terminalvaluedoc>
 
 | Workflow | When | What it does |
 |---|---|---|
-| **Episode** | daily 03:30 UTC | Tuesdays and Fridays (`format.long.days`): top story → research → script → voice → 1 long video. Every day: 2 standalone Shorts on the next stories. Beside it, the `bhojpuri` job: 2 Bhojpuri comedy skits |
+| **Episode** | daily 03:30 UTC | top stories → research → script → voice → 3 Shorts. Long videos are paused (`format.long.days`) |
 | **Reach report** | Mondays 08:45 IST | pulls view counts into `reports/` and `data/history.json` |
 | **Doctor** | on demand | tests every API key with one small call each |
 | **Brand channel** | on demand | applies `assets/brand/` and the About text in `config.yaml` |
