@@ -4784,7 +4784,8 @@
       "hook": "Ten thousand flights grounded on Friday.",
       "title_style": "search",
       "queue": "shorts:2026 biggest numbers: the FAA ground stop",
-      "created_at": "2026-12-29T11:39:10.548819+00:00"
+      "created_at": "2026-12-29T11:39:10.548819+00:00",
+      "commented": true
     },
     {
       "company": "US Tech Curbs Strain Trade Truce",
@@ -4803,7 +4804,8 @@
       "hook": "House members passed a 331-0 bill this week restricting advanced chip exports.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-29T11:43:10.634403+00:00"
+      "created_at": "2026-12-29T11:43:10.634403+00:00",
+      "commented": true
     },
     {
       "company": "Nike Multibillion-Dollar Market Slump",
@@ -4822,7 +4824,46 @@
       "hook": "Nike lost forty-six percent this year.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-29T11:47:30.072259+00:00"
+      "created_at": "2026-12-29T11:47:30.072259+00:00",
+      "commented": true
+    },
+    {
+      "company": "Trump Social Media Paywall Constitutionality",
+      "angle": "Why did a federal judge rule that Trump is likely violating the Constitution by charging users for early access to posts?",
+      "title": "Trump Social Media Post: $100K API Access Sparks Constitutional Suit #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "SpYwR0FBrc8",
+      "kind": "short",
+      "day": "2026-12-30",
+      "publish_at": "2026-12-30T19:30:00-05:00",
+      "warnings": [],
+      "question": "Should financial markets get faster access to presidential posts than the public?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "One hundred thousand dollars a month bought early access to presidential posts this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-30T11:17:18.726016+00:00"
+    },
+    {
+      "company": "California Winter Storm Flood and Blizzard Emergency",
+      "angle": "What economic disruption is the massive new winter storm causing as it hits California with flooding and blizzard conditions?",
+      "title": "California Winter Storm: 30 Flights Delayed at SFO Airport #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "Xz1xX3zRKwk",
+      "kind": "short",
+      "day": "2026-12-30",
+      "publish_at": "2026-12-30T16:15:00-05:00",
+      "warnings": [],
+      "question": "Have you ever had your travel plans ruined by severe weather?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Thirty flights canceled at San Francisco International on Wednesday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-30T11:22:55.640889+00:00"
     }
   ],
   "rejected_topics": [],
