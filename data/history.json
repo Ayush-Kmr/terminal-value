@@ -4844,7 +4844,8 @@
       "hook": "One hundred thousand dollars a month bought early access to presidential posts this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-30T11:17:18.726016+00:00"
+      "created_at": "2026-12-30T11:17:18.726016+00:00",
+      "commented": true
     },
     {
       "company": "California Winter Storm Flood and Blizzard Emergency",
@@ -4863,7 +4864,71 @@
       "hook": "Thirty flights canceled at San Francisco International on Wednesday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-30T11:22:55.640889+00:00"
+      "created_at": "2026-12-30T11:22:55.640889+00:00",
+      "commented": true
+    },
+    {
+      "company": "2026 biggest numbers: tariffs",
+      "angle": "2026's biggest numbers, part 5: tariffs. Open on how much the US collected in tariffs in 2026, or the highest tariff rate set during the year, then the twist: who actually paid it, and what the Supreme Court's ruling changed. Never investing advice.",
+      "title": "Supreme Court Strikes Down Tariffs Enacted Under Emergency Powers #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "HO_UdyPVUgA",
+      "kind": "short",
+      "day": "2026-12-31",
+      "publish_at": "2026-12-31T19:30:00-05:00",
+      "warnings": [
+        "Claim check corrected 2 line(s)"
+      ],
+      "question": "How much do trade taxes affect the goods you buy every week?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "One hundred billion dollars in tariff refunds reached treasuries.",
+      "title_style": "search",
+      "queue": "shorts:2026 biggest numbers: tariffs",
+      "created_at": "2026-12-31T11:35:39.021421+00:00"
+    },
+    {
+      "company": "Trump 15% Refined Copper Tariff",
+      "angle": "How will Donald Trump's new 15% tariff on refined copper impact American industrial supply chains and commodity prices?",
+      "title": "Trump Taxed Foreign Copper 15 Percent This Week #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "8DegigVfuNc",
+      "kind": "short",
+      "day": "2026-12-31",
+      "publish_at": "2026-12-31T16:15:00-05:00",
+      "warnings": [
+        "Fact check removed 1 unsupported line(s)"
+      ],
+      "question": "Do you follow global commodity markets when trade policies change?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Trump taxed foreign copper fifteen percent this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-31T11:38:45.199582+00:00"
+    },
+    {
+      "company": "Trump Signs Ban on Chinese Cars",
+      "angle": "What are the commercial ramifications after Donald Trump signed legislation effectively barring Chinese connected vehicles from the US market?",
+      "title": "2042 Is The Deadline For The Ban On Chinese Cars In US #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "TBTYEpCMIkA",
+      "kind": "short",
+      "day": "2026-12-31",
+      "publish_at": "2026-12-31T12:30:00-05:00",
+      "warnings": [
+        "Claim check corrected 2 line(s)"
+      ],
+      "question": "Do you think shutting out foreign car tech will help local manufacturing jobs?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Twenty forty-two is the year until President Donald Trump banned Chinese cars from the United States market this week.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2026-12-31T11:42:28.241191+00:00"
     }
   ],
   "rejected_topics": [],
