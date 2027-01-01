@@ -4886,7 +4886,8 @@
       "hook": "One hundred billion dollars in tariff refunds reached treasuries.",
       "title_style": "search",
       "queue": "shorts:2026 biggest numbers: tariffs",
-      "created_at": "2026-12-31T11:35:39.021421+00:00"
+      "created_at": "2026-12-31T11:35:39.021421+00:00",
+      "commented": true
     },
     {
       "company": "Trump 15% Refined Copper Tariff",
@@ -4907,7 +4908,8 @@
       "hook": "Trump taxed foreign copper fifteen percent this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-31T11:38:45.199582+00:00"
+      "created_at": "2026-12-31T11:38:45.199582+00:00",
+      "commented": true
     },
     {
       "company": "Trump Signs Ban on Chinese Cars",
@@ -4928,7 +4930,71 @@
       "hook": "Twenty forty-two is the year until President Donald Trump banned Chinese cars from the United States market this week.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2026-12-31T11:42:28.241191+00:00"
+      "created_at": "2026-12-31T11:42:28.241191+00:00",
+      "commented": true
+    },
+    {
+      "company": "US Raises Canadian Auto Tariffs to 35%",
+      "angle": "How will the Trump administration's jump to a 35% tariff on Canadian autos and parts reshape North American automotive supply chains and consumer prices?",
+      "title": "US and Canada History: What the 35% Auto Tariff Costs You #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "4oxXEau-97M",
+      "kind": "short",
+      "day": "2027-01-01",
+      "publish_at": "2027-01-01T19:30:00-05:00",
+      "warnings": [
+        "Claim check corrected 1 line(s)"
+      ],
+      "question": "Has a sudden price jump ever stopped you from buying a car?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Thirty-five percent is the new tariff rate on Canadian autos this Thursday.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2027-01-01T11:51:34.987281+00:00"
+    },
+    {
+      "company": "Trump East Potomac Golf Course Federal Approval",
+      "angle": "How did Trump administration officials bypass federal agency oversight to advance the controversial East Potomac golf course project?",
+      "title": "Trump East Potomac Approval Fights Public Opposition #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "9GYgpZJ5_FE",
+      "kind": "short",
+      "day": "2027-01-01",
+      "publish_at": "2027-01-01T16:15:00-05:00",
+      "warnings": [
+        "Claim check corrected 3 line(s)"
+      ],
+      "question": "Can local governments successfully block federal development plans in court?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "The National Capital Planning Commission voted seven to four.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2027-01-01T11:57:25.996190+00:00"
+    },
+    {
+      "company": "US Box Office Hits 7-Year High in 2026",
+      "angle": "How did a resurgent $10.5 billion box office year revive the theatrical entertainment industry, and can Hollywood sustain the momentum in 2027?",
+      "title": "American Box Office Hits $10.5 Billion in 2026 #shorts",
+      "region": "MARKETS",
+      "language": "en",
+      "video_id": "LKIZyszvnCw",
+      "kind": "short",
+      "day": "2027-01-01",
+      "publish_at": "2027-01-01T12:30:00-05:00",
+      "warnings": [
+        "Claim check corrected 4 line(s)"
+      ],
+      "question": "Can any film top Spider‑Man’s record next year?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "American box office: ten point five billion dollars 2026.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2027-01-01T12:04:19.669762+00:00"
     }
   ],
   "rejected_topics": [],
