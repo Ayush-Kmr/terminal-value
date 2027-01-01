@@ -23,6 +23,14 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+      # The @ayushisup video plans: a private repo, read with a read-only deploy key.
+      # If it cannot be read, the bot still answers everything else.
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: Ayush-Kmr/ayushisup-channel
+          ssh-key: ${{ secrets.AYUSHISUP_DEPLOY_KEY }}
+          path: ayushisup
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -36,6 +44,7 @@ jobs:
           TELEGRAM_BOT_TOKEN:  ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID:    ${{ secrets.TELEGRAM_CHAT_ID }}
           GITHUB_TOKEN:        ${{ github.token }}
+          AYUSHISUP_DIR:       ${{ github.workspace }}/ayushisup
         run: python scripts/telegram_bot.py --poll 20700
 
       - name: Start the next run

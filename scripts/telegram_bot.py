@@ -31,6 +31,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from scripts import vlog_scripts  # noqa: E402
 from src import upload  # noqa: E402
 
 API = "https://api.telegram.org/bot{token}/{method}"
@@ -54,6 +55,7 @@ COMMANDS = [
     ("runs", "Latest pipeline runs on GitHub"),
     ("next", "When the next videos are made and published"),
     ("review", "The newest long videos to check by hand"),
+    *vlog_scripts.COMMANDS,
     ("help", "All commands"),
 ]
 
@@ -367,6 +369,8 @@ def reply(text: str, chs: list[dict]) -> str:
             return cmd_channel(by_key[word])
         if word in handlers:
             return handlers[word](chs)
+        if word in dict(vlog_scripts.COMMANDS):
+            return vlog_scripts.reply(word, (text.split() + [""])[1])
         return "Unknown command. " + cmd_help(chs)
     except Exception as exc:  # noqa: BLE001
         return f"⚠️ /{esc(word)} failed: {esc(type(exc).__name__)}: {esc(str(exc)[:300])}"
@@ -381,6 +385,7 @@ def poll(seconds: int) -> None:
     deadline = time.time() + seconds
     offset = None
     digest_day = None
+    vlog, vlog_at = vlog_scripts.snapshot(), time.time()
     while time.time() < deadline - 5:
         now = datetime.now(timezone.utc)
         if now.hour == 16 and now.minute < 10 and digest_day != now.date():
@@ -390,6 +395,14 @@ def poll(seconds: int) -> None:
             except Exception as exc:  # noqa: BLE001 - commands must keep working
                 print(f"daily summary failed, trying again: {type(exc).__name__}: {exc}", flush=True)
                 time.sleep(20)
+        if time.time() - vlog_at > 300:      # tell Ayush about new or edited video plans
+            vlog_at = time.time()
+            try:
+                vlog, changed = vlog_scripts.news(vlog)
+                if changed:
+                    send(changed)
+            except Exception as exc:  # noqa: BLE001 - commands must keep working
+                print(f"video plan check failed: {type(exc).__name__}", flush=True)
         wait = int(min(50, max(1, deadline - time.time() - 5)))
         try:
             updates = tg("getUpdates", offset=offset, timeout=wait,
