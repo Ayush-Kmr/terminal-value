@@ -4952,7 +4952,8 @@
       "hook": "Thirty-five percent is the new tariff rate on Canadian autos this Thursday.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2027-01-01T11:51:34.987281+00:00"
+      "created_at": "2027-01-01T11:51:34.987281+00:00",
+      "commented": true
     },
     {
       "company": "Trump East Potomac Golf Course Federal Approval",
@@ -4973,7 +4974,8 @@
       "hook": "The National Capital Planning Commission voted seven to four.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2027-01-01T11:57:25.996190+00:00"
+      "created_at": "2027-01-01T11:57:25.996190+00:00",
+      "commented": true
     },
     {
       "company": "US Box Office Hits 7-Year High in 2026",
@@ -4994,7 +4996,73 @@
       "hook": "American box office: ten point five billion dollars 2026.",
       "title_style": "search",
       "queue": "",
-      "created_at": "2027-01-01T12:04:19.669762+00:00"
+      "created_at": "2027-01-01T12:04:19.669762+00:00",
+      "commented": true
+    },
+    {
+      "company": "Chuck Schumer Iran War Powers Vow",
+      "angle": "How will Chuck Schumer and incoming congressional Democrats use their new majority to block President Trump’s renewed military strikes on Iran?",
+      "title": "Can Chuck Schumer Iran Plans Stop the White House Strikes? #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "BW4zGb3awsQ",
+      "kind": "short",
+      "day": "2027-01-02",
+      "publish_at": "2027-01-02T19:30:00-05:00",
+      "warnings": [
+        "Claim check corrected 3 line(s)"
+      ],
+      "question": "Does supporting military action hurt a politician's career?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Two chambers face a showdown on January third.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2027-01-02T10:55:51.089263+00:00"
+    },
+    {
+      "company": "Polymarket",
+      "angle": "How does Polymarket actually make money when it charges almost no trading fees?",
+      "title": "Polymarket Explained As Payment Processor Blocks Stolen Cards #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "TJBC4Lp-8bA",
+      "kind": "short",
+      "day": "2027-01-02",
+      "publish_at": "2027-01-02T12:30:00-05:00",
+      "warnings": [
+        "Only 2 news sources (minimum 3).",
+        "Claim check corrected 7 line(s)",
+        "Claim check removed 1 line(s)"
+      ],
+      "question": "How concerned are you about card theft when using new financial apps?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Thieves targeted ten million dollars on Polymarket accounts.",
+      "title_style": "search",
+      "queue": "money-short:Polymarket",
+      "created_at": "2027-01-02T10:59:28.625286+00:00"
+    },
+    {
+      "company": "Ro Khanna Articles of Impeachment",
+      "angle": "What specific constitutional thresholds must Rep. Ro Khanna clear to file articles of impeachment against President Trump over the Iran strikes?",
+      "title": "Ro Khanna Needs 11 Republicans for Trump Impeachment #shorts",
+      "region": "US",
+      "language": "en",
+      "video_id": "aWwwxlJlhT0",
+      "kind": "short",
+      "day": "2027-01-02",
+      "publish_at": "2027-01-02T16:15:00-05:00",
+      "warnings": [
+        "Claim check corrected 2 line(s)"
+      ],
+      "question": "Will enough senators cross party lines to reach the two-thirds threshold?",
+      "parent_url": "",
+      "deep_dive": "",
+      "hook": "Conviction in the Senate requires the support of two-thirds of senators.",
+      "title_style": "search",
+      "queue": "",
+      "created_at": "2027-01-02T11:03:52.635088+00:00"
     }
   ],
   "rejected_topics": [],
